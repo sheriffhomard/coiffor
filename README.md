@@ -4,7 +4,7 @@ Application web progressive (PWA) en français pour explorer les coiffes et couv
 
 ## Périmètre du prototype
 
-La version livrée contient **8 notices représentatives**, 11 entrées de glossaire et 5 articles de petite encyclopédie. Elle ne prétend pas être exhaustive. Les notices sont des amorces documentaires : les portails institutionnels sont fournis comme points d’entrée, mais une notice d’objet précise, datée et créditée doit être ajoutée avant une publication patrimoniale définitive.
+La version livrée contient **9 notices représentatives**, 11 entrées de glossaire et 5 articles de petite encyclopédie. Elle ne prétend pas être exhaustive. Les notices sont des amorces documentaires : les portails institutionnels sont fournis comme points d’entrée, mais une notice d’objet précise, datée et créditée doit être ajoutée avant une publication patrimoniale définitive.
 
 Toutes les illustrations du prototype sont des **reconstitutions vectorielles originales**. Elles sont explicitement étiquetées « Reconstitution » dans l’interface et dans les métadonnées. Elles ne constituent pas des documents historiques. Leur licence n’est pas renseignée : le statut d’utilisation est affiché à la place, sans inventer de licence ou de crédit tiers.
 

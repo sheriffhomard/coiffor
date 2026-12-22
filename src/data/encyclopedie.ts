@@ -12,7 +12,7 @@ export const articles: ArticleEncyclopedie[] = [
       'Une forme ne suffit jamais à établir une date. Il faut croiser une image, une notice de musée, une mention d’archive et, lorsque c’est possible, une analyse des matériaux. Les termes peuvent aussi changer de sens d’un territoire à l’autre.',
       'Les fiches de ce prototype distinguent les informations générales des points qui restent à vérifier. Elles invitent à consulter les collections plutôt qu’à présenter une reconstitution comme une preuve.'
     ],
-    coiffeIds: ['chaperon', 'coiffe-medievale', 'kepi'],
+    coiffeIds: ['chaperon', 'coiffe-medievale', 'bonnet-nuit', 'kepi'],
     glossaireIds: ['coiffe', 'chaperon', 'kepi'],
     sources: [sources.cluny, sources.gallica, sources.arme]
   },
@@ -26,7 +26,7 @@ export const articles: ArticleEncyclopedie[] = [
       'Le feutrage transforme des fibres en une matière compactée ; le façonnage lui donne ensuite une silhouette. La dentelle et la broderie ajoutent des valeurs esthétiques et parfois symboliques. Ces techniques ne sont pas exclusives d’une région ou d’une période.',
       'Les outils — ciseaux, aiguilles, patrons, formes de modelage ou machines à coudre — doivent être rattachés à une pratique précise. Une liste générique ne remplace pas l’inventaire d’un atelier.'
     ],
-    coiffeIds: ['coiffe-medievale', 'bigoudene', 'coiffe-bretonne', 'beret', 'toque'],
+    coiffeIds: ['coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'beret', 'toque'],
     glossaireIds: ['lin', 'feutre', 'dentelle', 'coupe', 'faconnage'],
     sources: [sources.bretagne, sources.patrimoine, sources.quaiBranly]
   },

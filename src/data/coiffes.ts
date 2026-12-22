@@ -72,6 +72,36 @@ export const coiffes: Coiffe[] = [
     encyclopedieIds: ['histoire-couvre-chefs', 'materiaux-et-techniques']
   },
   {
+    id: 'bonnet-nuit',
+    slug: 'bonnet-nuit',
+    nom: 'Bonnet de nuit',
+    variantes: ['Bonnet de couchage'],
+    type: 'coiffe',
+    periodes: ['temps-modernes', 'xixe'],
+    datation: 'XVIe–XIXe siècles, usage et formes à documenter par objet',
+    datationDebut: 1500,
+    datationFin: 1899,
+    regions: ['france', 'europe'],
+    publics: ['Tous genres selon les contextes'],
+    usages: ['quotidien'],
+    description: 'Bonnet textile porté pour le couchage, avec des formes et des matières variables.',
+    descriptionHistorique: 'Les bonnets de nuit appartiennent aux couvre-chefs textiles d’usage domestique. Leur forme, leur matière et leur place dans la routine nocturne doivent être examinés à partir d’objets ou d’images datés, sans généraliser un modèle unique.',
+    materiaux: ['Lin', 'Laine', 'Coton selon les époques'],
+    fabrication: 'Coupe et assemblage de pièces textiles pour obtenir un bonnet ajusté ou ample.',
+    techniques: ['Coupe', 'Couture', 'Assemblage'],
+    outils: ['Ciseaux', 'Aiguille', 'Fil'],
+    pratiques: ['Port nocturne', 'Entretien du linge', 'Transmission des gestes domestiques'],
+    incertitudes: 'Les appellations, les datations et les usages locaux restent à confirmer dans des collections.',
+    image: illustration(
+      '/images/bonnet-nuit.svg',
+      'Reconstitution vectorielle d’un bonnet de nuit ample avec une bande claire et un pompon.',
+      'Bonnet de nuit — reconstitution illustrative d’une forme domestique, sans valeur de document historique.'
+    ),
+    sources: [sources.gallica, sources.patrimoine],
+    glossaireIds: ['coiffe', 'lin', 'coupe'],
+    encyclopedieIds: ['histoire-couvre-chefs', 'materiaux-et-techniques']
+  },
+  {
     id: 'bigoudene',
     slug: 'bigoudene',
     nom: 'Bigoudène',
