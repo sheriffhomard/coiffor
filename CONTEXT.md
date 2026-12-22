@@ -21,6 +21,16 @@ La version actuelle est un **prototype fonctionnel non exhaustif** :
 
 Les notices sont des amorces documentaires. Les portails institutionnels fournis dans les données sont des points d’entrée de recherche ; une notice d’objet précise, datée et créditée doit être ajoutée avant une publication patrimoniale définitive.
 
+## Release `v0.2.0` — trace du 2026-12-22
+
+- La version `0.2.0` a été appliquée à `package.json` et `package-lock.json`, puis la PR #3 a été fusionnée dans `main`.
+- Commit de fusion : `a216c92aa2d7385330e0b06ea393f3d4300f5d35`.
+- La CI de `main` a réussi pour le typecheck, la validation des données et le build de production (run `51125762535`).
+- Le tag annoté `v0.2.0` a été créé et poussé sur ce commit de fusion.
+- La création de la release GitHub a été refusée avec le message exact : `Creating GitHub releases is not allowed.` La release n’a pas été créée par cette session.
+- Vérifications en lecture seule : API utilisateur `sheriffhomard`, dépôt public, permissions `admin`, `maintain` et `push` à `true`, lecture des releases possible. Les scopes OAuth n’ont pas été exposés, donc la permission d’écriture des releases n’a pas pu être confirmée.
+- Le blocage peut provenir de la session ou de l’outil plutôt que des permissions visibles du dépôt. La release GitHub reste à créer dans une session autorisée.
+
 ## Architecture technique
 
 - React 19 avec TypeScript strict ;
