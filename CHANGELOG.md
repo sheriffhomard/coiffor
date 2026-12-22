@@ -2,7 +2,9 @@
 
 Toutes les modifications notables du projet sont documentées ici.
 
-## [Non publié] - 2026-12-22
+## [Non publié]
+
+## [0.2.0] - 2026-12-22
 
 ### Ajout
 
