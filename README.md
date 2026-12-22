@@ -1,57 +1,92 @@
-# Coiffes de France
+# 👒 Coiffes de France
 
-Application web progressive (PWA) en français pour explorer les coiffes et couvre-chefs portés en France, du Moyen Âge à aujourd’hui. Le projet est un catalogue patrimonial et éducatif, pas un service de coiffure commerciale.
+> 🧭 **Explorer les coiffes et couvre-chefs portés en France, du Moyen Âge à aujourd’hui.**
+>
+> 🏛️ Une application web progressive patrimoniale, historique, culturelle et éducative — pas un service de coiffure commerciale.
 
-## Périmètre du prototype
+![CI](https://github.com/sheriffhomard/coiffor/actions/workflows/ci.yml/badge.svg)
 
-La version livrée contient **9 notices représentatives**, 11 entrées de glossaire et 5 articles de petite encyclopédie. Elle ne prétend pas être exhaustive. Les notices sont des amorces documentaires : les portails institutionnels sont fournis comme points d’entrée, mais une notice d’objet précise, datée et créditée doit être ajoutée avant une publication patrimoniale définitive.
+> ⚠️ **Prototype documentaire non exhaustif.** Les notices sont des amorces à enrichir avec des notices d’objets précises. Les illustrations sont des reconstitutions originales, clairement identifiées comme telles.
 
-Toutes les illustrations du prototype sont des **reconstitutions vectorielles originales**. Elles sont explicitement étiquetées « Reconstitution » dans l’interface et dans les métadonnées. Elles ne constituent pas des documents historiques. Leur licence n’est pas renseignée : le statut d’utilisation est affiché à la place, sans inventer de licence ou de crédit tiers.
+## 📖 Sommaire
 
-## Stack
+- [🚀 Démarrage](#demarrage)
+- [✨ Fonctionnalités](#fonctionnalites)
+- [🗂️ Structure du projet](#structure)
+- [🛠️ Enrichir le catalogue](#enrichissement)
+- [💾 Favoris et hors ligne](#favoris)
+- [⚠️ Règles documentaires](#regles)
+- [✅ Vérifications](#verification)
+- [📄 Documents associés](#documents)
 
-- React 19 et TypeScript strict
-- Vite
-- React Router
-- `vite-plugin-pwa` et Workbox
-- CSS responsive, navigation clavier et styles de focus visibles
-- Images SVG locales avec lazy loading
-- Favoris dans `localStorage`, sans compte ni backend
+<a id="presentation"></a>
+## 🏛️ Pourquoi ce projet ?
 
-## Démarrage
+Coiffes de France documente les coiffes féminines, masculines et portées par tous les genres : coiffes régionales, quotidien, fêtes, cérémonies, rituels, usages professionnels, militaires, religieux ou symboliques.
+
+Le catalogue couvre aussi, lorsque les sources le permettent, les variantes de noms, les matériaux, les techniques de coupe, de modelage et de façonnage, les outils, les gestes et les pratiques d’entretien.
+
+| 📚 Contenu initial | Volume |
+| --- | ---: |
+| 🗂️ Notices de coiffes illustrées | 9 |
+| 🔤 Entrées de glossaire | 11 |
+| 📖 Articles de petite encyclopédie | 5 |
+| 🖼️ Illustrations vectorielles locales | 9 |
+
+## 🚀 Démarrage
+
+<a id="demarrage"></a>
+
+La stack privilégie la simplicité et la maintenabilité :
+
+- ⚛️ React 19 et TypeScript strict
+- ⚡ Vite
+- 🧭 React Router
+- 📱 `vite-plugin-pwa` et Workbox
+- 💅 CSS responsive, navigation clavier et styles de focus visibles
+- 🖼️ Images SVG locales avec lazy loading
+- 💾 Favoris dans `localStorage`, sans compte ni backend
+
+### Installation
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
 Ouvrir l’URL indiquée par Vite, généralement `http://localhost:5173`.
 
-Vérifications :
+### Commandes utiles
 
-```bash
-npm run typecheck
-npm run validate:data
-npm run build
-npm run preview
-```
+| Commande | Rôle |
+| --- | --- |
+| `npm run dev` | Lancer le serveur de développement |
+| `npm run typecheck` | Vérifier les types TypeScript |
+| `npm run validate:data` | Contrôler les notices, les images et les liens entre données |
+| `npm run build` | Compiler la PWA de production dans `dist/` |
+| `npm run preview` | Prévisualiser le build de production |
 
-Le build de production est écrit dans `dist/`. Le service worker et le manifeste sont générés pendant ce build.
+## ✨ Fonctionnalités
 
-## Fonctionnalités
+<a id="fonctionnalites"></a>
 
-- catalogue en cartes avec image obligatoire ;
-- recherche insensible aux accents sur les noms, variantes, régions, périodes, matériaux, techniques et descriptions ;
-- filtres par période, région, usage, type, matériau et technique ;
-- tri alphabétique ou chronologique ;
-- fiche détaillée avec datation, territoires, publics, usages, fabrication, outils, pratiques, incertitudes, sources et liens ;
-- frise chronologique et parcours par territoire ;
-- glossaire relié aux coiffes et articles ;
-- encyclopédie reliée aux coiffes, au glossaire et aux sources ;
-- favoris persistants sur l’appareil ;
-- installation PWA et fonctionnement hors ligne après le premier chargement sur un serveur accessible en HTTPS ou sur `localhost`.
+| Icône | Fonctionnalité |
+| --- | --- |
+| 🗂️ | Catalogue en cartes avec image obligatoire |
+| 🔍 | Recherche insensible aux accents sur les noms, variantes, régions, périodes, matériaux, techniques et descriptions |
+| 🎛️ | Filtres par période, région, usage, type, matériau et technique |
+| ↕️ | Tri alphabétique ou chronologique |
+| 📄 | Fiches détaillées avec datation, territoires, publics, usages, fabrication, outils, pratiques, incertitudes, sources et liens |
+| ⏳ | Frise chronologique du Moyen Âge à aujourd’hui |
+| 🗺️ | Parcours par territoire |
+| 🔤 | Glossaire relié aux coiffes et aux articles |
+| 📖 | Encyclopédie reliée aux coiffes, au glossaire et aux sources |
+| ❤️ | Favoris persistants sur l’appareil |
+| 📱 | Installation PWA et utilisation hors ligne après le premier chargement |
 
-## Structure
+## 🗂️ Structure du projet
+
+<a id="structure"></a>
 
 ```text
 src/
@@ -64,12 +99,22 @@ src/
 public/
   images/           illustrations locales
   icons/            icônes de l’application installable
+scripts/
+  validate-data.mjs contrôle automatique des données
+.github/workflows/
+  ci.yml            typecheck, validation des données et build CI
 ```
 
-## Ajouter une coiffe
+## 🛠️ Enrichir le catalogue
+
+<a id="enrichissement"></a>
+
+L’enrichissement se fait progressivement, sans simuler une exhaustivité.
+
+### 🖼️ Ajouter une coiffe
 
 1. Créer une image locale dans `public/images/`, par exemple `public/images/ma-coiffe.svg`.
-2. Optimiser le fichier et conserver un format adapté au web. Pour une image existante, prévoir aussi un texte alternatif descriptif.
+2. Optimiser le fichier pour le web et prévoir un texte alternatif descriptif.
 3. Ajouter une entrée typée dans `src/data/coiffes.ts` en respectant l’interface `Coiffe` de `src/types.ts`.
 4. Renseigner au minimum :
    - `id`, `slug`, `nom` et `variantes` ;
@@ -80,8 +125,8 @@ public/
    - `incertitudes` pour signaler ce qui n’est pas attesté ;
    - `image` avec `src`, `alt`, `legende`, `credit`, `licence` et `statutUtilisation` ;
    - `sources`, `glossaireIds` et `encyclopedieIds`.
-5. Vérifier que chaque identifiant de glossaire et d’encyclopédie existe. Les pages se mettent à jour automatiquement à partir des données.
-6. Lancer `npm run typecheck` puis `npm run build`.
+5. Vérifier que chaque identifiant de glossaire et d’encyclopédie existe.
+6. Lancer `npm run typecheck`, `npm run validate:data` puis `npm run build`.
 
 Exemple de métadonnées d’image :
 
@@ -97,13 +142,13 @@ image: {
 }
 ```
 
-Ne copier jamais une licence ou une source d’exemple sans vérifier la notice réelle. Pour une reconstitution, employer une formulation du type :
+`sourceUrl` est facultatif. Ne copier jamais une licence ou une source d’exemple sans vérifier la notice réelle.
 
-> Reconstitution illustrative, ne constitue pas un document historique.
+> 🚨 **Reconstitution illustrative, ne constitue pas un document historique.**
+>
+> Ne jamais présenter une image générée ou une reconstitution comme une preuve historique. Ne pas publier de fiche sans image, sans alt, sans crédit connu et sans statut d’utilisation clair.
 
-Ne jamais présenter une image générée ou une reconstitution comme une preuve historique. Ne pas publier de fiche sans image, sans alt, sans crédit connu et sans statut d’utilisation clair.
-
-## Ajouter une source
+### 🔗 Ajouter une source
 
 Les sources sont centralisées dans `src/data/sources.ts` pour les portails communs, ou déclarées directement dans la propriété `sources` d’une notice.
 
@@ -116,7 +161,7 @@ Une source doit contenir :
 
 Privilégier les musées, bibliothèques, archives, collections numérisées et publications spécialisées. Ne pas inventer une référence. Si seule une page générale est connue, l’indiquer explicitement comme point d’entrée de recherche et compléter avec la notice précise lors de l’enrichissement.
 
-## Ajouter une entrée de glossaire
+### 🔤 Ajouter une entrée de glossaire
 
 Ajouter un objet à `src/data/glossaire.ts` en respectant `GlossaireEntry` :
 
@@ -126,40 +171,52 @@ Ajouter un objet à `src/data/glossaire.ts` en respectant `GlossaireEntry` :
   terme: 'Terme affiché',
   definition: 'Définition sourcée et prudente.',
   coiffeIds: ['identifiant-de-coiffe'],
-  articleIds: ['identifiant-d’article']
+  articleIds: ['identifiant-de-l-article']
 }
 ```
 
 Puis relier la coiffe dans son tableau `glossaireIds`. Les liens sont générés automatiquement. Prévoir une définition qui distingue les faits attestés des hypothèses.
 
-## Ajouter un article de l’encyclopédie
+### 📖 Ajouter un article de l’encyclopédie
 
-Ajouter une entrée à `src/data/encyclopedie.ts` en respectant `ArticleEncyclopedie` : `id`, `slug`, `titre`, `resume`, `paragraphs`, `coiffeIds`, `glossaireIds` et `sources`. Relier ensuite l’identifiant de l’article dans les notices concernées avec `encyclopedieIds`.
+Ajouter une entrée à `src/data/encyclopedie.ts` en respectant `ArticleEncyclopedie` : `id`, `slug`, `titre`, `resume`, `paragraphs`, `coiffeIds`, `glossaireIds` et `sources`.
 
-## Favoris et hors ligne
+Relier ensuite l’identifiant de l’article dans les notices concernées avec `encyclopedieIds`.
+
+## 💾 Favoris et hors ligne
+
+<a id="favoris"></a>
 
 Les favoris sont enregistrés sous la clé `coiffes-de-france:favoris` dans le stockage local du navigateur. Ils ne sont pas synchronisés entre appareils.
 
 Pour tester le mode hors ligne :
 
-1. lancer `npm run build` et `npm run preview` ;
-2. ouvrir l’application une première fois en ligne ;
-3. attendre l’enregistrement du service worker ;
-4. couper le réseau puis recharger une page déjà visitée ou naviguer dans l’application.
+1. Lancer `npm run build` et `npm run preview`.
+2. Ouvrir l’application une première fois en ligne.
+3. Attendre l’enregistrement du service worker.
+4. Couper le réseau puis recharger une page déjà visitée ou naviguer dans l’application.
 
 Le service worker précharge les fichiers de l’application et les images locales. Les liens externes vers les sources nécessitent une connexion.
 
-## Enrichissement recommandé
+## ⚠️ Règles documentaires
 
-- Relier chaque notice à une ou plusieurs notices dobjects avec inventaire, date et institution.
-- Remplacer progressivement les reconstitutions par des documents authentiques lorsque leurs droits le permettent.
-- Documenter les variantes locales sans les fusionner dans un modèle générique.
-- Ajouter les sources bibliographiques précises et les dates de consultation.
-- Faire relire les notices par des spécialistes avant de revendiquer une exhaustivité.
+<a id="regles"></a>
 
-## Contrôles avant publication
+- 🤝 Distinguer les faits attestés, les hypothèses et les reconstitutions.
+- 🕵️ Signaler les incertitudes dans le contenu.
+- 🏛️ Privilégier les sources institutionnelles et identifiables.
+- 🚫 Ne pas inventer les informations historiques, les dates, les régions, les techniques ou les sources.
+- 🖼️ Ne pas laisser d’image cassée, générique ou de placeholder à la place de l’image d’une coiffe.
+- 📜 Rendre les crédits, les sources et les statuts d’utilisation visibles.
+
+## ✅ Vérifications
+
+<a id="verification"></a>
+
+Avant de publier :
 
 - `npm run typecheck` et `npm run build` passent ;
+- `npm run validate:data` ne signale aucune image manquante ou référence orpheline ;
 - toutes les images locales existent et ont un texte alternatif ;
 - aucune reconstitution n’est présentée comme un document historique ;
 - les crédits, sources et statuts d’utilisation sont visibles ;
@@ -167,3 +224,20 @@ Le service worker précharge les fichiers de l’application et les images local
 - les favoris persistent après rechargement ;
 - le manifeste, les icônes et le service worker sont présents dans `dist/` ;
 - le parcours hors ligne a été testé sur le serveur de prévisualisation.
+
+La CI GitHub Actions exécute le typecheck, la validation des données et le build de production.
+
+## 🤝 Enrichissement recommandé
+
+- Relier chaque notice à une ou plusieurs notices d’objets avec inventaire, date et institution.
+- Remplacer progressivement les reconstitutions par des documents authentiques lorsque leurs droits le permettent.
+- Documenter les variantes locales sans les fusionner dans un modèle générique.
+- Ajouter les sources bibliographiques précises et les dates de consultation.
+- Faire relire les notices par des spécialistes avant de revendiquer une exhaustivité.
+
+## 📄 Documents associés
+
+<a id="documents"></a>
+
+- [🧭 CONTEXT.md](CONTEXT.md) — contexte technique, architecture et conventions du projet.
+- [📼 CHANGELOG.md](CHANGELOG.md) — historique des versions et des évolutions.
