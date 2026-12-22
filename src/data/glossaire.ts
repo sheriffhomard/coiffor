@@ -5,7 +5,7 @@ export const glossaire: GlossaireEntry[] = [
     id: 'coiffe',
     terme: 'Coiffe',
     definition: 'Couvre-chef en tissu ou en une autre matière souple, ajusté ou non à la tête. Le terme recouvre des formes et des usages très différents selon les époques et les territoires.',
-    coiffeIds: ['coiffe-medievale', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'toque'],
+    coiffeIds: ['coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'toque'],
     articleIds: ['histoire-couvre-chefs', 'materiaux-et-techniques']
   },
   {
@@ -33,7 +33,7 @@ export const glossaire: GlossaireEntry[] = [
     id: 'lin',
     terme: 'Lin',
     definition: 'Fibre textile utilisée pour fabriquer des tissus. Son emploi dans une coiffe doit être confirmé par la notice de l’objet ou une analyse de matière.',
-    coiffeIds: ['coiffe-medievale', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne'],
+    coiffeIds: ['coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne'],
     articleIds: ['materiaux-et-techniques']
   },
   {
@@ -54,7 +54,7 @@ export const glossaire: GlossaireEntry[] = [
     id: 'coupe',
     terme: 'Coupe',
     definition: 'Traçage et découpe des pièces d’un vêtement ou d’un accessoire selon un patron ou une forme. La coupe conditionne le volume et l’ajustage.',
-    coiffeIds: ['chaperon', 'coiffe-medievale', 'coiffe-alsacienne', 'kepi', 'toque'],
+    coiffeIds: ['chaperon', 'coiffe-medievale', 'bonnet-nuit', 'coiffe-alsacienne', 'kepi', 'toque'],
     articleIds: ['materiaux-et-techniques', 'metiers-et-symboles']
   },
   {
