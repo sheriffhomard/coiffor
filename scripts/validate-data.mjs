@@ -24,12 +24,17 @@ try {
   for (const coiffe of coiffes) {
     if (slugs.has(coiffe.slug)) errors.push(`Slug dupliqué : ${coiffe.slug}`);
     slugs.add(coiffe.slug);
+    if (coiffe.familleId === coiffe.id) errors.push(`Famille auto-référencée : ${coiffe.slug}`);
+    if (coiffe.familleId && !coiffeIds.has(coiffe.familleId)) errors.push(`Famille inconnue (${coiffe.slug}) : ${coiffe.familleId}`);
+    if (coiffe.familleId && !coiffe.varianteLocale) errors.push(`Variante locale non précisée : ${coiffe.slug}`);
     if (!coiffe.image?.src || !existsSync(resolve(root, 'public', coiffe.image.src.replace(/^\/+/, '')))) errors.push(`Image manquante : ${coiffe.slug}`);
     if (!coiffe.image?.alt || !coiffe.image?.legende || !coiffe.image?.credit || !coiffe.image?.statutUtilisation) errors.push(`Métadonnées image incomplètes : ${coiffe.slug}`);
+    if (coiffe.image?.licence === null && !/licence/i.test(coiffe.image.statutUtilisation)) errors.push(`Licence implicite dans le statut d’utilisation : ${coiffe.slug}`);
     for (const id of coiffe.glossaireIds) if (!glossaireIds.has(id)) errors.push(`Glossaire inconnu (${coiffe.slug}) : ${id}`);
     for (const id of coiffe.encyclopedieIds) if (!articleIds.has(id)) errors.push(`Article inconnu (${coiffe.slug}) : ${id}`);
     for (const source of coiffe.sources) {
       try { new URL(source.url); } catch { errors.push(`URL source invalide (${coiffe.slug}) : ${source.url}`); }
+      if ((source.reference || source.inventaire) && !source.date) errors.push(`Datation manquante pour une source identifiée (${coiffe.slug}) : ${source.titre}`);
     }
   }
 

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Reconstitution schématique d’un chaperon liturgique de Saumur</title>
+  <desc>Illustration originale d’un prototype fondée sur la description Joconde M0759003208 ; elle ne constitue pas une reproduction de l’objet liturgique.</desc>
+  <rect width="800" height="600" fill="#e9dfcf"/>
+  <circle cx="400" cy="290" r="220" fill="#f3eadb"/>
+  <path d="M250 410c10-155 65-250 150-250s140 95 150 250c-75 55-225 55-300 0Z" fill="#e8c9c2" stroke="#c7a69e" stroke-width="8"/>
+  <path d="M290 375c20-115 55-175 110-175s90 60 110 175" fill="none" stroke="#f4e4dc" stroke-width="16"/>
+  <path d="M250 410c95 45 205 45 300 0l20 65c-105 55-235 55-340 0Z" fill="#f0e4cf" stroke="#b28a4e" stroke-width="8"/>
+  <path d="M275 445c85 35 165 35 250 0" fill="none" stroke="#b28a4e" stroke-width="12" stroke-dasharray="18 12"/>
+  <path d="M400 160v230M350 190l50 30 50-30" fill="none" stroke="#b28a4e" stroke-width="7"/>
+</svg>

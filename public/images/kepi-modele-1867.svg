@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Reconstitution schématique du képi modèle 1867</title>
+  <desc>Illustration originale d’un prototype fondée sur la description Joconde M0144005156 ; elle ne représente pas un modèle réglementaire certifié.</desc>
+  <rect width="800" height="600" fill="#29483f"/>
+  <circle cx="400" cy="290" r="220" fill="#35594d"/>
+  <path d="M260 390c0-140 55-230 140-230s140 90 140 230Z" fill="#252b29" stroke="#111715" stroke-width="9"/>
+  <path d="M260 350h280v65H260Z" fill="#8f3335" stroke="#d8c9ac" stroke-width="7"/>
+  <path d="M280 375h240" stroke="#d8c9ac" stroke-width="8"/>
+  <path d="M400 160v190M350 190l50 30 50-30" fill="none" stroke="#b84f4b" stroke-width="8"/>
+  <path d="M245 415c90 35 220 35 310 0l35 45c-110 45-270 45-380 0Z" fill="#111715" stroke="#d8c9ac" stroke-width="7"/>
+  <circle cx="400" cy="245" r="15" fill="#d7b55a"/>
+</svg>

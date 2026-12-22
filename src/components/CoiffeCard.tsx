@@ -16,11 +16,13 @@ export function CoiffeCard({ coiffe }: { coiffe: Coiffe }) {
           <FavoriteButton slug={coiffe.slug} nom={coiffe.nom} compact />
         </div>
         <h2><Link to={`/coiffes/${coiffe.slug}`}>{coiffe.nom}</Link></h2>
+        {coiffe.familleId && <p className="variants">Variante locale : {coiffe.varianteLocale}</p>}
         <p>{coiffe.description}</p>
         <div className="tag-list" aria-label="Repères de la notice">
-          <span className="tag">{periodeLabel(coiffe.periodes[0])}</span>
-          <span className="tag">{regionLabel(coiffe.regions[0])}</span>
-          <span className="tag">{usageLabel(coiffe.usages[0])}</span>
+          <span className="tag">{coiffe.periodes[0] ? periodeLabel(coiffe.periodes[0]) : 'Période à préciser'}</span>
+          <span className="tag">{coiffe.regions[0] ? regionLabel(coiffe.regions[0]) : 'Territoire à préciser'}</span>
+          <span className="tag">{coiffe.usages[0] ? usageLabel(coiffe.usages[0]) : 'Usage à préciser'}</span>
+          {coiffe.publics[0] && <span className="tag">{coiffe.publics[0]}</span>}
         </div>
         <Link className="text-link" to={`/coiffes/${coiffe.slug}`}>Explorer la notice <span aria-hidden="true">→</span></Link>
       </div>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Reconstitution schématique de la toque de Jean-Paul Cartal</title>
+  <desc>Illustration originale d’un prototype fondée sur la description du musée, inventaire 2007.1.1 ; elle ne reproduit pas les signatures de l’objet.</desc>
+  <rect width="800" height="600" fill="#e9dfcf"/>
+  <circle cx="400" cy="290" r="220" fill="#f3eadb"/>
+  <path d="M275 390c-20-170 20-280 125-280s145 110 125 280Z" fill="#fffaf0" stroke="#d8c9ac" stroke-width="8"/>
+  <g fill="none" stroke="#ded1b9" stroke-width="8">
+    <path d="M320 350c-10-120 15-205 80-205s90 85 80 205"/>
+    <path d="M360 350c-5-100 10-165 40-165s45 65 40 165"/>
+  </g>
+  <path d="M275 390c80 45 170 45 250 0l20 75c-90 45-200 45-290 0Z" fill="#f0e4cf" stroke="#d8c9ac" stroke-width="7"/>
+  <path d="M330 425c45 20 95 20 140 0" fill="none" stroke="#b84f4b" stroke-width="8"/>
+  <path d="M300 475c60 25 140 25 200 0" fill="none" stroke="#71847a" stroke-width="9"/>
+</svg>

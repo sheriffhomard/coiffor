@@ -13,6 +13,7 @@ export function CataloguePage() {
   const [periode, setPeriode] = useState('');
   const [region, setRegion] = useState('');
   const [usage, setUsage] = useState('');
+  const [porteur, setPorteur] = useState('');
   const [materiau, setMateriau] = useState('');
   const [technique, setTechnique] = useState('');
   const [type, setType] = useState('');
@@ -20,13 +21,16 @@ export function CataloguePage() {
 
   const materiaux = useMemo(() => unique(coiffes.flatMap((coiffe) => coiffe.materiaux)), []);
   const techniques = useMemo(() => unique(coiffes.flatMap((coiffe) => coiffe.techniques)), []);
+  const publics = useMemo(() => unique(coiffes.flatMap((coiffe) => coiffe.publics)), []);
 
   const resultats = useMemo(() => {
     const searched = normalize(query.trim());
     const filtered = coiffes.filter((coiffe) => {
       const searchable = normalize([
         coiffe.nom,
+        coiffe.varianteLocale ?? '',
         ...coiffe.variantes,
+        ...coiffe.publics,
         ...coiffe.regions.map(regionLabel),
         ...coiffe.periodes.map(periodeLabel),
         ...coiffe.usages.map(usageLabel),
@@ -39,6 +43,7 @@ export function CataloguePage() {
         && (!periode || coiffe.periodes.includes(periode))
         && (!region || coiffe.regions.includes(region))
         && (!usage || coiffe.usages.includes(usage))
+        && (!porteur || coiffe.publics.includes(porteur))
         && (!materiau || coiffe.materiaux.includes(materiau))
         && (!technique || coiffe.techniques.includes(technique))
         && (!type || coiffe.type === type);
@@ -46,14 +51,15 @@ export function CataloguePage() {
     return [...filtered].sort((a, b) => tri === 'chronologique'
       ? a.datationDebut - b.datationDebut || a.nom.localeCompare(b.nom, 'fr')
       : a.nom.localeCompare(b.nom, 'fr'));
-  }, [query, periode, region, usage, materiau, technique, type, tri]);
+  }, [query, periode, region, usage, porteur, materiau, technique, type, tri]);
 
-  const hasFilters = Boolean(query || periode || region || usage || materiau || technique || type);
+  const hasFilters = Boolean(query || periode || region || usage || porteur || materiau || technique || type);
   const reset = () => {
     setQuery('');
     setPeriode('');
     setRegion('');
     setUsage('');
+    setPorteur('');
     setMateriau('');
     setTechnique('');
     setType('');
@@ -78,8 +84,8 @@ export function CataloguePage() {
         </div>
         <div className="hero__visual">
           <img src="/images/bigoudene.svg" alt="Reconstitution vectorielle d’une bigoudène blanche ornée de dentelle" width="800" height="600" />
-          <span className="reconstitution-badge">Reconstitution illustrative</span>
-          <p>Une entrée dans la diversité des coiffes bretonnes.</p>
+          <span className="reconstitution-badge">Reconstitution originale</span>
+          <p>Une entrée dans la diversité des coiffes bretonnes. Usage illustratif uniquement ; licence non renseignée pour le moment, sans valeur de document historique.</p>
         </div>
       </section>
 
@@ -100,6 +106,7 @@ export function CataloguePage() {
             <label><span>Période</span><select value={periode} onChange={(event) => setPeriode(event.target.value)}><option value="">Toutes les périodes</option>{periodes.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}</select></label>
             <label><span>Région</span><select value={region} onChange={(event) => setRegion(event.target.value)}><option value="">Toutes les régions</option>{regions.map((item) => <option key={item.id} value={item.id}>{item.label}</option>)}</select></label>
             <label><span>Usage</span><select value={usage} onChange={(event) => setUsage(event.target.value)}><option value="">Tous les usages</option>{Object.entries(usageLabels).map(([id, label]) => <option key={id} value={id}>{label}</option>)}</select></label>
+            <label><span>Catégorie de porteurs</span><select value={porteur} onChange={(event) => setPorteur(event.target.value)}><option value="">Tous les porteurs</option>{publics.map((item) => <option key={item} value={item}>{item}</option>)}</select></label>
             <label><span>Type de coiffe</span><select value={type} onChange={(event) => setType(event.target.value)}><option value="">Tous les types</option>{Object.entries(typeLabels).map(([id, label]) => <option key={id} value={id}>{label}</option>)}</select></label>
             <label><span>Matériau</span><select value={materiau} onChange={(event) => setMateriau(event.target.value)}><option value="">Tous les matériaux</option>{materiaux.map((item) => <option key={item} value={item}>{item}</option>)}</select></label>
             <label><span>Technique</span><select value={technique} onChange={(event) => setTechnique(event.target.value)}><option value="">Toutes les techniques</option>{techniques.map((item) => <option key={item} value={item}>{item}</option>)}</select></label>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Reconstitution schématique d’un bonnet de nuit en jersey blanc</title>
+  <desc>Illustration originale d’un prototype fondée sur la description Joconde M0846000865 ; elle ne reproduit pas la forme de l’objet conservé.</desc>
+  <rect width="800" height="600" fill="#e9dfcf"/>
+  <circle cx="400" cy="290" r="220" fill="#f3eadb"/>
+  <path d="M265 405c0-145 55-235 135-235s135 90 135 235c-70 50-200 50-270 0Z" fill="#fffaf0" stroke="#d8c9ac" stroke-width="8"/>
+  <g fill="none" stroke="#ded1b9" stroke-width="6">
+    <path d="M305 370c15-105 45-160 95-160s80 55 95 160"/>
+    <path d="M340 350c10-75 30-115 60-115s50 40 60 115"/>
+  </g>
+  <path d="M265 405c80 45 190 45 270 0l15 65c-90 45-210 45-300 0Z" fill="#f0e4cf" stroke="#d8c9ac" stroke-width="7"/>
+  <path d="M300 475c60 25 140 25 200 0" fill="none" stroke="#71847a" stroke-width="9"/>
+</svg>

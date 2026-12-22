@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Reconstitution schématique de la coiffe Giz Fouen</title>
+  <desc>Illustration originale d’un prototype, fondée sur la description textuelle de la notice Palissy IM29005580. Elle ne constitue pas une reconstitution historique certifiée.</desc>
+  <rect width="800" height="600" fill="#e9dfcf"/>
+  <circle cx="400" cy="285" r="220" fill="#f3eadb"/>
+  <path d="M245 405c10-155 65-245 155-245s145 90 155 245c-80 55-230 55-310 0Z" fill="#fffaf0" stroke="#d8c9ac" stroke-width="8"/>
+  <g fill="none" stroke="#ded1b9" stroke-width="6">
+    <path d="M285 375c20-115 55-180 115-180s95 65 115 180"/>
+    <path d="M315 350c15-85 45-135 85-135s70 50 85 135"/>
+  </g>
+  <path d="M245 405c95 45 215 45 310 0l25 70c-110 55-250 55-360 0Z" fill="#f0e4cf" stroke="#d8c9ac" stroke-width="7"/>
+  <path d="M270 445c85 35 175 35 260 0" fill="none" stroke="#b28a4e" stroke-width="12"/>
+  <path d="M400 160v270M350 185l50 35 50-35M330 220l70 45 70-45" fill="none" stroke="#b28a4e" stroke-width="7"/>
+  <path d="M300 475c60 25 140 25 200 0" fill="none" stroke="#71847a" stroke-width="9"/>
+</svg>

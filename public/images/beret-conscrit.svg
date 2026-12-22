@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Reconstitution schématique du béret de conscrit de 1928</title>
+  <desc>Illustration originale d’un prototype fondée sur la description du musée, inventaire 97.11.292 ; elle ne constitue pas une reproduction de l’objet.</desc>
+  <rect width="800" height="600" fill="#e9dfcf"/>
+  <circle cx="400" cy="300" r="220" fill="#f3eadb"/>
+  <ellipse cx="400" cy="315" rx="220" ry="115" fill="#252b29" stroke="#111715" stroke-width="10"/>
+  <ellipse cx="400" cy="285" rx="175" ry="75" fill="#35403b"/>
+  <path d="M190 330c120 55 300 55 420 0" fill="none" stroke="#f4f4f0" stroke-width="18"/>
+  <path d="M190 330c120 55 300 55 420 0" fill="none" stroke="#315b8c" stroke-width="6" stroke-dasharray="55 55"/>
+  <path d="M400 220v190M350 240l50 35 50-35" fill="none" stroke="#d7b55a" stroke-width="8"/>
+  <path d="M300 370c60 25 140 25 200 0" fill="none" stroke="#d7b55a" stroke-width="7"/>
+</svg>

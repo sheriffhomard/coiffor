@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Reconstitution schématique du bonnet à bord droit</title>
+  <desc>Illustration originale d’un prototype fondée sur la description textuelle Joconde M0028001498 ; elle ne constitue pas une reconstitution historique certifiée.</desc>
+  <rect width="800" height="600" fill="#e9dfcf"/>
+  <circle cx="400" cy="290" r="220" fill="#f3eadb"/>
+  <path d="M250 400c5-150 65-240 150-240s145 90 150 240c-75 55-225 55-300 0Z" fill="#f8f3e8" stroke="#d8c9ac" stroke-width="8"/>
+  <path d="M290 365c20-110 55-170 110-170s90 60 110 170" fill="none" stroke="#ded1b9" stroke-width="15"/>
+  <path d="M250 400c95 45 205 45 300 0l15 70c-100 50-230 50-330 0Z" fill="#f0e4cf" stroke="#b28a4e" stroke-width="8"/>
+  <path d="M270 440c85 35 175 35 260 0" fill="none" stroke="#fffaf0" stroke-width="12"/>
+  <g fill="none" stroke="#b28a4e" stroke-width="7">
+    <path d="M330 230c35-35 105-35 140 0"/>
+    <path d="M350 265c30-25 70-25 100 0"/>
+  </g>
+  <path d="M400 160v230" stroke="#b28a4e" stroke-width="7"/>
+  <path d="M300 475c60 25 140 25 200 0" fill="none" stroke="#71847a" stroke-width="9"/>
+</svg>

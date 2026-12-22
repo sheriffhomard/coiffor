@@ -13,12 +13,17 @@ export interface Source {
   institution: string;
   url: string;
   note?: string;
+  date?: string;
+  inventaire?: string;
+  reference?: string;
 }
 
 export interface Coiffe {
   id: string;
   slug: string;
   nom: string;
+  familleId?: string;
+  varianteLocale?: string;
   variantes: string[];
   type: string;
   periodes: string[];

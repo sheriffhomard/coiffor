@@ -12,7 +12,7 @@ export const articles: ArticleEncyclopedie[] = [
       'Une forme ne suffit jamais à établir une date. Il faut croiser une image, une notice de musée, une mention d’archive et, lorsque c’est possible, une analyse des matériaux. Les termes peuvent aussi changer de sens d’un territoire à l’autre.',
       'Les fiches de ce prototype distinguent les informations générales des points qui restent à vérifier. Elles invitent à consulter les collections plutôt qu’à présenter une reconstitution comme une preuve.'
     ],
-    coiffeIds: ['chaperon', 'coiffe-medievale', 'bonnet-nuit', 'kepi'],
+    coiffeIds: ['chaperon', 'coiffe-medievale', 'bonnet-nuit', 'kepi', 'bonnet-nuit-chatellerault', 'kepi-modele-1867', 'chaperon-saumur', 'chaperon-dijon'],
     glossaireIds: ['coiffe', 'chaperon', 'kepi'],
     sources: [sources.cluny, sources.gallica, sources.arme]
   },
@@ -26,7 +26,7 @@ export const articles: ArticleEncyclopedie[] = [
       'Le feutrage transforme des fibres en une matière compactée ; le façonnage lui donne ensuite une silhouette. La dentelle et la broderie ajoutent des valeurs esthétiques et parfois symboliques. Ces techniques ne sont pas exclusives d’une région ou d’une période.',
       'Les outils — ciseaux, aiguilles, patrons, formes de modelage ou machines à coudre — doivent être rattachés à une pratique précise. Une liste générique ne remplace pas l’inventaire d’un atelier.'
     ],
-    coiffeIds: ['coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'beret', 'toque'],
+    coiffeIds: ['coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'beret', 'toque', 'giz-fouen', 'bonnet-bec-ried', 'bonnet-bord-droit', 'beret-conscrit', 'kepi-modele-1867', 'toque-jean-paul-cartal', 'bonnet-nuit-chatellerault'],
     glossaireIds: ['lin', 'feutre', 'dentelle', 'coupe', 'faconnage'],
     sources: [sources.bretagne, sources.patrimoine, sources.quaiBranly]
   },
@@ -40,7 +40,7 @@ export const articles: ArticleEncyclopedie[] = [
       'Le port de fête, le travail quotidien et les rituels ne doivent pas être confondus. Les collections et les enquêtes de terrain permettent de documenter ces différences, plutôt que de figer une image idéalisée du costume.',
       'Les notices de ce catalogue sont des points de départ. Pour une publication patrimoniale, chaque variante devrait être reliée à une notice locale datée et créditée.'
     ],
-    coiffeIds: ['bigoudene', 'coiffe-bretonne'],
+    coiffeIds: ['bigoudene', 'coiffe-bretonne', 'giz-fouen'],
     glossaireIds: ['bigoudene', 'coiffe', 'dentelle'],
     sources: [sources.bretagne, sources.patrimoine]
   },
@@ -54,7 +54,7 @@ export const articles: ArticleEncyclopedie[] = [
       'Les influences et les circulations entre territoires doivent être étudiées avec prudence. Une ressemblance formelle ne prouve pas, à elle seule, une origine commune.',
       'Le Musée alsacien et les archives locales sont des portes d’entrée pour identifier les variantes et leurs contextes d’usage.'
     ],
-    coiffeIds: ['coiffe-alsacienne'],
+    coiffeIds: ['coiffe-alsacienne', 'bonnet-bec-ried', 'bonnet-bord-droit'],
     glossaireIds: ['coiffe', 'dentelle', 'coupe'],
     sources: [sources.alsace, sources.patrimoine]
   },
@@ -68,7 +68,7 @@ export const articles: ArticleEncyclopedie[] = [
       'Ces significations ne sont pas figées. Elles dépendent des règles, des époques et des groupes qui les portent. Un insigne ou une forme doit être décrit avant d’être interprété.',
       'Les fiches associées restent des notices de travail : elles signalent les incertitudes et orientent vers des collections institutionnelles.'
     ],
-    coiffeIds: ['kepi', 'beret', 'toque'],
+    coiffeIds: ['kepi', 'beret', 'toque', 'beret-conscrit', 'kepi-modele-1867', 'toque-jean-paul-cartal'],
     glossaireIds: ['kepi', 'beret', 'toque', 'feutre'],
     sources: [sources.arme, sources.artsMetiers, sources.quaiBranly]
   }

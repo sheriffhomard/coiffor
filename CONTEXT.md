@@ -1,61 +1,150 @@
 # 🧭 Contexte du projet
 
-## Identité et objectif
+## 1. Identité et objectif
 
 - **Nom :** Coiffes de France
 - **Dépôt :** `sheriffhomard/coiffor`
 - **Type :** application web progressive (PWA) en français
 - **Finalité :** documenter les coiffes et couvre-chefs portés en France du Moyen Âge à aujourd’hui
-- **Positionnement :** patrimoine, histoire, culture et éducation ; aucun service commercial de coiffure
+- **Positionnement :** patrimoine, histoire, culture et éducation ; aucun service de coiffure à vocation commerciale
 
 Le projet explore les coiffes féminines, masculines et portées par tous les genres, ainsi que les usages quotidiens, festifs, cérémoniels, rituels, professionnels, militaires, religieux et symboliques. Les notices peuvent aussi documenter les variantes de noms, les matériaux, les techniques, les outils et les pratiques associées.
 
-## Statut et périmètre
+## 2. État actuel
 
 La version actuelle est un **prototype fonctionnel non exhaustif** :
 
-- 9 notices de coiffes représentatives ;
-- 11 entrées de glossaire ;
-- 5 articles de petite encyclopédie ;
-- des illustrations vectorielles locales pour chaque notice.
+- **18 notices de coiffes** : 9 notices familles et 9 notices rattachées à une famille ;
+- **11 entrées de glossaire** ;
+- **5 articles de petite encyclopédie** ;
+- **18 illustrations vectorielles locales**, une par notice ;
+- **21 définitions de sources**, dont **13 notices précises** avec datation et inventaire/cote ou référence ;
+- des pilotes documentaires en **Bretagne**, **Alsace**, pour les **usages professionnels ou militaires**, et pour le **Moyen Âge**.
 
-Les notices sont des amorces documentaires. Les portails institutionnels fournis dans les données sont des points d’entrée de recherche ; une notice d’objet précise, datée et créditée doit être ajoutée avant une publication patrimoniale définitive.
+Les notices initiales ont été enrichies avec des sources datées et identifiables, avec leurs limites explicitement indiquées. L’exhaustivité globale du catalogue n’est pas revendiquée.
 
-## Release `v0.2.0` — trace du 2026-12-22
+### Régions et périodes actuellement renseignées
 
-- La version `0.2.0` a été appliquée à `package.json` et `package-lock.json`, puis la PR #3 a été fusionnée dans `main`.
-- Commit de fusion : `a216c92aa2d7385330e0b06ea393f3d4300f5d35`.
-- La CI de `main` a réussi pour le typecheck, la validation des données et le build de production (run `51125762535`).
-- Le tag annoté `v0.2.0` a été créé et poussé sur ce commit de fusion.
-- La création de la release GitHub a été refusée avec le message exact : `Creating GitHub releases is not allowed.` La release n’a pas été créée par cette session.
-- Vérifications en lecture seule : API utilisateur `sheriffhomard`, dépôt public, permissions `admin`, `maintain` et `push` à `true`, lecture des releases possible. Les scopes OAuth n’ont pas été exposés, donc la permission d’écriture des releases n’a pas pu être confirmée.
-- Le blocage peut provenir de la session ou de l’outil plutôt que des permissions visibles du dépôt. La release GitHub reste à créer dans une session autorisée.
+- **Régions :** `ile-de-france`, `europe`, `france`, `bretagne`, `alsace`, `bearn` ;
+- **Périodes :** `moyen-age`, `temps-modernes`, `xixe`, `xxe`, `contemporain`.
 
-## Architecture technique
+Cette liste décrit les données actuelles, pas une couverture complète de la France ou de toutes les périodes. Certaines notices de variantes ont volontairement des tableaux `regions`, `publics`, `usages`, `outils` ou `pratiques` vides lorsque la source ne les atteste pas.
 
-- React 19 avec TypeScript strict ;
-- Vite pour le développement et le build ;
-- React Router pour la navigation ;
-- `vite-plugin-pwa` et Workbox pour l’installation et le hors ligne ;
-- données locales typées dans `src/data/` ;
-- CSS responsive et accessible ;
-- favoris dans `localStorage`, sans backend ni compte utilisateur.
+## 3. Travail déjà réalisé
 
-### Pages principales
+### 3.1 Application et architecture
 
+- Application React 19 avec TypeScript strict, Vite et React Router ;
 - catalogue avec recherche, filtres et tris ;
-- fiche détaillée d’une coiffe ;
-- frise chronologique ;
-- parcours par territoire ;
-- glossaire ;
-- encyclopédie et articles ;
-- favoris.
+- fiches détaillées, frise chronologique, parcours par territoire, glossaire, encyclopédie et favoris ;
+- PWA avec `vite-plugin-pwa` et Workbox, fonctionnement hors ligne après le premier chargement ;
+- favoris dans `localStorage`, sans backend ni compte utilisateur ;
+- CSS responsive et accessible, avec navigation clavier et styles de focus.
 
-### Relations entre les données
+### 3.2 Release `v0.2.0`
 
-Les notices `Coiffe` pointent vers des entrées `GlossaireEntry` et `ArticleEncyclopedie` via leurs identifiants. Les articles pointent également vers les coiffes et les termes du glossaire. Le script `scripts/validate-data.mjs` vérifie les images, les identifiants et les URL de sources.
+- La version `0.2.0` a été appliquée à `package.json` et `package-lock.json`, puis la PR #3 a été fusionnée dans `main` ;
+- commit de fusion du tag : `a216c92aa2d7385330e0b06ea393f3d4300f5d35` ;
+- la CI de `main` a réussi pour le typecheck, la validation des données et le build de production (run `51125762535`) ;
+- le tag annoté `v0.2.0` a été créé et poussé sur ce commit ;
+- la création initiale de la release GitHub a été refusée avec le message exact `Creating GitHub releases is not allowed.` ;
+- après octroi des droits d’écriture au compte GitHub CLI, la release a été créée et vérifiée :
+  [v0.2.0](https://github.com/sheriffhomard/coiffor/releases/tag/v0.2.0), non brouillon et non prérelease ;
+- les changements postérieurs à `v0.2.0` ne constituent pas une nouvelle release.
 
-## Règles documentaires non négociables
+### 3.3 Enrichissement documentaire
+
+- Ajout de **13 notices sources précises** dans `src/data/sources.ts`, avec titre, institution, URL, datation, inventaire/cote ou référence, crédit et limites ;
+- distinction entre objets textiles, notices d’inventaire Palissy, sculptures, dessins, enluminures, notices liturgiques et simples portails ;
+- enrichissement des notices familles `chaperon`, `coiffe-medievale`, `bonnet-nuit`, `bigoudene`, `coiffe-bretonne`, `coiffe-alsacienne`, `beret`, `kepi` et `toque` ;
+- ajout de neuf notices rattachées à une famille :
+  - `giz-fouen` ;
+  - `bonnet-bec-ried` ;
+  - `bonnet-bord-droit` ;
+  - `beret-conscrit` ;
+  - `kepi-modele-1867` ;
+  - `toque-jean-paul-cartal` ;
+  - `bonnet-nuit-chatellerault` ;
+  - `chaperon-saumur` ;
+  - `chaperon-dijon` ;
+- mise à jour des liens inverses entre notices, glossaire et articles pour les nouvelles notices.
+
+### 3.4 Modèle de données et interface
+
+- ajout des champs facultatifs `familleId` et `varianteLocale` à `Coiffe` ;
+- ajout des champs facultatifs `date`, `inventaire` et `reference` à `Source` ;
+- ajout d’un filtre **Catégorie de porteurs** et de la recherche dans les variantes et les publics ;
+- affichage des relations famille ↔ variantes dans les cartes et les fiches ;
+- affichage de **« Non précisé dans la source »** pour les publics, usages, territoires, outils ou pratiques non attestés ;
+- affichage séparé de la **licence** et du **statut d’utilisation** des images ;
+- mise à jour de la page d’accueil avec le statut explicite des reconstitutions.
+
+### 3.5 Illustrations
+
+- les 18 images sont des fichiers SVG locaux ;
+- les illustrations sont des reconstitutions ou reconstitutions schématiques originales ;
+- `licence` est `null` pour le moment ;
+- le statut indique un usage illustratif uniquement et l’absence de valeur de document historique ;
+- aucune image de collection sous droits n’a été copiée dans le projet ;
+- les nouvelles images schématiques sont fondées sur des descriptions textuelles et ne reproduisent pas les objets sources ;
+- nouveaux fichiers SVG : `beret-conscrit.svg`, `bonnet-bec-ried.svg`, `bonnet-bord-droit.svg`, `bonnet-nuit-chatellerault.svg`, `chaperon-dijon.svg`, `chaperon-saumur.svg`, `giz-fouen.svg`, `kepi-modele-1867.svg` et `toque-jean-paul-cartal.svg`.
+
+### 3.6 Validation et documentation
+
+- `scripts/validate-data.mjs` vérifie les images, les identifiants, les URL, les familles, les variantes et les liens entre données ;
+- une source avec `reference` ou `inventaire` doit avoir une `date` ;
+- une licence `null` doit être mentionnée dans `statutUtilisation` ;
+- les documents `README.md`, `CONTEXT.md` et `CHANGELOG.md` ont été mis à jour avec l’état actuel et les prochaines étapes.
+
+## 4. Inventaire des notices familles initiales
+
+| Notice | Périodes et territoires | Sources précises et limites |
+| --- | --- | --- |
+| **Chaperon** | Moyen Âge ; Île-de-France, Europe, France | Joconde `M0759003208` : chaperon liturgique du 4e quart du XVe siècle ; Joconde `01380007058` : relief du XIVe siècle, source iconographique. Les portails Cluny et Gallica restent des points d’entrée. |
+| **Coiffe médiévale** | Moyen Âge ; France, Europe | Enluminures `INI-D-76652` : femme ajustant sa coiffe, XIIIe–XIVe siècles, notice non illustrée ; Joconde `01380007058` : représentation iconographique. Pas d’objet textile autonome attesté par ces notices. |
+| **Bonnet de nuit** | Temps modernes, XIXe ; France, Europe | Joconde `M0846000865` : bonnet pour garçon en jersey blanc, XIXe siècle, utilisation au second semestre ; inventaires `1999.0.449`, `J.150`, `MC.1999.449`. Ne prouve pas une datation XVIe–XIXe siècle générale. |
+| **Bigoudène** | XIXe, XXe ; Bretagne, France | Palissy `IM29005540` : coiffe du Pays bigouden, première moitié du XXe siècle, enquête 2014, sans inventaire muséal distinct ; Joconde `M0205001087` : dessin de Pierre Cavellat de 1931–1934, droits réservés. |
+| **Coiffe bretonne** | XIXe, XXe ; Bretagne, France | Joconde `M08460036946` : coiffe du 3e quart du XIXe siècle, inventaire `2017.5.7` ; Palissy `IM29005580` : Giz Fouen de Rosporden, première moitié du XXe siècle, enquête 2015. |
+| **Coiffe alsacienne** | XIXe ; Alsace, France | Joconde `M0028002129` : bonnet à bec du Ried, 1er quart du XIXe siècle, inventaire `2009.8.1` ; Joconde `M0028001498` : bonnet à bord droit, 4e quart du XVIIIe et 1er quart du XIXe siècle, inventaire `R.90.70`. |
+| **Béret** | XIXe, XXe, contemporain ; Béarn, France, Europe | Atelier-Musée du Chapeau : béret de conscrit de 1928, inventaire `97.11.292`. Cet exemplaire n’est pas spécifiquement un béret béarnais. |
+| **Képi** | XIXe, XXe ; France, Europe | Joconde `M0144005156` : képi modèle 1867 de sous-lieutenant, 1867–1871, inventaire `96.2.194`. Ne suffit pas à dater tous les képis. |
+| **Toque de cuisine** | XIXe, XXe, contemporain ; France, Europe | Atelier-Musée du Chapeau : toque de Jean-Paul Cartal de 1976, inventaire `2007.1.1`. N’établit pas une règle universelle de hauteur ou de grade. |
+
+## 5. Inventaire des notices rattachées à une famille
+
+| Notice | Famille | Période et territoire | Source et limites |
+| --- | --- | --- | --- |
+| **Giz Fouen** | `coiffe-bretonne` | XXe ; Bretagne, France | Palissy `IM29005580`, première moitié du XXe siècle, enquête 2015. Usages, outils et catégories non tous précisés ; illustration schématique. |
+| **Bonnet à bec du Ried** | `coiffe-alsacienne` | XIXe ; Alsace, France | Joconde `M0028002129`, inventaire `2009.8.1`. Publics et usages non précisés ; illustration schématique. |
+| **Bonnet à bord droit** | `coiffe-alsacienne` | XVIIIe–XIXe ; Alsace, France | Joconde `M0028001498`, inventaire `R.90.70`. Publics et usages non précisés ; illustration schématique. |
+| **Béret de conscrit** | `beret` | XXe, 1928 ; territoire non précisé | Atelier-Musée du Chapeau, inventaire `97.11.292`. Jeunes gens, usages militaire et fête ; pas spécifiquement béarnais. |
+| **Képi modèle 1867** | `kepi` | XIXe ; territoire non déduit | Joconde `M0144005156`, inventaire `96.2.194`. Militaires, usages militaire et professionnel ; illustration schématique. |
+| **Toque de Jean-Paul Cartal** | `toque` | XXe, 1976 ; France | Atelier-Musée du Chapeau, inventaire `2007.1.1`. Cuisiniers, usage professionnel ; ne reproduit pas les signatures. |
+| **Bonnet de nuit pour garçon** | `bonnet-nuit` | XIXe ; France, Europe | Joconde `M0846000865`, inventaires `1999.0.449`, `J.150`, `MC.1999.449`. Garçons ; usages non précisés ; illustration schématique. |
+| **Chaperon liturgique de Saumur** | `chaperon` | Moyen Âge ; territoire non déduit | Joconde `M0759003208`, inventaires `919.13.3.149`, `Lair 591 E`, `Lair 652 E`. Usage religieux ; ne documente pas nécessairement le chaperon séculier. |
+| **Chaperon sur le relief de Dijon** | `chaperon` | Moyen Âge ; France | Joconde `01380007058`, inventaire `Arb.1182`. Source iconographique représentant hommes et femmes ; pas un objet textile. |
+
+## 6. Registre des sources précises ajoutées
+
+| Clé dans `sources.ts` | Référence / datation / inventaire | URL |
+| --- | --- | --- |
+| `bonnetNuitChatellerault` | Joconde `M0846000865` ; XIXe ; `1999.0.449`, `J.150`, `MC.1999.449` | https://pop.culture.gouv.fr/notice/joconde/M0846000865 |
+| `beretConscrit` | 1928 ; inventaire `97.11.292` | https://www.ateliermuseeduchapeau.com/collection/beret-de-conscrit/ |
+| `kepiNuits` | Joconde `M0144005156` ; 1867–1871 ; inventaire `96.2.194` | https://pop.culture.gouv.fr/notice/joconde/M0144005156 |
+| `toqueCuisinier` | 1976 ; inventaire `2007.1.1` | https://www.ateliermuseeduchapeau.com/collection/toque-de-cuisinier/ |
+| `chaperonSaumur` | Joconde `M0759003208` ; 4e quart du XVe ; `919.13.3.149`, `Lair 591 E`, `Lair 652 E` | https://pop.culture.gouv.fr/notice/joconde/M0759003208 |
+| `chaperonDijon` | Joconde `01380007058` ; XIVe ; inventaire `Arb.1182` | https://pop.culture.gouv.fr/notice/joconde/01380007058 |
+| `coiffePsautier` | Enluminures `INI-D-76652` ; XIIIe–XIVe ; Abbeville, BM `003` | https://pop.culture.gouv.fr/notice/enluminures/INI-D-76652 |
+| `coiffeUnterlindenRied` | Joconde `M0028002129` ; 1er quart du XIXe ; inventaire `2009.8.1` | https://pop.culture.gouv.fr/notice/joconde/M0028002129 |
+| `coiffeUnterlindenBordDroit` | Joconde `M0028001498` ; XVIIIe–XIXe ; inventaire `R.90.70` | https://pop.culture.gouv.fr/notice/joconde/M0028001498 |
+| `bigoudenPalissy` | Palissy `IM29005540` ; première moitié du XXe ; enquête 2014 | https://www.pop.culture.gouv.fr/notice/palissy/IM29005540 |
+| `bigoudenDessin` | Joconde `M0205001087` ; 1931–1934 ; inventaires `1994.5.34`, `94.5.34` | https://www.pop.culture.gouv.fr/notice/joconde/M0205001087 |
+| `coiffeBretonneChatellerault` | Joconde `M08460036946` ; 3e quart du XIXe ; inventaire `2017.5.7` | https://www.pop.culture.gouv.fr/notice/joconde/M08460036946 |
+| `coiffeRosporden` | Palissy `IM29005580` ; première moitié du XXe ; enquête 2015 | https://www.pop.culture.gouv.fr/notice/palissy/IM29005580 |
+
+Les huit autres définitions de sources sont des portails institutionnels ou des points d’entrée de recherche : Cluny, Gallica, Musée de Bretagne, Musées de Strasbourg, POP, Musée de l’Armée, quai Branly et Arts et Métiers.
+
+## 7. Règles documentaires non négociables
 
 1. Une coiffe publiée doit avoir une image locale, un texte alternatif, une légende, un crédit connu et un statut d’utilisation.
 2. Une illustration générée ou une reconstitution doit être explicitement présentée comme telle ; elle ne constitue jamais une preuve historique.
@@ -63,8 +152,10 @@ Les notices `Coiffe` pointent vers des entrées `GlossaireEntry` et `ArticleEncy
 4. Distinguer les faits attestés, les hypothèses et les reconstitutions ; signaler les incertitudes.
 5. Privilégier les musées, bibliothèques, archives, collections numérisées et publications spécialisées.
 6. Ne pas prétendre que le catalogue est exhaustif tant que cette exhaustivité n’est pas vérifiable.
+7. Ne pas utiliser une image de collection sans vérifier ses droits, son crédit et sa licence.
+8. Ne pas laisser une image générique ou un placeholder à la place d’une image de coiffe.
 
-## Commandes de vérification
+## 8. Commandes de vérification et CI
 
 ```bash
 npm ci
@@ -76,15 +167,48 @@ npm run preview
 
 La CI GitHub Actions est définie dans `.github/workflows/ci.yml`. Elle exécute le typecheck, la validation des données et le build de production sur les pull requests et les pushes vers `main`.
 
-## Limites connues
+Vérifications automatisées réalisées lors du dernier contrôle :
 
-- Les illustrations du prototype sont des reconstitutions originales ; leur licence n’est pas renseignée et leur statut d’utilisation est affiché à la place.
-- Les notices initiales doivent être reliées à des notices d’objets précises.
-- Le hors ligne est disponible après le premier chargement et l’enregistrement du service worker.
-- Les liens externes vers les sources nécessitent une connexion.
-- Les favoris sont locaux à l’appareil et ne sont pas synchronisés.
+- `npm run typecheck` : réussi ;
+- `npm run validate:data` : réussi, 18 coiffes, 11 termes, 5 articles ;
+- `npm run build` : réussi ;
+- contrôle des relations : 9 familles et 9 notices rattachées à une famille.
 
-## Documents de référence
+Les tests manuels de clavier, de persistance des favoris et de parcours hors ligne ne sont pas documentés comme réalisés ; ils restent à effectuer dans le navigateur.
 
-- [README.md](README.md) : présentation, démarrage et guide d’enrichissement.
-- [CHANGELOG.md](CHANGELOG.md) : historique des évolutions.
+## 9. Limites connues
+
+- le catalogue n’est pas exhaustif pour la France entière ;
+- les régions et périodes renseignées sont inégales et certaines cases sont volontairement vides ;
+- plusieurs notices de variantes n’ont pas de publics, usages, outils ou pratiques attestés ;
+- certaines sources sont iconographiques, liturgiques ou des notices d’inventaire plutôt que des objets textiles ;
+- les illustrations sont des reconstitutions originales sans licence renseignée ;
+- aucune relecture experte n’a encore été réalisée ;
+- le hors ligne est disponible après le premier chargement et l’enregistrement du service worker ;
+- les liens externes vers les sources nécessitent une connexion ;
+- les favoris sont locaux à l’appareil et ne sont pas synchronisés ;
+- les changements postérieurs à `v0.2.0` ne sont pas inclus dans une nouvelle release.
+
+## 10. Prochaines étapes
+
+1. **Définir la matrice de couverture** régions × périodes, en incluant les outre-mer et en distinguant les données attestées des cases encore vides.
+2. **Continuer région par région** : terminer les pilotes Bretagne et Alsace, puis couvrir les autres régions métropolitaines et les outre-mer.
+3. **Avancer dans chaque région par périodes** : Moyen Âge, Temps modernes, XIXe, XXe et contemporain, sans déduire une absence historique d’une case vide.
+4. **Ajouter les variantes locales** avec `familleId`, `varianteLocale`, une source précise et des liens glossaire/encyclopédie cohérents.
+5. **Documenter les pratiques et catégories de porteurs** uniquement lorsque la source les atteste, en conservant les formulations sources et les incertitudes, et en harmonisant les vocabulaires sans effacer les termes sources.
+6. **Traiter les illustrations** : obtenir des images authentiques avec droits, crédit et licence vérifiés, ou conserver des reconstitutions explicitement signalées sans les présenter comme des documents historiques.
+7. **Compléter les objets textile médiévaux** et les notices d’objets autonomes lorsque des sources accessibles le permettent ; ne pas transformer une enluminure non illustrée en preuve visuelle.
+8. **Renforcer les contrôles** : couverture région × période, images, familles, sources, liens inverses et tests de navigation.
+9. **Effectuer les tests manuels** de clavier, de favoris et de hors ligne dans le navigateur.
+10. **Faire relire le catalogue par des spécialistes** avant toute revendication d’exhaustivité, puis préparer une nouvelle version, un tag et une release si nécessaire.
+11. **Mettre à jour la documentation à chaque vague** : compteurs, inventaire des notices, sources, limites, `README.md`, `CONTEXT.md` et `CHANGELOG.md`.
+12. **Finaliser le workflow Git** : vérifier les tests et la CI, fusionner sur `main` si nécessaire, committer et pousser les changements validés.
+
+## 11. Documents de référence
+
+- [README.md](README.md) : présentation, démarrage, modèle de données et guide d’enrichissement.
+- [CHANGELOG.md](CHANGELOG.md) : historique des versions et des évolutions.
+- `src/data/coiffes.ts` : notices et relations famille/variante.
+- `src/data/sources.ts` : sources et métadonnées documentaires.
+- `src/types.ts` : modèles TypeScript partagés.
+- `scripts/validate-data.mjs` : contrôles automatiques.

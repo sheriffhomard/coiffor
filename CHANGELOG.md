@@ -4,13 +4,45 @@ Toutes les modifications notables du projet sont documentées ici.
 
 ## [Non publié]
 
-### Release `v0.2.0` et permissions
+### Documentation
 
-- Préparation de la version `0.2.0` dans `package.json` et `package-lock.json`, puis fusion de la PR #3 dans `main`.
-- Création et push du tag annoté `v0.2.0` sur le commit de fusion `a216c92aa2d7385330e0b06ea393f3d4300f5d35`.
-- Création de la release GitHub refusée avec le message exact : `Creating GitHub releases is not allowed.` La release n’a pas été créée par cette session.
-- Vérifications en lecture seule : API utilisateur `sheriffhomard`, dépôt public, permissions `admin`, `maintain` et `push` à `true`, lecture des releases possible. Les scopes OAuth n’ont pas été exposés et la permission d’écriture des releases reste à confirmer.
-- Mise à jour de `CONTEXT.md` pour conserver la trace de ces événements et de leurs limites.
+- Refonte du `README.md` avec Markdown, icônes, badges, tableaux, état chiffré du catalogue et feuille de route.
+- Réécriture de `CONTEXT.md` avec l’inventaire des notices, les sources, les limites, les validations et toutes les prochaines étapes.
+- Mise à jour du présent `CHANGELOG.md`.
+
+### Catalogue et modèle de données
+
+- Passage de **9 notices familles initiales à 18 notices au total** : 9 familles et 9 notices rattachées à une famille.
+- Ajout des champs facultatifs `familleId` et `varianteLocale` pour documenter les variantes locales sans les fusionner dans un modèle générique.
+- Ajout des champs facultatifs `date`, `inventaire` et `reference` aux sources.
+- Ajout des notices :
+  - `giz-fouen` — Palissy `IM29005580` ;
+  - `bonnet-bec-ried` — Joconde `M0028002129` ;
+  - `bonnet-bord-droit` — Joconde `M0028001498` ;
+  - `beret-conscrit` — inventaire `97.11.292` ;
+  - `kepi-modele-1867` — Joconde `M0144005156` ;
+  - `toque-jean-paul-cartal` — inventaire `2007.1.1` ;
+  - `bonnet-nuit-chatellerault` — Joconde `M0846000865` ;
+  - `chaperon-saumur` — Joconde `M0759003208` ;
+  - `chaperon-dijon` — Joconde `01380007058`.
+- Enrichissement des notices familles avec des sources datées et identifiables, en conservant leurs incertitudes.
+- Ajout de **13 notices sources précises** dans `src/data/sources.ts`, soit 21 définitions de sources au total.
+
+### Sources et illustrations
+
+- Distinction entre objets textiles, notices d’inventaire Palissy, sculptures, dessins, enluminures, notices liturgiques et portails de recherche.
+- Ajout de neuf illustrations SVG locales pour les nouvelles notices.
+- Clarification de toutes les illustrations : reconstitutions originales ou schématiques, licence non renseignée pour le moment, usage illustratif uniquement et absence de valeur de document historique.
+- Aucune image de collection sous droits n’a été copiée.
+
+### Interface et validations
+
+- Ajout d’un filtre **Catégorie de porteurs** et de la recherche dans les variantes et les publics.
+- Affichage des relations famille ↔ variantes dans les cartes et les fiches.
+- Affichage de **« Non précisé dans la source »** pour les informations non attestées.
+- Affichage séparé de la licence et du statut d’utilisation des images.
+- Renforcement de `scripts/validate-data.mjs` : familles inconnues, variantes sans nom local, datations des sources identifiées et mention explicite d’une licence non renseignée.
+- Mise à jour des liens inverses entre notices, glossaire et articles.
 
 ## [0.2.0] - 2026-12-22
 
@@ -25,6 +57,14 @@ Toutes les modifications notables du projet sont documentées ici.
 - Refonte visuelle du README avec badges, émojis, tableaux et sommaire.
 - Création de `CONTEXT.md` pour documenter l’architecture, les règles et les limites du projet.
 - Création de `CHANGELOG.md`.
+
+### Release GitHub
+
+- Le tag annoté `v0.2.0` a été créé et poussé sur le commit de fusion `a216c92aa2d7385330e0b06ea393f3d4300f5d35`.
+- La création initiale de la release a été refusée avec le message exact `Creating GitHub releases is not allowed.`.
+- Après octroi des droits d’écriture au compte GitHub CLI, la release a été créée et vérifiée :
+  https://github.com/sheriffhomard/coiffor/releases/tag/v0.2.0
+- La release est publiée, non brouillon et non prérelease.
 
 ## [0.1.0] - 2026-12-22
 

@@ -2,18 +2,23 @@
 
 > 🧭 **Explorer les coiffes et couvre-chefs portés en France, du Moyen Âge à aujourd’hui.**
 >
-> 🏛️ Une application web progressive patrimoniale, historique, culturelle et éducative — pas un service de coiffure commerciale.
+> 🏛️ Une application web progressive patrimoniale, historique, culturelle et éducative — pas un service de coiffure à vocation commerciale.
 
 ![CI](https://github.com/sheriffhomard/coiffor/actions/workflows/ci.yml/badge.svg)
 
-> ⚠️ **Prototype documentaire non exhaustif.** Les notices sont des amorces à enrichir avec des notices d’objets précises. Les illustrations sont des reconstitutions originales, clairement identifiées comme telles.
+> ⚠️ **Prototype documentaire non exhaustif à l’échelle de toute la France.** Les notices sont des amorces sourcées, pas un inventaire complet de toutes les coiffes, régions, périodes, variantes ou pratiques.
+>
+> 🖼️ **Illustrations :** les images locales sont des reconstitutions ou reconstitutions schématiques originales. Leur licence n’est pas renseignée pour le moment ; leur statut d’utilisation est affiché dans les fiches.
 
 ## 📖 Sommaire
 
 - [🚀 Démarrage](#demarrage)
+- [📊 État actuel](#etat-actuel)
 - [✨ Fonctionnalités](#fonctionnalites)
 - [🗂️ Structure du projet](#structure)
+- [🧱 Modèle de données](#modele-de-donnees)
 - [🛠️ Enrichir le catalogue](#enrichissement)
+- [🗺️ Feuille de route](#feuille-de-route)
 - [💾 Favoris et hors ligne](#favoris)
 - [⚠️ Règles documentaires](#regles)
 - [✅ Vérifications](#verification)
@@ -26,16 +31,36 @@ Coiffes de France documente les coiffes féminines, masculines et portées par t
 
 Le catalogue couvre aussi, lorsque les sources le permettent, les variantes de noms, les matériaux, les techniques de coupe, de modelage et de façonnage, les outils, les gestes et les pratiques d’entretien.
 
-| 📚 Contenu initial | Volume |
-| --- | ---: |
-| 🗂️ Notices de coiffes illustrées | 9 |
-| 🔤 Entrées de glossaire | 11 |
-| 📖 Articles de petite encyclopédie | 5 |
-| 🖼️ Illustrations vectorielles locales | 9 |
+<a id="etat-actuel"></a>
+## 📊 État actuel
 
-## 🚀 Démarrage
+| 📚 Contenu | Volume / état |
+| --- | --- |
+| 🗂️ Notices de coiffes | **18** : 9 familles et 9 notices rattachées à une famille |
+| 🔤 Entrées de glossaire | **11** |
+| 📖 Articles de petite encyclopédie | **5** |
+| 🖼️ Illustrations vectorielles locales | **18** |
+| 🔗 Définitions de sources | **21**, dont **13 notices précises** avec datation et inventaire/cote ou référence |
+| 🗺️ Régions renseignées | Île-de-France, Europe, France, Bretagne, Alsace, Béarn — **couverture non exhaustive** |
+| ⏳ Périodes représentées | Moyen Âge, Temps modernes, XIXe siècle, XXe siècle, période contemporaine — couverture inégale |
+| 📦 Release GitHub | `v0.2.0` publiée ; les changements postérieurs ne constituent pas une nouvelle release |
+
+### 🆕 Variantes et notices ajoutées
+
+- 🧵 **Giz Fouen** — notice Palissy `IM29005580`, groupe de Rosporden ;
+- 🧵 **Bonnet à bec du Ried** — notice Joconde `M0028002129` ;
+- 🧵 **Bonnet à bord droit** — notice Joconde `M0028001498` ;
+- 🎩 **Béret de conscrit (1928)** — inventaire `97.11.292` ;
+- 🎖️ **Képi modèle 1867** — notice Joconde `M0144005156`, inventaire `96.2.194` ;
+- 👨‍🍳 **Toque de Jean-Paul Cartal (1976)** — inventaire `2007.1.1` ;
+- 🌙 **Bonnet de nuit pour garçon** — notice Joconde `M0846000865` ;
+- ⛪ **Chaperon liturgique de Saumur** — notice Joconde `M0759003208` ;
+- 🪨 **Chaperon sur le relief de Dijon** — notice Joconde `01380007058`, source iconographique.
+
+Les notices existantes ont été reliées à des sources datées et identifiables, avec leurs limites. certaines sources sont des objets textiles, d’autres des notices d’inventaire, des sculptures, des dessins ou des enluminures : elles ne sont pas interchangeables.
 
 <a id="demarrage"></a>
+## 🚀 Démarrage
 
 La stack privilégie la simplicité et la maintenabilité :
 
@@ -62,19 +87,19 @@ Ouvrir l’URL indiquée par Vite, généralement `http://localhost:5173`.
 | --- | --- |
 | `npm run dev` | Lancer le serveur de développement |
 | `npm run typecheck` | Vérifier les types TypeScript |
-| `npm run validate:data` | Contrôler les notices, les images et les liens entre données |
+| `npm run validate:data` | Contrôler les notices, les images, les familles et les liens entre données |
 | `npm run build` | Compiler la PWA de production dans `dist/` |
 | `npm run preview` | Prévisualiser le build de production |
 
-## ✨ Fonctionnalités
-
 <a id="fonctionnalites"></a>
+## ✨ Fonctionnalités
 
 | Icône | Fonctionnalité |
 | --- | --- |
 | 🗂️ | Catalogue en cartes avec image obligatoire |
-| 🔍 | Recherche insensible aux accents sur les noms, variantes, régions, périodes, matériaux, techniques et descriptions |
-| 🎛️ | Filtres par période, région, usage, type, matériau et technique |
+| 🔍 | Recherche insensible aux accents sur les noms, variantes, régions, périodes, publics, usages, matériaux, techniques et descriptions |
+| 🎛️ | Filtres par période, région, usage, catégorie de porteurs, type, matériau et technique |
+| 🔗 | Relations famille ↔ variantes locales visibles dans les fiches |
 | ↕️ | Tri alphabétique ou chronologique |
 | 📄 | Fiches détaillées avec datation, territoires, publics, usages, fabrication, outils, pratiques, incertitudes, sources et liens |
 | ⏳ | Frise chronologique du Moyen Âge à aujourd’hui |
@@ -84,9 +109,8 @@ Ouvrir l’URL indiquée par Vite, généralement `http://localhost:5173`.
 | ❤️ | Favoris persistants sur l’appareil |
 | 📱 | Installation PWA et utilisation hors ligne après le premier chargement |
 
-## 🗂️ Structure du projet
-
 <a id="structure"></a>
+## 🗂️ Structure du projet
 
 ```text
 src/
@@ -97,7 +121,7 @@ src/
   types.ts          modèles TypeScript partagés
   styles.css        direction visuelle et responsive
 public/
-  images/           illustrations locales
+  images/           18 illustrations SVG locales
   icons/            icônes de l’application installable
 scripts/
   validate-data.mjs contrôle automatique des données
@@ -105,28 +129,30 @@ scripts/
   ci.yml            typecheck, validation des données et build CI
 ```
 
-## 🛠️ Enrichir le catalogue
+<a id="modele-de-donnees"></a>
+## 🧱 Modèle de données
 
-<a id="enrichissement"></a>
+### 🗂️ Notices et familles
 
-L’enrichissement se fait progressivement, sans simuler une exhaustivité.
+L’interface `Coiffe` de `src/types.ts` permet de distinguer :
 
-### 🖼️ Ajouter une coiffe
+- une **famille** ou une notice générale, sans `familleId` ;
+- une **variante locale**, avec `familleId` et `varianteLocale` ;
+- les périodes, territoires, publics et usages attestés, sans les déduire lorsque la source ne les donne pas.
 
-1. Créer une image locale dans `public/images/`, par exemple `public/images/ma-coiffe.svg`.
-2. Optimiser le fichier pour le web et prévoir un texte alternatif descriptif.
-3. Ajouter une entrée typée dans `src/data/coiffes.ts` en respectant l’interface `Coiffe` de `src/types.ts`.
-4. Renseigner au minimum :
-   - `id`, `slug`, `nom` et `variantes` ;
-   - `type`, `periodes`, `datation`, `datationDebut` et `datationFin` ;
-   - `regions`, `publics` et `usages` ;
-   - `description` et `descriptionHistorique` ;
-   - `materiaux`, `fabrication`, `techniques`, `outils` et `pratiques` ;
-   - `incertitudes` pour signaler ce qui n’est pas attesté ;
-   - `image` avec `src`, `alt`, `legende`, `credit`, `licence` et `statutUtilisation` ;
-   - `sources`, `glossaireIds` et `encyclopedieIds`.
-5. Vérifier que chaque identifiant de glossaire et d’encyclopédie existe.
-6. Lancer `npm run typecheck`, `npm run validate:data` puis `npm run build`.
+### 🔗 Sources
+
+Une source peut contenir :
+
+- `titre` : titre exact de la page ou de la notice ;
+- `institution` : musée, bibliothèque, archive ou organisme ;
+- `url` : adresse stable et vérifiable ;
+- `note` : nature de la source et limite documentaire ;
+- `date` : datation de l’objet ou date de publication ;
+- `inventaire` : numéro d’inventaire ou cote de collection ;
+- `reference` : identifiant de notice Joconde, Enluminures, Palissy, etc.
+
+### 🖼️ Images
 
 Exemple de métadonnées d’image :
 
@@ -138,7 +164,7 @@ image: {
   credit: 'Nom de l’auteur ou de l’institution, si connu.',
   sourceUrl: undefined,
   licence: null,
-  statutUtilisation: 'Reconstitution illustrative, ne constitue pas un document historique. Licence non renseignée.'
+  statutUtilisation: 'Reconstitution originale sans licence renseignée pour le moment. Statut d’utilisation : usage illustratif uniquement ; ne constitue pas un document historique.'
 }
 ```
 
@@ -148,18 +174,33 @@ image: {
 >
 > Ne jamais présenter une image générée ou une reconstitution comme une preuve historique. Ne pas publier de fiche sans image, sans alt, sans crédit connu et sans statut d’utilisation clair.
 
+<a id="enrichissement"></a>
+## 🛠️ Enrichir le catalogue
+
+L’enrichissement se fait progressivement, sans simuler une exhaustivité.
+
+### 🖼️ Ajouter une coiffe ou une variante
+
+1. Créer ou choisir une image locale dans `public/images/`, avec un texte alternatif descriptif.
+2. Ajouter une entrée typée dans `src/data/coiffes.ts` en respectant `src/types.ts`.
+3. Renseigner au minimum :
+   - `id`, `slug`, `nom` et `variantes` ;
+   - pour une variante locale : `familleId` et `varianteLocale` ;
+   - `type`, `periodes`, `datation`, `datationDebut` et `datationFin` ;
+   - `regions`, `publics` et `usages` ;
+   - `description` et `descriptionHistorique` ;
+   - `materiaux`, `fabrication`, `techniques`, `outils` et `pratiques` ;
+   - `incertitudes` pour signaler ce qui n’est pas attesté ;
+   - `image` avec `src`, `alt`, `legende`, `credit`, `licence` et `statutUtilisation` ;
+   - `sources`, `glossaireIds` et `encyclopedieIds`.
+4. Vérifier que chaque identifiant de glossaire et d’encyclopédie existe.
+5. Lancer `npm run typecheck`, `npm run validate:data` puis `npm run build`.
+
 ### 🔗 Ajouter une source
 
 Les sources sont centralisées dans `src/data/sources.ts` pour les portails communs, ou déclarées directement dans la propriété `sources` d’une notice.
 
-Une source doit contenir :
-
-- `titre` : titre exact de la page ou de la notice ;
-- `institution` : musée, bibliothèque, archive ou organisme ;
-- `url` : adresse stable et vérifiable ;
-- `note` : précision utile, notamment le numéro d’inventaire ou la limite de la référence.
-
-Privilégier les musées, bibliothèques, archives, collections numérisées et publications spécialisées. Ne pas inventer une référence. Si seule une page générale est connue, l’indiquer explicitement comme point d’entrée de recherche et compléter avec la notice précise lors de l’enrichissement.
+Privilégier les musées, bibliothèques, archives, collections numérisées et publications spécialisées. Ne pas inventer une référence. Si seule une page générale est connue, l’indiquer explicitement comme point d’entrée de recherche. Une notice iconographique doit être distinguée d’un objet textile conservé.
 
 ### 🔤 Ajouter une entrée de glossaire
 
@@ -181,11 +222,22 @@ Puis relier la coiffe dans son tableau `glossaireIds`. Les liens sont générés
 
 Ajouter une entrée à `src/data/encyclopedie.ts` en respectant `ArticleEncyclopedie` : `id`, `slug`, `titre`, `resume`, `paragraphs`, `coiffeIds`, `glossaireIds` et `sources`.
 
-Relier ensuite l’identifiant de l’article dans les notices concernées avec `encyclopedieIds`.
+Relier ensuite l’identifiant de l’article dans les notices concernées avec `encyclopedieIds`, et mettre à jour les liens inverses.
 
-## 💾 Favoris et hors ligne
+<a id="feuille-de-route"></a>
+## 🗺️ Feuille de route
+
+1. **Définir la couverture visée** : matrice régions × périodes, en incluant les outre-mer et en distinguant les territoires réellement documentés des cases encore vides.
+2. **Continuer région par région** : terminer les pilotes Bretagne et Alsace, puis couvrir les autres régions métropolitaines et les outre-mer.
+3. **Dans chaque région, avancer par périodes** : Moyen Âge, Temps modernes, XIXe, XXe et contemporain, sans supposer qu’une case vide signifie une absence historique.
+4. **Ajouter les variantes locales** avec `familleId`, `varianteLocale`, une source précise et des liens glossaire/encyclopédie cohérents.
+5. **Documenter les pratiques et les catégories de porteurs** uniquement lorsque la source les atteste ; conserver les formulations sources et les incertitudes.
+6. **Traiter les illustrations** : obtenir des images authentiques avec droits, crédit et licence vérifiés, ou conserver des reconstitutions explicitement signalées sans les présenter comme des documents historiques.
+7. **Renforcer les contrôles** : couverture région × période, images, familles, sources, liens inverses et tests de navigation.
+8. **Faire relire le catalogue par des spécialistes** avant toute revendication d’exhaustivité, puis préparer une nouvelle version, un tag et une release si nécessaire.
 
 <a id="favoris"></a>
+## 💾 Favoris et hors ligne
 
 Les favoris sont enregistrés sous la clé `coiffes-de-france:favoris` dans le stockage local du navigateur. Ils ne sont pas synchronisés entre appareils.
 
@@ -198,46 +250,47 @@ Pour tester le mode hors ligne :
 
 Le service worker précharge les fichiers de l’application et les images locales. Les liens externes vers les sources nécessitent une connexion.
 
-## ⚠️ Règles documentaires
-
 <a id="regles"></a>
+## ⚠️ Règles documentaires
 
 - 🤝 Distinguer les faits attestés, les hypothèses et les reconstitutions.
 - 🕵️ Signaler les incertitudes dans le contenu.
 - 🏛️ Privilégier les sources institutionnelles et identifiables.
-- 🚫 Ne pas inventer les informations historiques, les dates, les régions, les techniques ou les sources.
+- 🚫 Ne pas inventer les informations historiques, les dates, les régions, les techniques, les sources, les auteurs ou les licences.
 - 🖼️ Ne pas laisser d’image cassée, générique ou de placeholder à la place de l’image d’une coiffe.
 - 📜 Rendre les crédits, les sources et les statuts d’utilisation visibles.
-
-## ✅ Vérifications
+- 🔒 Ne copier une image de collection que si ses droits et son utilisation sont vérifiés.
 
 <a id="verification"></a>
+## ✅ Vérifications
+
+Commandes de vérification :
+
+```bash
+npm ci
+npm run typecheck
+npm run validate:data
+npm run build
+npm run preview
+```
 
 Avant de publier :
 
 - `npm run typecheck` et `npm run build` passent ;
-- `npm run validate:data` ne signale aucune image manquante ou référence orpheline ;
+- `npm run validate:data` ne signale aucune image manquante, famille inconnue ou référence orpheline ;
 - toutes les images locales existent et ont un texte alternatif ;
 - aucune reconstitution n’est présentée comme un document historique ;
 - les crédits, sources et statuts d’utilisation sont visibles ;
+- toute source identifiée par une référence ou un inventaire a une datation, et toute licence non renseignée est explicitée dans le statut d’utilisation ;
 - la recherche, les filtres, les fiches, la frise, les territoires, le glossaire et l’encyclopédie sont navigables au clavier ;
 - les favoris persistent après rechargement ;
 - le manifeste, les icônes et le service worker sont présents dans `dist/` ;
-- le parcours hors ligne a été testé sur le serveur de prévisualisation.
+- le parcours hors ligne est testé sur le serveur de prévisualisation.
 
-La CI GitHub Actions exécute le typecheck, la validation des données et le build de production.
-
-## 🤝 Enrichissement recommandé
-
-- Relier chaque notice à une ou plusieurs notices d’objets avec inventaire, date et institution.
-- Remplacer progressivement les reconstitutions par des documents authentiques lorsque leurs droits le permettent.
-- Documenter les variantes locales sans les fusionner dans un modèle générique.
-- Ajouter les sources bibliographiques précises et les dates de consultation.
-- Faire relire les notices par des spécialistes avant de revendiquer une exhaustivité.
-
-## 📄 Documents associés
+La CI GitHub Actions exécute le typecheck, la validation des données et le build de production. Les tests manuels de clavier, de favoris et de hors ligne restent à vérifier dans le navigateur.
 
 <a id="documents"></a>
+## 📄 Documents associés
 
-- [🧭 CONTEXT.md](CONTEXT.md) — contexte technique, architecture et conventions du projet.
+- [🧭 CONTEXT.md](CONTEXT.md) — état détaillé, architecture, sources, limites et prochaines étapes.
 - [📼 CHANGELOG.md](CHANGELOG.md) — historique des versions et des évolutions.

@@ -5,14 +5,14 @@ export const glossaire: GlossaireEntry[] = [
     id: 'coiffe',
     terme: 'Coiffe',
     definition: 'Couvre-chef en tissu ou en une autre matière souple, ajusté ou non à la tête. Le terme recouvre des formes et des usages très différents selon les époques et les territoires.',
-    coiffeIds: ['coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'toque'],
+    coiffeIds: ['coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'toque', 'giz-fouen', 'bonnet-bec-ried', 'bonnet-bord-droit', 'bonnet-nuit-chatellerault', 'chaperon-dijon'],
     articleIds: ['histoire-couvre-chefs', 'materiaux-et-techniques']
   },
   {
     id: 'chaperon',
     terme: 'Chaperon',
     definition: 'Capuchon médiéval dont les formes et les modes de port ont évolué. Le mot ne suffit pas à dater ou localiser un exemplaire.',
-    coiffeIds: ['chaperon'],
+    coiffeIds: ['chaperon', 'chaperon-saumur', 'chaperon-dijon'],
     articleIds: ['histoire-couvre-chefs']
   },
   {
@@ -26,7 +26,7 @@ export const glossaire: GlossaireEntry[] = [
     id: 'dentelle',
     terme: 'Dentelle',
     definition: 'Ouvrage ajouré réalisé avec des fils et des techniques diverses. Sur une coiffe, elle peut être un élément de parure ou de finition.',
-    coiffeIds: ['bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne'],
+    coiffeIds: ['bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'bonnet-bord-droit'],
     articleIds: ['materiaux-et-techniques', 'traditions-bretonnes']
   },
   {
@@ -54,28 +54,28 @@ export const glossaire: GlossaireEntry[] = [
     id: 'coupe',
     terme: 'Coupe',
     definition: 'Traçage et découpe des pièces d’un vêtement ou d’un accessoire selon un patron ou une forme. La coupe conditionne le volume et l’ajustage.',
-    coiffeIds: ['chaperon', 'coiffe-medievale', 'bonnet-nuit', 'coiffe-alsacienne', 'kepi', 'toque'],
+    coiffeIds: ['chaperon', 'coiffe-medievale', 'bonnet-nuit', 'coiffe-alsacienne', 'kepi', 'toque', 'kepi-modele-1867'],
     articleIds: ['materiaux-et-techniques', 'metiers-et-symboles']
   },
   {
     id: 'beret',
     terme: 'Béret',
     definition: 'Bonnet souple généralement fabriqué à partir de feutre. Son histoire et sa diffusion ne se résument pas à une seule région.',
-    coiffeIds: ['beret'],
+    coiffeIds: ['beret', 'beret-conscrit'],
     articleIds: ['materiaux-et-techniques', 'metiers-et-symboles']
   },
   {
     id: 'kepi',
     terme: 'Képi',
     definition: 'Coiffe militaire à visière. Les modèles, les insignes et les règles de port varient selon les périodes et les armées.',
-    coiffeIds: ['kepi'],
+    coiffeIds: ['kepi', 'kepi-modele-1867'],
     articleIds: ['metiers-et-symboles', 'histoire-couvre-chefs']
   },
   {
     id: 'toque',
     terme: 'Toque',
     definition: 'Couvre-chef haut de cuisine, généralement en tissu. Ses usages et les codes associés de hauteur sont à documenter localement.',
-    coiffeIds: ['toque'],
+    coiffeIds: ['toque', 'toque-jean-paul-cartal'],
     articleIds: ['metiers-et-symboles']
   }
 ];

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Reconstitution schématique d’un chaperon sur un relief de Dijon</title>
+  <desc>Illustration originale d’un prototype fondée sur la description Joconde 01380007058 ; elle ne reproduit pas le relief funéraire.</desc>
+  <rect width="800" height="600" fill="#d7c6aa"/>
+  <rect x="90" y="70" width="620" height="460" fill="#e9dfcf" stroke="#b7a384" stroke-width="10"/>
+  <circle cx="290" cy="220" r="55" fill="#c7b79d"/>
+  <circle cx="510" cy="220" r="55" fill="#c7b79d"/>
+  <path d="M190 450c0-150 40-220 100-220s100 70 100 220Z" fill="#b7a384"/>
+  <path d="M410 450c0-150 40-220 100-220s100 70 100 220Z" fill="#b7a384"/>
+  <path d="M235 190c20-60 70-60 90 0l35 90c-45 25-85 25-125 0Z" fill="#8f7d64"/>
+  <path d="M455 190c20-60 70-60 90 0l35 90c-45 25-85 25-125 0Z" fill="#8f7d64"/>
+  <path d="M325 280c45 20 45 100 0 130M555 280c45 20 45 100 0 130" fill="none" stroke="#8f7d64" stroke-width="12"/>
+</svg>

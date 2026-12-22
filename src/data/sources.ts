@@ -50,5 +50,118 @@ export const sources = {
     institution: 'Conservatoire national des arts et métiers',
     url: 'https://www.arts-et-metiers.net/',
     note: recherche
+  },
+  bonnetNuitChatellerault: {
+    titre: 'bonnet de nuit — notice Joconde M0846000865',
+    institution: 'musée municipal de l’hôtel de Sully, Châtellerault — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/M0846000865',
+    date: 'XIXe siècle ; utilisation : seconde moitié du XIXe siècle',
+    inventaire: '1999.0.449 ; J.150 ; MC.1999.449',
+    reference: 'Joconde M0846000865',
+    note: 'Bonnet de nuit pour garçon en jersey blanc, coton/jersey. Crédit photographique : © musées de Châtellerault, Laetitia Briand. Cet exemplaire ne documente pas à lui seul une datation XVIe–XIXe siècle.'
+  },
+  beretConscrit: {
+    titre: 'Béret de conscrit',
+    institution: 'Atelier-Musée du Chapeau – La Chapellerie',
+    url: 'https://www.ateliermuseeduchapeau.com/collection/beret-de-conscrit/',
+    date: '1928',
+    inventaire: '97.11.292',
+    note: 'Béret rond et plat en velours noir, avec ruban tricolore et inscriptions « Honneur aux Conscrits » et « Classe 1928 ». Crédit photographique : Daniel Ulmer, Atelier-Musée du Chapeau. Cet exemplaire documente un béret de conscrit, pas spécifiquement un béret béarnais.'
+  },
+  kepiNuits: {
+    titre: 'képi (élément d’ensemble) ; uniforme — notice Joconde M0144005156',
+    institution: 'musée municipal de Nuits-Saint-Georges — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/M0144005156',
+    date: '1867–1871 ; deuxième moitié du XIXe siècle',
+    inventaire: '96.2.194',
+    reference: 'Joconde M0144005156',
+    note: 'Képi modèle 1867 de sous-lieutenant de la Garde nationale mobile. Crédit photographique : © Jean-Louis Bernuy. Cet exemplaire précis ne suffit pas à dater tous les képis.'
+  },
+  toqueCuisinier: {
+    titre: 'Toque de cuisinier',
+    institution: 'Atelier-Musée du Chapeau – La Chapellerie',
+    url: 'https://www.ateliermuseeduchapeau.com/collection/toque-de-cuisinier/',
+    date: '1976',
+    inventaire: '2007.1.1',
+    note: 'Toque de Jean-Paul Cartal, cuisinier à Firminy, en coton blanc plissé à la main. Crédit photographique : Daniel Ulmer, Atelier-Musée du Chapeau. Cet exemplaire n’établit pas une règle universelle de hauteur ou de grade.'
+  },
+  chaperonSaumur: {
+    titre: 'chape ; chaperon — notice Joconde M0759003208',
+    institution: 'château-musée de Saumur — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/M0759003208',
+    date: '4e quart du XVe siècle',
+    inventaire: '919.13.3.149 ; Lair 591 E ; Lair 652 E',
+    reference: 'Joconde M0759003208',
+    note: 'Chaperon liturgique en satin avec galon et frange en fils d’or. Crédit photographique : © Annie Tallier, Françoise Hau-Balignac. Objet textile liturgique ; ne documente pas nécessairement le capuchon médiéval séculier.'
+  },
+  chaperonDijon: {
+    titre: 'Relief funéraire orné de personnage — notice iconographique Joconde 01380007058',
+    institution: 'musée archéologique de Dijon — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/01380007058',
+    date: 'XIVe siècle ; second tiers du XIVe siècle',
+    inventaire: 'Arb.1182',
+    reference: 'Joconde 01380007058',
+    note: 'Sculpture représentant une coiffe et un chaperon prolongé par une visagière. Crédit photographique : © François Perrodin. Notice iconographique, pas une coiffe textile conservée.'
+  },
+  coiffePsautier: {
+    titre: 'Psautier à l’usage de l’abbaye Saint-Josse-sur-Mer — Femme ajustant sa coiffe devant un miroir',
+    institution: 'Abbeville, Bibliothèque municipale — base Enluminures / POP',
+    url: 'https://pop.culture.gouv.fr/notice/enluminures/INI-D-76652',
+    date: 'XIIIe–XIVe siècles',
+    inventaire: 'Abbeville, Bibliothèque municipale, 003',
+    reference: 'Enluminures INI-D-76652 ; manuscrit INI-CM-40',
+    note: 'Enluminure représentant une femme ajustant sa coiffe. Mentions légales : © Institut de recherche et d’histoire des textes - CNRS. Notice non illustrée ; source iconographique, pas un objet textile autonome.'
+  },
+  coiffeUnterlindenRied: {
+    titre: 'coiffe — bonnet à bec du Ried ou de la Hardt (Joconde M0028002129)',
+    institution: 'musée d’Unterlinden, Colmar — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/M0028002129',
+    date: '1er quart du XIXe siècle',
+    inventaire: '2009.8.1',
+    reference: 'Joconde M0028002129',
+    note: 'Bonnet à bec en soie et parures métalliques, réalisé en Alsace. Crédit photographique : © Musée Unterlinden Colmar / Frantisek Zvardon. Cet objet alsacien précis ne documente pas toutes les coiffes alsaciennes.'
+  },
+  coiffeUnterlindenBordDroit: {
+    titre: 'coiffe ; bonnet — bonnet à bord droit (Joconde M0028001498)',
+    institution: 'musée d’Unterlinden, Colmar — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/M0028001498',
+    date: '4e quart du XVIIIe siècle ; 1er quart du XIXe siècle',
+    inventaire: 'R.90.70',
+    reference: 'Joconde M0028001498',
+    note: 'Bonnet à bord droit en soie, coton, verre et métal, associé à la région de Colmar. Crédit photographique : © Frantisek Zvardon. Cet exemplaire ne documente pas toutes les variantes alsaciennes.'
+  },
+  bigoudenPalissy: {
+    titre: 'LA BIGOUDENN — notice Palissy IM29005540',
+    institution: 'Inventaire du patrimoine mobilier — Région Bretagne / POP',
+    url: 'https://www.pop.culture.gouv.fr/notice/palissy/IM29005540',
+    date: '1ère moitié du XXe siècle ; enquête de 2014',
+    reference: 'Palissy IM29005540',
+    note: 'Coiffe du Pays bigouden, localisée à Pont-l’Abbé. Mentions légales : © Association Ijin ha spered ar vro ; © Région Bretagne. Notice d’inventaire Palissy ; aucun numéro d’inventaire muséal distinct n’est affiché.'
+  },
+  bigoudenDessin: {
+    titre: 'Bigoudène — dessin de Pierre Cavellat (Joconde M0205001087)',
+    institution: 'musée de Pont-Aven — base Joconde / POP',
+    url: 'https://www.pop.culture.gouv.fr/notice/joconde/M0205001087',
+    date: '1931–1934 ; première moitié du XXe siècle',
+    inventaire: '1994.5.34 ; 94.5.34',
+    reference: 'Joconde M0205001087',
+    note: 'Dessin à l’encre et à l’aquarelle représentant une bigoudène, et non l’objet textile lui-même. Crédit : tous droits réservés — Photo Musée de Pont-Aven ; artiste sous droits.'
+  },
+  coiffeBretonneChatellerault: {
+    titre: 'coiffe — notice Joconde M08460036946',
+    institution: 'musée municipal de l’hôtel de Sully, Châtellerault — base Joconde / POP',
+    url: 'https://www.pop.culture.gouv.fr/notice/joconde/M08460036946',
+    date: '3e quart du XIXe siècle',
+    inventaire: '2017.5.7',
+    reference: 'Joconde M08460036946',
+    note: 'Coiffe en coton, mousseline, tulle, gaze, broderie blanche et dentelle, avec la Bretagne comme lieu d’exécution ou d’utilisation. Crédit photographique : © musées de Châtellerault, Laetitia Briand. Cet exemplaire ne documente pas toutes les coiffes bretonnes.'
+  },
+  coiffeRosporden: {
+    titre: 'La GIZ FOUEN — notice Palissy IM29005580',
+    institution: 'Inventaire du patrimoine mobilier — Région Bretagne / POP',
+    url: 'https://www.pop.culture.gouv.fr/notice/palissy/IM29005580',
+    date: '1ère moitié du XXe siècle ; enquête de 2015',
+    reference: 'Palissy IM29005580',
+    note: 'Coiffe « Giz Fouen » localisée à Rosporden, avec une description de ses variantes locales. Mentions légales : © Association Ijin ha spered ar vro ; © Région Bretagne. Notice d’inventaire Palissy ; aucun numéro d’inventaire muséal distinct n’est affiché.'
   }
 } satisfies Record<string, Source>;
