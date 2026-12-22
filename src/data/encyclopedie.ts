@@ -1,0 +1,77 @@
+import type { ArticleEncyclopedie } from '../types';
+import { sources } from './sources';
+
+export const articles: ArticleEncyclopedie[] = [
+  {
+    id: 'histoire-couvre-chefs',
+    slug: 'histoire-des-couvre-chefs',
+    titre: 'Histoire des couvre-chefs en France',
+    resume: 'Comment les matières, les techniques et les codes sociaux transforment les formes du Moyen Âge à aujourd’hui.',
+    paragraphs: [
+      'Du capuchon médiéval aux uniformes et aux coiffes régionales, les couvre-chefs racontent des histoires de protection, de statut, de foi et d’appartenance. Cette introduction ne propose pas une chronologie exhaustive : elle donne des repères pour lire les notices du catalogue.',
+      'Une forme ne suffit jamais à établir une date. Il faut croiser une image, une notice de musée, une mention d’archive et, lorsque c’est possible, une analyse des matériaux. Les termes peuvent aussi changer de sens d’un territoire à l’autre.',
+      'Les fiches de ce prototype distinguent les informations générales des points qui restent à vérifier. Elles invitent à consulter les collections plutôt qu’à présenter une reconstitution comme une preuve.'
+    ],
+    coiffeIds: ['chaperon', 'coiffe-medievale', 'kepi'],
+    glossaireIds: ['coiffe', 'chaperon', 'kepi'],
+    sources: [sources.cluny, sources.gallica, sources.arme]
+  },
+  {
+    id: 'materiaux-et-techniques',
+    slug: 'materiaux-outils-techniques',
+    titre: 'Matériaux, outils et gestes',
+    resume: 'Lin, feutre, dentelle, coupe et façonnage : comprendre les savoir-faire derrière les formes.',
+    paragraphs: [
+      'Une coiffe est aussi un objet fabriqué. Le choix d’un tissu, la préparation des fibres, la coupe des panneaux et les finitions à la main influent sur sa forme, son entretien et sa durée de vie.',
+      'Le feutrage transforme des fibres en une matière compactée ; le façonnage lui donne ensuite une silhouette. La dentelle et la broderie ajoutent des valeurs esthétiques et parfois symboliques. Ces techniques ne sont pas exclusives d’une région ou d’une période.',
+      'Les outils — ciseaux, aiguilles, patrons, formes de modelage ou machines à coudre — doivent être rattachés à une pratique précise. Une liste générique ne remplace pas l’inventaire d’un atelier.'
+    ],
+    coiffeIds: ['coiffe-medievale', 'bigoudene', 'coiffe-bretonne', 'beret', 'toque'],
+    glossaireIds: ['lin', 'feutre', 'dentelle', 'coupe', 'faconnage'],
+    sources: [sources.bretagne, sources.patrimoine, sources.quaiBranly]
+  },
+  {
+    id: 'traditions-bretonnes',
+    slug: 'traditions-coiffes-bretonnes',
+    titre: 'Traditions des coiffes bretonnes',
+    resume: 'Diversité des formes, des dentelles et des usages dans les sociétés bretonnes.',
+    paragraphs: [
+      'En Bretagne, la coiffe ne désigne pas un modèle unique. Les formes changent selon les localités, les occasions et les générations. La bigoudène est une entrée parmi d’autres dans cette diversité.',
+      'Le port de fête, le travail quotidien et les rituels ne doivent pas être confondus. Les collections et les enquêtes de terrain permettent de documenter ces différences, plutôt que de figer une image idéalisée du costume.',
+      'Les notices de ce catalogue sont des points de départ. Pour une publication patrimoniale, chaque variante devrait être reliée à une notice locale datée et créditée.'
+    ],
+    coiffeIds: ['bigoudene', 'coiffe-bretonne'],
+    glossaireIds: ['bigoudene', 'coiffe', 'dentelle'],
+    sources: [sources.bretagne, sources.patrimoine]
+  },
+  {
+    id: 'alsace-traditions',
+    slug: 'coiffes-traditions-alsaciennes',
+    titre: 'Coiffes et traditions alsaciennes',
+    resume: 'Les coiffes alsaciennes comme entrées dans l’histoire des costumes et des transmissions locales.',
+    paragraphs: [
+      'Les coiffes alsaciennes s’inscrivent dans des ensembles vestimentaires régionaux. Leur lecture demande d’observer les plis, les dentelles, les rubans et les manières de les porter.',
+      'Les influences et les circulations entre territoires doivent être étudiées avec prudence. Une ressemblance formelle ne prouve pas, à elle seule, une origine commune.',
+      'Le Musée alsacien et les archives locales sont des portes d’entrée pour identifier les variantes et leurs contextes d’usage.'
+    ],
+    coiffeIds: ['coiffe-alsacienne'],
+    glossaireIds: ['coiffe', 'dentelle', 'coupe'],
+    sources: [sources.alsace, sources.patrimoine]
+  },
+  {
+    id: 'metiers-et-symboles',
+    slug: 'coiffes-metiers-symboles',
+    titre: 'Coiffes de métiers et symboles',
+    resume: 'Képi, béret et toque : quand le couvre-chef signale une fonction ou une appartenance.',
+    paragraphs: [
+      'Certains couvre-chefs dépassent leur usage pratique pour devenir des signes. Le képi renvoie à une institution militaire, la toque à un environnement de cuisine et le béret à des pratiques partagées et à des imaginaires.',
+      'Ces significations ne sont pas figées. Elles dépendent des règles, des époques et des groupes qui les portent. Un insigne ou une forme doit être décrit avant d’être interprété.',
+      'Les fiches associées restent des notices de travail : elles signalent les incertitudes et orientent vers des collections institutionnelles.'
+    ],
+    coiffeIds: ['kepi', 'beret', 'toque'],
+    glossaireIds: ['kepi', 'beret', 'toque', 'feutre'],
+    sources: [sources.arme, sources.artsMetiers, sources.quaiBranly]
+  }
+];
+
+export const getArticle = (slug: string) => articles.find((article) => article.slug === slug);

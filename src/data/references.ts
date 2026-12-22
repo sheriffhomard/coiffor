@@ -1,0 +1,43 @@
+import type { Periode, Region } from '../types';
+
+export const periodes: Periode[] = [
+  { id: 'moyen-age', label: 'Moyen Âge', debut: 500, fin: 1499 },
+  { id: 'temps-modernes', label: 'Temps modernes', debut: 1500, fin: 1799 },
+  { id: 'xixe', label: 'XIXe siècle', debut: 1800, fin: 1899 },
+  { id: 'xxe', label: 'XXe siècle', debut: 1900, fin: 1999 },
+  { id: 'contemporain', label: 'Aujourd’hui', debut: 2000, fin: 2100 }
+];
+
+export const regions: Region[] = [
+  { id: 'france', label: 'France', description: 'Pratiques et formes présentes sur le territoire français, sans appartenance régionale unique.' },
+  { id: 'europe', label: 'Europe', description: 'Circulations et ressemblances avec des pratiques européennes plus larges.' },
+  { id: 'ile-de-france', label: 'Île-de-France', description: 'Repères associés aux cours, aux villes et aux échanges du royaume.' },
+  { id: 'bretagne', label: 'Bretagne', description: 'Traditions textiles et coiffes régionales, avec de nombreuses variantes locales.' },
+  { id: 'alsace', label: 'Alsace', description: 'Coiffes et costumes traditionnels des sociétés alsaciennes.' },
+  { id: 'bearn', label: 'Béarn', description: 'Savoirs textile et formes associées au béret béarnais.' }
+];
+
+export const typeLabels: Record<string, string> = {
+  'capuchon': 'Capuchon',
+  'coiffe': 'Coiffe',
+  'bonnet': 'Bonnet',
+  'beret': 'Béret',
+  'kepi': 'Képi',
+  'toque': 'Toque'
+};
+
+export const usageLabels: Record<string, string> = {
+  'quotidien': 'Quotidien',
+  'fete': 'Fête',
+  'ceremonie': 'Cérémonie',
+  'religieux': 'Religieux',
+  'professionnel': 'Professionnel',
+  'militaire': 'Militaire',
+  'symbolique': 'Symbolique',
+  'rituel': 'Rituel'
+};
+
+export const periodeLabel = (id: string) => periodes.find((periode) => periode.id === id)?.label ?? id;
+export const regionLabel = (id: string) => regions.find((region) => region.id === id)?.label ?? id;
+export const usageLabel = (id: string) => usageLabels[id] ?? id;
+export const typeLabel = (id: string) => typeLabels[id] ?? id;
