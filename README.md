@@ -36,12 +36,12 @@ Le catalogue couvre aussi, lorsque les sources le permettent, les variantes de n
 
 | 📚 Contenu | Volume / état |
 | --- | --- |
-| 🗂️ Notices de coiffes | **39** : 13 familles et 26 notices rattachées à une famille |
-| 🔤 Entrées de glossaire | **14** |
-| 📖 Articles de petite encyclopédie | **9** |
-| 🖼️ Illustrations vectorielles locales | **39** |
-| 🔗 Définitions de sources | **38**, dont **30 notices précises** avec datation et inventaire/cote ou référence |
-| 🗺️ Régions renseignées | Île-de-France, Europe, France, Bretagne, Alsace, Béarn, Poitou, Normandie, Corse, Guyane, Antilles, Bourgogne — **couverture non exhaustive** |
+| 🗂️ Notices de coiffes | **43** : 14 familles et 29 notices rattachées à une famille |
+| 🔤 Entrées de glossaire | **15** |
+| 📖 Articles de petite encyclopédie | **10** |
+| 🖼️ Illustrations vectorielles locales | **43** |
+| 🔗 Définitions de sources | **41**, dont **33 notices précises** avec datation et inventaire/cote ou référence |
+| 🗺️ Régions renseignées | Île-de-France, Europe, France, Bretagne, Alsace, Béarn, Poitou, Normandie, Corse, Guyane, Antilles, Bourgogne, Ain / Pays de l’Ain — **couverture non exhaustive** |
 | ⏳ Périodes représentées | Moyen Âge, Temps modernes, XIXe siècle, XXe siècle, période contemporaine — couverture inégale |
 | 📦 Release GitHub | `v0.2.0` publiée ; les changements postérieurs ne constituent pas une nouvelle release |
 
@@ -77,6 +77,10 @@ Le catalogue couvre aussi, lorsque les sources le permettent, les variantes de n
 - 🧵 **Coiffe mâconnaise type A** — 1er quart du XXe siècle ;
 - 🧵 **Coiffe mâconnaise type B atypique** — 4e quart du XIXe siècle ;
 - 🧵 **Coiffe mâconnaise type C atypique** — 4e quart du XIXe siècle.
+- 🧵 **Coiffe de l’Ain** — famille documentaire reliée aux notices Joconde `0964-003803`, `0964-003802` et `0964-003783` ;
+- 🧵 **Coiffe en satin de Pont-de-Vaux** — XIXe siècle, inventaire `D 86.840` ;
+- 🧵 **Coiffe de femme mariée de Pont-de-Vaux** — XIXe siècle, inventaire `D 86.867` ;
+- 🧵 **Coiffe à ruche et mentonnière de l’Ain** — XIXe siècle, inventaire `D 86.841`.
 
 Les notices ont été reliées à des sources datées et identifiables, avec leurs limites. Certaines sources sont des objets textiles, d’autres des notices d’inventaire, des sculptures, des dessins ou des enluminures : elles ne sont pas interchangeables.
 
@@ -142,7 +146,7 @@ src/
   types.ts          modèles TypeScript partagés
   styles.css        direction visuelle et responsive
 public/
-  images/           39 illustrations SVG locales
+  images/           43 illustrations SVG locales
   icons/            icônes de l’application installable
 scripts/
   validate-data.mjs contrôle automatique des données

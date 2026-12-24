@@ -5,8 +5,8 @@ export const glossaire: GlossaireEntry[] = [
     id: 'coiffe',
     terme: 'Coiffe',
     definition: 'Couvre-chef en tissu ou en une autre matière souple, ajusté ou non à la tête. Le terme recouvre des formes et des usages très différents selon les époques et les territoires.',
-    coiffeIds: ['coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'toque', 'giz-fouen', 'bonnet-bec-ried', 'bonnet-bord-droit', 'bonnet-nuit-chatellerault', 'toque-jean-paul-cartal', 'chaperon-dijon', 'kapenn-cap-sizun', 'chikolodenn-leon', 'coiffe-ploeuc-sur-lie', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen', 'coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'cayon-vienne-saint-pierre-saint-savin', 'coiffe-normande', 'coiffe-type-normande', 'coiffe-mousseline-tulle', 'bonnet-rond-eure', 'representations-coiffes', 'portrait-femme-corse', 'creole-de-cayenne', 'deux-antillaises', 'coiffe-macon', 'coiffe-macon-type-a', 'coiffe-macon-type-b', 'coiffe-macon-type-c'],
-    articleIds: ['histoire-couvre-chefs', 'materiaux-et-techniques', 'traditions-bretonnes', 'alsace-traditions', 'traditions-poitevines', 'traditions-normandes', 'representations-iconographiques', 'traditions-bourguignonnes']
+    coiffeIds: ['coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'toque', 'giz-fouen', 'bonnet-bec-ried', 'bonnet-bord-droit', 'bonnet-nuit-chatellerault', 'toque-jean-paul-cartal', 'chaperon-dijon', 'kapenn-cap-sizun', 'chikolodenn-leon', 'coiffe-ploeuc-sur-lie', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen', 'coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'cayon-vienne-saint-pierre-saint-savin', 'coiffe-normande', 'coiffe-type-normande', 'coiffe-mousseline-tulle', 'bonnet-rond-eure', 'representations-coiffes', 'portrait-femme-corse', 'creole-de-cayenne', 'deux-antillaises', 'coiffe-macon', 'coiffe-macon-type-a', 'coiffe-macon-type-b', 'coiffe-macon-type-c', 'coiffe-ain', 'coiffe-pont-de-vaux-satin', 'coiffe-pont-de-vaux-mariee', 'coiffe-ain-ruche'],
+    articleIds: ['histoire-couvre-chefs', 'materiaux-et-techniques', 'traditions-bretonnes', 'alsace-traditions', 'traditions-poitevines', 'traditions-normandes', 'representations-iconographiques', 'traditions-bourguignonnes', 'traditions-ain']
   },
   {
     id: 'chaperon',
@@ -26,8 +26,8 @@ export const glossaire: GlossaireEntry[] = [
     id: 'dentelle',
     terme: 'Dentelle',
     definition: 'Ouvrage ajouré réalisé avec des fils et des techniques diverses. Sur une coiffe, elle peut être un élément de parure ou de finition.',
-    coiffeIds: ['bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'bonnet-bord-droit', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen', 'coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'coiffe-normande', 'bonnet-rond-eure', 'coiffe-macon', 'coiffe-macon-type-a', 'coiffe-macon-type-b', 'coiffe-macon-type-c'],
-    articleIds: ['materiaux-et-techniques', 'traditions-bretonnes', 'alsace-traditions', 'traditions-poitevines', 'traditions-normandes', 'traditions-bourguignonnes']
+    coiffeIds: ['bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'bonnet-bord-droit', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen', 'coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'coiffe-normande', 'bonnet-rond-eure', 'coiffe-macon', 'coiffe-macon-type-a', 'coiffe-macon-type-b', 'coiffe-macon-type-c', 'coiffe-ain', 'coiffe-pont-de-vaux-satin', 'coiffe-pont-de-vaux-mariee', 'coiffe-ain-ruche'],
+    articleIds: ['materiaux-et-techniques', 'traditions-bretonnes', 'alsace-traditions', 'traditions-poitevines', 'traditions-normandes', 'traditions-bourguignonnes', 'traditions-ain']
   },
   {
     id: 'lin',
@@ -91,6 +91,13 @@ export const glossaire: GlossaireEntry[] = [
     definition: 'Ensemble de coiffes mâconnaises documentées par objets, avec des types A, B atypique et C atypique, des broderies blanches et des dentelles.',
     coiffeIds: ['coiffe-macon', 'coiffe-macon-type-a', 'coiffe-macon-type-b', 'coiffe-macon-type-c'],
     articleIds: ['traditions-bourguignonnes', 'materiaux-et-techniques']
+  },
+  {
+    id: 'coiffe-ain',
+    terme: 'Coiffe de l’Ain',
+    definition: 'Ensemble de coiffes de l’Ain documentées par objets, avec des formes de ruche, de mentonnière, de satin, de mousseline et de dentelle.',
+    coiffeIds: ['coiffe-ain', 'coiffe-pont-de-vaux-satin', 'coiffe-pont-de-vaux-mariee', 'coiffe-ain-ruche'],
+    articleIds: ['traditions-ain', 'materiaux-et-techniques']
   },
   {
     id: 'toque',

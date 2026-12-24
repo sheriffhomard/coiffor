@@ -313,5 +313,32 @@ export const sources = {
     inventaire: '89.70.251',
     reference: 'Joconde 01390019229',
     note: 'Coiffe mâconnaise type C atypique à passe plate, avec broderie blanche de bouquets ajourés, dentelle, fond plissé et deux brides. Association à la Saône-et-Loire et utilisation à Tournus. Crédit : © Dijon, musée de la vie bourguignonne, © Service des musées de France, 2011 ; photo © Anonyme.'
+  },
+  ainSatin: {
+    titre: 'coiffe — notice Joconde 0964-003803',
+    institution: 'musées des Pays de l’Ain, Bourg-en-Bresse — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/0964-003803',
+    date: 'XIXe siècle',
+    inventaire: 'D 86.840',
+    reference: 'Joconde 0964-003803',
+    note: 'Coiffe en satin avec dentelle aux fuseaux, associée à l’Ain et à une utilisation à Pont-de-Vaux. Utilisation : vêtement, couvre-chef. Crédit : © Musées des Pays de l’Ain, © Direction des Musées de France, 1999 ; photo © Georges Alves, reproduction soumise à autorisation.'
+  },
+  ainMariee: {
+    titre: 'coiffe de femme mariée — notice Joconde 0964-003802',
+    institution: 'musées des Pays de l’Ain, Bourg-en-Bresse — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/0964-003802',
+    date: 'XIXe siècle',
+    inventaire: 'D 86.867',
+    reference: 'Joconde 0964-003802',
+    note: 'Coiffe de femme mariée dont la ruche se prolonge en mentonnière sous le cou, avec broderie, dentelle et mousseline. Exécution à Pont-de-Vaux, dans l’Ain. Utilisation : vêtement, couvre-chef. Crédit : © Musées des Pays de l’Ain, © Direction des Musées de France, 1999.'
+  },
+  ainRuche: {
+    titre: 'coiffe à ruche et mentonnière — notice Joconde 0964-003783',
+    institution: 'musées des Pays de l’Ain, Bourg-en-Bresse — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/0964-003783',
+    date: 'XIXe siècle',
+    inventaire: 'D 86.841',
+    reference: 'Joconde 0964-003783',
+    note: 'Coiffe avec rangs de ruche tuyautés formant une mentonnière boutonnée, en batiste de lin, avec broderie et dentelle. Utilisation dans l’Ain. Crédit : © Musées des Pays de l’Ain, © Direction des Musées de France, 1999 ; photo © Georges Alves, reproduction soumise à autorisation.'
   }
 } satisfies Record<string, Source>;

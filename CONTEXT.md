@@ -14,19 +14,19 @@ Le projet explore les coiffes féminines, masculines et portées par tous les ge
 
 La version actuelle est un **prototype fonctionnel non exhaustif** :
 
-- **39 notices de coiffes** : 13 notices familles et 26 notices rattachées à une famille ;
-- **14 entrées de glossaire** ;
-- **9 articles de petite encyclopédie** ;
-- **39 illustrations vectorielles locales**, une par notice ;
-- **38 définitions de sources**, dont **30 notices précises** avec datation et inventaire/cote ou référence ;
-- des pilotes documentaires en **Bretagne**, **Alsace**, **Poitou**, **Normandie** et **Bourgogne**, pour les **usages professionnels ou militaires**, et pour le **Moyen Âge** ;
+- **43 notices de coiffes** : 14 notices familles et 29 notices rattachées à une famille ;
+- **15 entrées de glossaire** ;
+- **10 articles de petite encyclopédie** ;
+- **43 illustrations vectorielles locales**, une par notice ;
+- **41 définitions de sources**, dont **33 notices précises** avec datation et inventaire/cote ou référence ;
+- des pilotes documentaires en **Bretagne**, **Alsace**, **Poitou**, **Normandie**, **Bourgogne** et **Ain / Pays de l’Ain**, pour les **usages professionnels ou militaires**, et pour le **Moyen Âge** ;
 - un ensemble de **représentations iconographiques en Corse, Guyane et Antilles**, explicitement distinct des objets textiles.
 
 Les notices ont été enrichies avec des sources datées et identifiables, avec leurs limites explicitement indiquées. L’exhaustivité globale du catalogue n’est pas revendiquée.
 
 ### Régions et périodes actuellement renseignées
 
-- **Régions :** `ile-de-france`, `europe`, `france`, `bretagne`, `alsace`, `bearn`, `poitou`, `normandie`, `corse`, `guyane`, `antilles`, `bourgogne` ;
+- **Régions :** `ile-de-france`, `europe`, `france`, `bretagne`, `alsace`, `bearn`, `poitou`, `normandie`, `corse`, `guyane`, `antilles`, `bourgogne`, `ain` ;
 - **Périodes :** `moyen-age`, `temps-modernes`, `xixe`, `xxe`, `contemporain`.
 
 Cette liste décrit les données actuelles, pas une couverture complète de la France ou de toutes les périodes. Certaines notices de variantes ont volontairement des tableaux `regions`, `publics`, `usages`, `outils` ou `pratiques` vides lorsque la source ne les atteste pas.
@@ -98,6 +98,13 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
   - `coiffe-macon-type-b` — Joconde `01390019553` ;
   - `coiffe-macon-type-c` — Joconde `01390019229` ;
 - ajout du territoire `bourgogne`, de l’entrée de glossaire `coiffe-macon` et de l’article `traditions-bourguignonnes` ;
+- ajout d’une famille et de trois notices textiles dans le pilote Ain / Pays de l’Ain :
+  - `coiffe-ain` ;
+  - `coiffe-pont-de-vaux-satin` — Joconde `0964-003803` ;
+  - `coiffe-pont-de-vaux-mariee` — Joconde `0964-003802` ;
+  - `coiffe-ain-ruche` — Joconde `0964-003783` ;
+- ajout du territoire `ain`, de l’entrée de glossaire `coiffe-ain` et de l’article `traditions-ain` ;
+- ajout de trois notices sources précises pour l’Ain, portant le registre à **41 définitions**, dont **33 notices précises** ;
 - mise à jour des liens inverses entre notices, glossaire et articles pour les nouvelles notices.
 
 ### 3.4 Modèle de données et interface
@@ -112,7 +119,7 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
 
 ### 3.5 Illustrations
 
-- les 39 images sont des fichiers SVG locaux ;
+- les 43 images sont des fichiers SVG locaux ;
 - les illustrations sont des reconstitutions ou reconstitutions schématiques originales ;
 - `licence` est `null` pour le moment ;
 - le statut indique un usage illustratif uniquement et l’absence de valeur de document historique ;
@@ -123,7 +130,8 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
 - fichiers SVG ajoutés dans la vague Poitou : `coiffe-poitevine.svg`, `cayon-saint-pierre-de-maille.svg`, `cayon-buxeuil.svg` et `cayon-vienne.svg` ;
 - fichiers SVG ajoutés dans la vague Normandie : `coiffe-normande.svg`, `coiffe-type-normande.svg`, `coiffe-mousseline-tulle.svg` et `bonnet-rond-eure.svg` ;
 - fichiers SVG ajoutés pour les représentations iconographiques : `representations-coiffes.svg`, `portrait-femme-corse.svg`, `creole-de-cayenne.svg` et `deux-antillaises.svg` ;
-- fichiers SVG ajoutés dans la vague Bourgogne–Mâcon : `coiffe-macon.svg`, `coiffe-macon-type-a.svg`, `coiffe-macon-type-b.svg` et `coiffe-macon-type-c.svg`.
+- fichiers SVG ajoutés dans la vague Bourgogne–Mâcon : `coiffe-macon.svg`, `coiffe-macon-type-a.svg`, `coiffe-macon-type-b.svg` et `coiffe-macon-type-c.svg` ;
+- fichiers SVG ajoutés dans la vague Ain / Pays de l’Ain : `coiffe-ain.svg`, `coiffe-pont-de-vaux-satin.svg`, `coiffe-pont-de-vaux-mariee.svg` et `coiffe-ain-ruche.svg`.
 
 ### 3.6 Validation et documentation
 
@@ -146,6 +154,7 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
 | **Coiffe normande** | XIXe ; Normandie, France | Joconde `M0710000104`, `07250007363` et `07250007295` : trois exemplaires de la première moitié du XIXe siècle, avec des matières et des localisations distinctes. Les publics ne sont pas déduits. |
 | **Coiffes représentées (sources iconographiques)** | Temps modernes, XIXe ; Corse, Guyane et Antilles selon les variantes | Joconde `04500031826`, `00640035311` et `00640030975` : dessin, chromolithographie et peinture. La famille n’a pas de territoire unique et ne documente pas d’objet textile. |
 | **Coiffe mâconnaise** | XIXe, XXe ; Bourgogne, France | Joconde `01390017815`, `01390019553` et `01390019229` : types A, B atypique et C atypique, avec broderies blanches, dentelles et plis. Les publics ne sont pas déduits. |
+| **Coiffe de l’Ain** | XIXe ; Ain / Pays de l’Ain, France | Joconde `0964-003803`, `0964-003802` et `0964-003783` : satin, mousseline, batiste de lin, broderie et dentelle, avec ruche et mentonnière selon les exemplaires. Seule la notice de femme mariée précise une catégorie de porteurs. |
 | **Béret** | XIXe, XXe, contemporain ; Béarn, France, Europe | Atelier-Musée du Chapeau : béret de conscrit de 1928, inventaire `97.11.292`. Cet exemplaire n’est pas spécifiquement un béret béarnais. |
 | **Képi** | XIXe, XXe ; France, Europe | Joconde `M0144005156` : képi modèle 1867 de sous-lieutenant, 1867–1871, inventaire `96.2.194`. Ne suffit pas à dater tous les képis. |
 | **Toque de cuisine** | XIXe, XXe, contemporain ; France, Europe | Atelier-Musée du Chapeau : toque de Jean-Paul Cartal de 1976, inventaire `2007.1.1`. N’établit pas une règle universelle de hauteur ou de grade. |
@@ -180,6 +189,9 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
 | **Coiffe mâconnaise type A** | `coiffe-macon` | XXe ; Bourgogne, France | Joconde `01390017815`, inventaire `84.78.4`. Saône-et-Loire ; broderie blanche de bouquets stylisés et trois brides. |
 | **Coiffe mâconnaise type B atypique** | `coiffe-macon` | XIXe ; Bourgogne, France | Joconde `01390019553`, inventaire `89.70.329`. Création en Saône-et-Loire et utilisation à Tournus ; fleurs ajourées. |
 | **Coiffe mâconnaise type C atypique** | `coiffe-macon` | XIXe ; Bourgogne, France | Joconde `01390019229`, inventaire `89.70.251`. Saône-et-Loire et Tournus ; bouquets ajourés, dentelle et deux brides. |
+| **Coiffe en satin de Pont-de-Vaux** | `coiffe-ain` | XIXe ; Ain / Pays de l’Ain, France | Joconde `0964-003803`, inventaire `D 86.840`. Utilisation à Pont-de-Vaux ; satin et dentelle aux fuseaux. Publics et usages non déduits. |
+| **Coiffe de femme mariée de Pont-de-Vaux** | `coiffe-ain` | XIXe ; Ain / Pays de l’Ain, France | Joconde `0964-003802`, inventaire `D 86.867`. Exécution à Pont-de-Vaux ; ruche prolongée en mentonnière, mousseline, broderie et dentelle. Femmes mariées attestées par la notice. |
+| **Coiffe à ruche et mentonnière de l’Ain** | `coiffe-ain` | XIXe ; Ain / Pays de l’Ain, France | Joconde `0964-003783`, inventaire `D 86.841`. Utilisation dans l’Ain ; batiste de lin, ruche tuyautée et mentonnière boutonnée. Publics et usages non déduits. |
 
 ## 6. Registre des sources précises ajoutées
 
@@ -215,6 +227,9 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
 | `maconTypeA` | Joconde `01390017815` ; 1er quart du XXe ; inventaire `84.78.4` | https://pop.culture.gouv.fr/notice/joconde/01390017815 |
 | `maconTypeB` | Joconde `01390019553` ; 4e quart du XIXe ; inventaire `89.70.329` | https://pop.culture.gouv.fr/notice/joconde/01390019553 |
 | `maconTypeC` | Joconde `01390019229` ; 4e quart du XIXe ; inventaire `89.70.251` | https://pop.culture.gouv.fr/notice/joconde/01390019229 |
+| `ainSatin` | Joconde `0964-003803` ; XIXe ; inventaire `D 86.840` | https://pop.culture.gouv.fr/notice/joconde/0964-003803 |
+| `ainMariee` | Joconde `0964-003802` ; XIXe ; inventaire `D 86.867` | https://pop.culture.gouv.fr/notice/joconde/0964-003802 |
+| `ainRuche` | Joconde `0964-003783` ; XIXe ; inventaire `D 86.841` | https://pop.culture.gouv.fr/notice/joconde/0964-003783 |
 
 Les huit autres définitions de sources sont des portails institutionnels ou des points d’entrée de recherche : Cluny, Gallica, Musée de Bretagne, Musées de Strasbourg, POP, Musée de l’Armée, quai Branly et Arts et Métiers.
 
@@ -244,9 +259,9 @@ La CI GitHub Actions est définie dans `.github/workflows/ci.yml`. Elle exécute
 Vérifications automatisées réalisées lors du dernier contrôle :
 
 - `npm run typecheck` : réussi ;
-- `npm run validate:data` : réussi, 39 coiffes, 14 termes, 9 articles ;
+- `npm run validate:data` : réussi, 43 coiffes, 15 termes, 10 articles ;
 - `npm run build` : réussi ;
-- contrôle des relations : 13 familles et 26 notices rattachées à une famille ;
+- contrôle des relations : 14 familles et 29 notices rattachées à une famille ;
 - contrôle bidirectionnel notices ↔ glossaire ↔ articles : réussi, sans erreur.
 
 Les tests manuels de clavier, de persistance des favoris et de parcours hors ligne ne sont pas documentés comme réalisés ; ils restent à effectuer dans le navigateur.

@@ -18,6 +18,7 @@ Toutes les modifications notables du projet sont documentées ici.
 - Vague Normandie : ajout d’une famille et de trois variantes locales, portant le catalogue à **31 notices** : 11 familles et 20 notices rattachées à une famille.
 - Vague iconographique Corse–Antilles–Guyane : ajout d’une famille et de trois représentations, portant le catalogue à **35 notices** : 12 familles et 23 notices rattachées à une famille, sans confusion avec des objets textiles.
 - Vague Bourgogne–Mâcon : ajout d’une famille et de trois variantes textiles, portant le catalogue à **39 notices** : 13 familles et 26 notices rattachées à une famille.
+- Vague Ain / Pays de l’Ain : ajout d’une famille et de trois variantes textiles, portant le catalogue à **43 notices** : 14 familles et 29 notices rattachées à une famille.
 - Ajout des champs facultatifs `familleId` et `varianteLocale` pour documenter les variantes locales sans les fusionner dans un modèle générique.
 - Ajout des champs facultatifs `date`, `inventaire` et `reference` aux sources.
 - Ajout des notices :
@@ -37,6 +38,7 @@ Toutes les modifications notables du projet sont documentées ici.
 - Ajout de trois notices sources précises pour la coiffe de type normande, la coiffe en mousseline et tulle et le bonnet rond de l’Eure : **32 définitions de sources**, dont **24 notices précises**.
 - Ajout de trois notices sources iconographiques pour le portrait de femme corse, La Créole de Cayenne et Deux Antillaises : **35 définitions de sources**, dont **27 notices précises**.
 - Ajout de trois notices sources précises pour les coiffes mâconnaises de types A, B atypique et C atypique : **38 définitions de sources**, dont **30 notices précises**.
+- Ajout de trois notices sources précises pour la coiffe en satin de Pont-de-Vaux, la coiffe de femme mariée de Pont-de-Vaux et la coiffe à ruche et mentonnière de l’Ain : **41 définitions de sources**, dont **33 notices précises**.
 
 ### Sources et illustrations
 
@@ -47,6 +49,7 @@ Toutes les modifications notables du projet sont documentées ici.
 - Ajout de quatre reconstitutions schématiques SVG pour la vague Normandie, avec le même statut illustratif.
 - Ajout de quatre reconstitutions schématiques SVG pour les représentations iconographiques, avec le même statut illustratif.
 - Ajout de quatre reconstitutions schématiques SVG pour la vague Bourgogne–Mâcon, avec le même statut illustratif.
+- Ajout de quatre reconstitutions schématiques SVG pour la vague Ain / Pays de l’Ain, avec le même statut illustratif et l’absence de licence renseignée.
 - Clarification de toutes les illustrations : reconstitutions originales ou schématiques, licence non renseignée pour le moment, usage illustratif uniquement et absence de valeur de document historique.
 - Aucune image de collection sous droits n’a été copiée.
 
@@ -62,6 +65,7 @@ Toutes les modifications notables du projet sont documentées ici.
 - Ajout du territoire **Normandie**, de l’entrée de glossaire **Coiffe normande / bonnet rond** et de l’article **Coiffes normandes**.
 - Ajout des territoires **Corse**, **Guyane** et **Antilles**, ainsi que de l’article **Coiffes dans les images**, avec une distinction explicite entre sources iconographiques et objets textiles.
 - Ajout du territoire **Bourgogne**, de l’entrée de glossaire **Coiffe mâconnaise** et de l’article **Coiffes bourguignonnes et mâconnaises**.
+- Ajout du territoire **Ain / Pays de l’Ain**, de l’entrée de glossaire **Coiffe de l’Ain** et de l’article **Coiffes de l’Ain**.
 
 ## [0.2.0] - 2026-12-22
 

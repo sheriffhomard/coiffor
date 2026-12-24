@@ -26,8 +26,8 @@ export const articles: ArticleEncyclopedie[] = [
       'Le feutrage transforme des fibres en une matière compactée ; le façonnage lui donne ensuite une silhouette. La dentelle et la broderie ajoutent des valeurs esthétiques et parfois symboliques. Ces techniques ne sont pas exclusives d’une région ou d’une période.',
       'Les outils — ciseaux, aiguilles, patrons, formes de modelage ou machines à coudre — doivent être rattachés à une pratique précise. Une liste générique ne remplace pas l’inventaire d’un atelier.'
     ],
-    coiffeIds: ['chaperon', 'coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'beret', 'toque', 'giz-fouen', 'bonnet-bec-ried', 'bonnet-bord-droit', 'beret-conscrit', 'kepi-modele-1867', 'toque-jean-paul-cartal', 'bonnet-nuit-chatellerault', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen', 'coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'cayon-vienne-saint-pierre-saint-savin', 'coiffe-normande', 'coiffe-type-normande', 'coiffe-mousseline-tulle', 'bonnet-rond-eure', 'coiffe-macon', 'coiffe-macon-type-a', 'coiffe-macon-type-b', 'coiffe-macon-type-c'],
-    glossaireIds: ['coiffe', 'lin', 'feutre', 'dentelle', 'coupe', 'faconnage', 'beret', 'cayon', 'coiffe-normande', 'coiffe-macon'],
+    coiffeIds: ['chaperon', 'coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'beret', 'toque', 'giz-fouen', 'bonnet-bec-ried', 'bonnet-bord-droit', 'beret-conscrit', 'kepi-modele-1867', 'toque-jean-paul-cartal', 'bonnet-nuit-chatellerault', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen', 'coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'cayon-vienne-saint-pierre-saint-savin', 'coiffe-normande', 'coiffe-type-normande', 'coiffe-mousseline-tulle', 'bonnet-rond-eure', 'coiffe-macon', 'coiffe-macon-type-a', 'coiffe-macon-type-b', 'coiffe-macon-type-c', 'coiffe-ain', 'coiffe-pont-de-vaux-satin', 'coiffe-pont-de-vaux-mariee', 'coiffe-ain-ruche'],
+    glossaireIds: ['coiffe', 'lin', 'feutre', 'dentelle', 'coupe', 'faconnage', 'beret', 'cayon', 'coiffe-normande', 'coiffe-macon', 'coiffe-ain'],
     sources: [sources.bretagne, sources.patrimoine, sources.quaiBranly]
   },
   {
@@ -113,6 +113,20 @@ export const articles: ArticleEncyclopedie[] = [
     coiffeIds: ['coiffe-macon', 'coiffe-macon-type-a', 'coiffe-macon-type-b', 'coiffe-macon-type-c'],
     glossaireIds: ['coiffe', 'coiffe-macon', 'dentelle'],
     sources: [sources.maconTypeA, sources.maconTypeB, sources.maconTypeC, sources.patrimoine]
+  },
+  {
+    id: 'traditions-ain',
+    slug: 'coiffes-ain',
+    titre: 'Coiffes de l’Ain',
+    resume: 'Satin, mousseline, batiste, broderie et dentelle dans trois coiffes du Pays de l’Ain.',
+    paragraphs: [
+      'Trois notices du musée des Pays de l’Ain documentent des coiffes du XIXe siècle, dont deux sont localisées à Pont-de-Vaux.',
+      'L’une est en satin avec de la dentelle aux fuseaux ; une coiffe de femme mariée associe mousseline, broderie et dentelle, avec une ruche prolongée en mentonnière. Une troisième décrit des rangs de ruche tuyauté en mentonnière boutonnée, en batiste de lin.',
+      'Ces notices ne précisent pas tous les publics, usages, outils ou pratiques. Les fiches conservent ces champs non attestés comme non précisés dans la source.'
+    ],
+    coiffeIds: ['coiffe-ain', 'coiffe-pont-de-vaux-satin', 'coiffe-pont-de-vaux-mariee', 'coiffe-ain-ruche'],
+    glossaireIds: ['coiffe', 'coiffe-ain', 'dentelle'],
+    sources: [sources.ainSatin, sources.ainMariee, sources.ainRuche, sources.patrimoine]
   },
   {
     id: 'metiers-et-symboles',
