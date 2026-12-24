@@ -26,8 +26,8 @@ export const articles: ArticleEncyclopedie[] = [
       'Le feutrage transforme des fibres en une matière compactée ; le façonnage lui donne ensuite une silhouette. La dentelle et la broderie ajoutent des valeurs esthétiques et parfois symboliques. Ces techniques ne sont pas exclusives d’une région ou d’une période.',
       'Les outils — ciseaux, aiguilles, patrons, formes de modelage ou machines à coudre — doivent être rattachés à une pratique précise. Une liste générique ne remplace pas l’inventaire d’un atelier.'
     ],
-    coiffeIds: ['chaperon', 'coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'beret', 'toque', 'giz-fouen', 'bonnet-bec-ried', 'bonnet-bord-droit', 'beret-conscrit', 'kepi-modele-1867', 'toque-jean-paul-cartal', 'bonnet-nuit-chatellerault', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen'],
-    glossaireIds: ['lin', 'feutre', 'dentelle', 'coupe', 'faconnage'],
+    coiffeIds: ['chaperon', 'coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'beret', 'toque', 'giz-fouen', 'bonnet-bec-ried', 'bonnet-bord-droit', 'beret-conscrit', 'kepi-modele-1867', 'toque-jean-paul-cartal', 'bonnet-nuit-chatellerault', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen', 'coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'cayon-vienne-saint-pierre-saint-savin'],
+    glossaireIds: ['coiffe', 'lin', 'feutre', 'dentelle', 'coupe', 'faconnage', 'beret', 'cayon'],
     sources: [sources.bretagne, sources.patrimoine, sources.quaiBranly]
   },
   {
@@ -59,6 +59,20 @@ export const articles: ArticleEncyclopedie[] = [
     sources: [sources.alsace, sources.patrimoine]
   },
   {
+    id: 'traditions-poitevines',
+    slug: 'coiffes-poitevines',
+    titre: 'Coiffes du Poitou',
+    resume: 'Trois exemplaires de cayon ou caillon documentés dans la Vienne, avec leurs datations et leurs reconstructions.',
+    paragraphs: [
+      'Les notices du musée de Châtellerault documentent trois coiffes du Poitou appelées cayon ou caillon. Elles permettent de comparer des exemplaires datés du XVIIIe et du XIXe siècles et localisés dans la Vienne.',
+      'Les notices distinguent le dessus d’origine des cayennes, cayes ou doublures reconstituées. Les attributions d’atelier doivent être lues comme des indications rapportées, pas comme des certifications.',
+      'Les publics et les usages ne sont pas déduits de la seule mention du costume ; les fiches conservent ces limites et renvoient aux notices sources.'
+    ],
+    coiffeIds: ['coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'cayon-vienne-saint-pierre-saint-savin'],
+    glossaireIds: ['coiffe', 'cayon', 'dentelle'],
+    sources: [sources.cayonSaintPierre, sources.cayonBuxeuil, sources.cayonVienne, sources.patrimoine]
+  },
+  {
     id: 'metiers-et-symboles',
     slug: 'coiffes-metiers-symboles',
     titre: 'Coiffes de métiers et symboles',
@@ -69,7 +83,7 @@ export const articles: ArticleEncyclopedie[] = [
       'Les fiches associées restent des notices de travail : elles signalent les incertitudes et orientent vers des collections institutionnelles.'
     ],
     coiffeIds: ['kepi', 'beret', 'toque', 'beret-conscrit', 'kepi-modele-1867', 'toque-jean-paul-cartal'],
-    glossaireIds: ['kepi', 'beret', 'toque', 'feutre'],
+    glossaireIds: ['kepi', 'beret', 'toque', 'feutre', 'coupe'],
     sources: [sources.arme, sources.artsMetiers, sources.quaiBranly]
   }
 ];

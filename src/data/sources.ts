@@ -205,5 +205,32 @@ export const sources = {
     inventaire: '2009.7.9',
     reference: 'Joconde M0028002126',
     note: 'Bonnet à bec associé à Pfaffenhoffen comme lieu d’exécution ou d’utilisation, avec une utilisation comme accessoire de mode. Crédit photographique : © Musée Unterlinden Colmar / Frantisek Zvardon. Cet exemplaire ne documente pas toutes les variantes alsaciennes.'
+  },
+  cayonSaintPierre: {
+    titre: 'coiffe — cayon ou caillon de Saint-Pierre-de-Maillé (Joconde M0846000951)',
+    institution: 'musée municipal de l’hôtel de Sully, Châtellerault — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/M0846000951',
+    date: 'Seconde moitié du XIXe siècle',
+    inventaire: '1999.0.581 ; K.7 ; MC.1999.581',
+    reference: 'Joconde M0846000951',
+    note: 'Coiffe du Poitou associée à Saint-Pierre-de-Maillé. Le dessus est d’origine, mais la caye et la cayenne ont été reconstituées par Mlle Guérin. Selon Françoise Merle, la mousseline du dessus aurait été brodée par l’atelier Dieulefils à Châtellerault : cette attribution est rapportée par la notice. Crédit photographique : © musées de Châtellerault, Laetitia Briand.'
+  },
+  cayonBuxeuil: {
+    titre: 'coiffe — cayon ou caillon de Buxeuil (Joconde M0846000961)',
+    institution: 'musée municipal de l’hôtel de Sully, Châtellerault — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/M0846000961',
+    date: 'XIXe siècle',
+    inventaire: '1999.0.591 ; K.17 ; MC.1999.591',
+    reference: 'Joconde M0846000961',
+    note: 'Coiffe du Poitou associée à Buxeuil. Le dessus est d’origine et la structure a été reconstituée par Augustine Guérin. Selon Françoise Merle, la broderie a été confectionnée par les ateliers Dieulefils à Châtellerault : cette attribution est rapportée par la notice. Crédit photographique : © musées de Châtellerault, Laetitia Briand.'
+  },
+  cayonVienne: {
+    titre: 'coiffe — cayon ou caillon de la Vienne (Joconde M0846000958)',
+    institution: 'musée municipal de l’hôtel de Sully, Châtellerault — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/M0846000958',
+    date: '4e quart du XVIIIe siècle ; première moitié du XIXe siècle',
+    inventaire: '1999.0.588 ; K.14 ; MC.1999.588',
+    reference: 'Joconde M0846000958',
+    note: 'Coiffe du Poitou portée dans la zone entre Saint-Pierre-de-Maillé et Saint-Savin, dans la Vienne. Le dessus est d’origine, tandis que la cayenne et la doublure ont été reconstituées. Crédit photographique : © musées de Châtellerault, Laetitia Briand. La notice ne précise pas la catégorie de porteur.'
   }
 } satisfies Record<string, Source>;

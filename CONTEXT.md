@@ -14,18 +14,18 @@ Le projet explore les coiffes féminines, masculines et portées par tous les ge
 
 La version actuelle est un **prototype fonctionnel non exhaustif** :
 
-- **23 notices de coiffes** : 9 notices familles et 14 notices rattachées à une famille ;
-- **11 entrées de glossaire** ;
-- **5 articles de petite encyclopédie** ;
-- **23 illustrations vectorielles locales**, une par notice ;
-- **26 définitions de sources**, dont **18 notices précises** avec datation et inventaire/cote ou référence ;
-- des pilotes documentaires en **Bretagne**, **Alsace**, pour les **usages professionnels ou militaires**, et pour le **Moyen Âge**.
+- **27 notices de coiffes** : 10 notices familles et 17 notices rattachées à une famille ;
+- **12 entrées de glossaire** ;
+- **6 articles de petite encyclopédie** ;
+- **27 illustrations vectorielles locales**, une par notice ;
+- **29 définitions de sources**, dont **21 notices précises** avec datation et inventaire/cote ou référence ;
+- des pilotes documentaires en **Bretagne**, **Alsace** et **Poitou**, pour les **usages professionnels ou militaires**, et pour le **Moyen Âge**.
 
-Les notices initiales ont été enrichies avec des sources datées et identifiables, avec leurs limites explicitement indiquées. L’exhaustivité globale du catalogue n’est pas revendiquée.
+Les notices ont été enrichies avec des sources datées et identifiables, avec leurs limites explicitement indiquées. L’exhaustivité globale du catalogue n’est pas revendiquée.
 
 ### Régions et périodes actuellement renseignées
 
-- **Régions :** `ile-de-france`, `europe`, `france`, `bretagne`, `alsace`, `bearn` ;
+- **Régions :** `ile-de-france`, `europe`, `france`, `bretagne`, `alsace`, `bearn`, `poitou` ;
 - **Périodes :** `moyen-age`, `temps-modernes`, `xixe`, `xxe`, `contemporain`.
 
 Cette liste décrit les données actuelles, pas une couverture complète de la France ou de toutes les périodes. Certaines notices de variantes ont volontairement des tableaux `regions`, `publics`, `usages`, `outils` ou `pratiques` vides lorsque la source ne les atteste pas.
@@ -73,6 +73,12 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
   - `coiffe-ploeuc-sur-lie` — Palissy `IM22008035` ;
   - `bonnet-bec-andolsheim` — Joconde `M0028001460` ;
   - `bonnet-bec-pfaffenhoffen` — Joconde `M0028002126` ;
+- ajout d’une famille et de trois notices dans le pilote Poitou :
+  - `coiffe-poitevine` ;
+  - `cayon-saint-pierre-de-maille` — Joconde `M0846000951` ;
+  - `cayon-buxeuil` — Joconde `M0846000961` ;
+  - `cayon-vienne-saint-pierre-saint-savin` — Joconde `M0846000958` ;
+- ajout du territoire `poitou`, de l’entrée de glossaire `cayon` et de l’article `traditions-poitevines` ;
 - mise à jour des liens inverses entre notices, glossaire et articles pour les nouvelles notices.
 
 ### 3.4 Modèle de données et interface
@@ -87,14 +93,15 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
 
 ### 3.5 Illustrations
 
-- les 23 images sont des fichiers SVG locaux ;
+- les 27 images sont des fichiers SVG locaux ;
 - les illustrations sont des reconstitutions ou reconstitutions schématiques originales ;
 - `licence` est `null` pour le moment ;
 - le statut indique un usage illustratif uniquement et l’absence de valeur de document historique ;
 - aucune image de collection sous droits n’a été copiée dans le projet ;
 - les nouvelles images schématiques sont fondées sur des descriptions textuelles et ne reproduisent pas les objets sources ;
 - nouveaux fichiers SVG : `beret-conscrit.svg`, `bonnet-bec-ried.svg`, `bonnet-bord-droit.svg`, `bonnet-nuit-chatellerault.svg`, `chaperon-dijon.svg`, `chaperon-saumur.svg`, `giz-fouen.svg`, `kepi-modele-1867.svg` et `toque-jean-paul-cartal.svg` ;
-- fichiers SVG ajoutés dans la vague Bretagne–Alsace : `kapenn-cap-sizun.svg`, `chikolodenn-leon.svg`, `coiffe-ploeuc-sur-lie.svg`, `bonnet-bec-andolsheim.svg` et `bonnet-bec-pfaffenhoffen.svg`.
+- fichiers SVG ajoutés dans la vague Bretagne–Alsace : `kapenn-cap-sizun.svg`, `chikolodenn-leon.svg`, `coiffe-ploeuc-sur-lie.svg`, `bonnet-bec-andolsheim.svg` et `bonnet-bec-pfaffenhoffen.svg` ;
+- fichiers SVG ajoutés dans la vague Poitou : `coiffe-poitevine.svg`, `cayon-saint-pierre-de-maille.svg`, `cayon-buxeuil.svg` et `cayon-vienne.svg`.
 
 ### 3.6 Validation et documentation
 
@@ -113,6 +120,7 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
 | **Bigoudène** | XIXe, XXe ; Bretagne, France | Palissy `IM29005540` : coiffe du Pays bigouden, première moitié du XXe siècle, enquête 2014, sans inventaire muséal distinct ; Joconde `M0205001087` : dessin de Pierre Cavellat de 1931–1934, droits réservés. |
 | **Coiffe bretonne** | XIXe, XXe ; Bretagne, France | Joconde `M08460036946` : coiffe du 3e quart du XIXe siècle, inventaire `2017.5.7` ; Palissy `IM29005580`, `IM29005585`, `IM29005520` et `IM22008035` : Giz Fouen, Kapenn, Chikolodenn et coiffe de Ploeuc-sur-Lié, avec des notices d’inventaire et des localisations précises. |
 | **Coiffe alsacienne** | Temps modernes, XIXe, XXe ; Alsace, France | Joconde `M0028002129`, `M0028001498`, `M0028001460` et `M0028002126` : bonnets du Ried, de Colmar, d’Andolsheim et de Pfaffenhoffen, avec datations et inventaires. Les publics ne sont pas déduits de ces notices. |
+| **Coiffe poitevine (cayon)** | Temps modernes, XIXe ; Poitou, France | Joconde `M0846000951`, `M0846000961` et `M0846000958` : trois exemplaires de la Vienne, avec des parties d’origine et des reconstructions distinguées. Les publics ne sont pas déduits. |
 | **Béret** | XIXe, XXe, contemporain ; Béarn, France, Europe | Atelier-Musée du Chapeau : béret de conscrit de 1928, inventaire `97.11.292`. Cet exemplaire n’est pas spécifiquement un béret béarnais. |
 | **Képi** | XIXe, XXe ; France, Europe | Joconde `M0144005156` : képi modèle 1867 de sous-lieutenant, 1867–1871, inventaire `96.2.194`. Ne suffit pas à dater tous les képis. |
 | **Toque de cuisine** | XIXe, XXe, contemporain ; France, Europe | Atelier-Musée du Chapeau : toque de Jean-Paul Cartal de 1976, inventaire `2007.1.1`. N’établit pas une règle universelle de hauteur ou de grade. |
@@ -135,6 +143,9 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
 | **Coiffe de Ploeuc-sur-Lié** | `coiffe-bretonne` | XXe ; Bretagne, France | Palissy `IM22008035`, première moitié du XXe siècle, enquête 2015. Notice d’inventaire ; rapprochement avec Lamballe présenté comme une hypothèse. |
 | **Bonnet à bec d’Andolsheim** | `coiffe-alsacienne` | Temps modernes ; Alsace, France | Joconde `M0028001460`, inventaire `R.90.32`, 4e quart du XVIIIe siècle. Accessoire de mode ; publics et usages des filtres non précisés. |
 | **Bonnet à bec de Pfaffenhoffen** | `coiffe-alsacienne` | XIXe ; Alsace, France | Joconde `M0028002126`, inventaire `2009.7.9`, 1er quart du XIXe siècle. Accessoire de mode ; publics et usages des filtres non précisés. |
+| **Cayon de Saint-Pierre-de-Maillé** | `coiffe-poitevine` | XIXe ; Poitou, France | Joconde `M0846000951`, inventaires `1999.0.581`, `K.7`, `MC.1999.581`. Dessus d’origine et parties reconstituées distinguées ; publics non déduits. |
+| **Cayon de Buxeuil** | `coiffe-poitevine` | XIXe ; Poitou, France | Joconde `M0846000961`, inventaires `1999.0.591`, `K.17`, `MC.1999.591`. Structure reconstituée et attribution d’atelier rapportée. |
+| **Cayon de la Vienne** | `coiffe-poitevine` | Temps modernes, XIXe ; Poitou, France | Joconde `M0846000958`, inventaires `1999.0.588`, `K.14`, `MC.1999.588`. Port entre Saint-Pierre-de-Maillé et Saint-Savin ; parties reconstituées signalées. |
 
 ## 6. Registre des sources précises ajoutées
 
@@ -158,6 +169,9 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
 | `coiffePloeuc` | Palissy `IM22008035` ; première moitié du XXe ; enquête 2015 | https://pop.culture.gouv.fr/notice/palissy/IM22008035 |
 | `coiffeAndolsheim` | Joconde `M0028001460` ; 4e quart du XVIIIe ; inventaire `R.90.32` | https://pop.culture.gouv.fr/notice/joconde/M0028001460 |
 | `coiffePfaffenhoffen` | Joconde `M0028002126` ; 1er quart du XIXe ; inventaire `2009.7.9` | https://pop.culture.gouv.fr/notice/joconde/M0028002126 |
+| `cayonSaintPierre` | Joconde `M0846000951` ; seconde moitié du XIXe ; inventaires `1999.0.581`, `K.7`, `MC.1999.581` | https://pop.culture.gouv.fr/notice/joconde/M0846000951 |
+| `cayonBuxeuil` | Joconde `M0846000961` ; XIXe ; inventaires `1999.0.591`, `K.17`, `MC.1999.591` | https://pop.culture.gouv.fr/notice/joconde/M0846000961 |
+| `cayonVienne` | Joconde `M0846000958` ; 4e quart du XVIIIe et première moitié du XIXe ; inventaires `1999.0.588`, `K.14`, `MC.1999.588` | https://pop.culture.gouv.fr/notice/joconde/M0846000958 |
 
 Les huit autres définitions de sources sont des portails institutionnels ou des points d’entrée de recherche : Cluny, Gallica, Musée de Bretagne, Musées de Strasbourg, POP, Musée de l’Armée, quai Branly et Arts et Métiers.
 
@@ -187,9 +201,10 @@ La CI GitHub Actions est définie dans `.github/workflows/ci.yml`. Elle exécute
 Vérifications automatisées réalisées lors du dernier contrôle :
 
 - `npm run typecheck` : réussi ;
-- `npm run validate:data` : réussi, 23 coiffes, 11 termes, 5 articles ;
+- `npm run validate:data` : réussi, 27 coiffes, 12 termes, 6 articles ;
 - `npm run build` : réussi ;
-- contrôle des relations : 9 familles et 14 notices rattachées à une famille.
+- contrôle des relations : 10 familles et 17 notices rattachées à une famille ;
+- contrôle bidirectionnel notices ↔ glossaire ↔ articles : réussi, sans erreur.
 
 Les tests manuels de clavier, de persistance des favoris et de parcours hors ligne ne sont pas documentés comme réalisés ; ils restent à effectuer dans le navigateur.
 
@@ -209,7 +224,7 @@ Les tests manuels de clavier, de persistance des favoris et de parcours hors lig
 ## 10. Prochaines étapes
 
 1. **Définir la matrice de couverture** régions × périodes, en incluant les outre-mer et en distinguant les données attestées des cases encore vides.
-2. **Continuer région par région** : la vague Bretagne–Alsace a ajouté cinq notices ; poursuivre ces pilotes, puis couvrir les autres régions métropolitaines et les outre-mer.
+2. **Continuer région par région** : les vagues Bretagne–Alsace et Poitou ont ajouté neuf notices ; poursuivre ces pilotes, puis couvrir les autres régions métropolitaines et les outre-mer.
 3. **Avancer dans chaque région par périodes** : Moyen Âge, Temps modernes, XIXe, XXe et contemporain, sans déduire une absence historique d’une case vide.
 4. **Ajouter les variantes locales** avec `familleId`, `varianteLocale`, une source précise et des liens glossaire/encyclopédie cohérents.
 5. **Documenter les pratiques et catégories de porteurs** uniquement lorsque la source les atteste, en conservant les formulations sources et les incertitudes, et en harmonisant les vocabulaires sans effacer les termes sources.

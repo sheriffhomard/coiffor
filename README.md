@@ -36,12 +36,12 @@ Le catalogue couvre aussi, lorsque les sources le permettent, les variantes de n
 
 | 📚 Contenu | Volume / état |
 | --- | --- |
-| 🗂️ Notices de coiffes | **23** : 9 familles et 14 notices rattachées à une famille |
-| 🔤 Entrées de glossaire | **11** |
-| 📖 Articles de petite encyclopédie | **5** |
-| 🖼️ Illustrations vectorielles locales | **23** |
-| 🔗 Définitions de sources | **26**, dont **18 notices précises** avec datation et inventaire/cote ou référence |
-| 🗺️ Régions renseignées | Île-de-France, Europe, France, Bretagne, Alsace, Béarn — **couverture non exhaustive** |
+| 🗂️ Notices de coiffes | **27** : 10 familles et 17 notices rattachées à une famille |
+| 🔤 Entrées de glossaire | **12** |
+| 📖 Articles de petite encyclopédie | **6** |
+| 🖼️ Illustrations vectorielles locales | **27** |
+| 🔗 Définitions de sources | **29**, dont **21 notices précises** avec datation et inventaire/cote ou référence |
+| 🗺️ Régions renseignées | Île-de-France, Europe, France, Bretagne, Alsace, Béarn, Poitou — **couverture non exhaustive** |
 | ⏳ Périodes représentées | Moyen Âge, Temps modernes, XIXe siècle, XXe siècle, période contemporaine — couverture inégale |
 | 📦 Release GitHub | `v0.2.0` publiée ; les changements postérieurs ne constituent pas une nouvelle release |
 
@@ -60,7 +60,11 @@ Le catalogue couvre aussi, lorsque les sources le permettent, les variantes de n
 - 🧵 **Chikolodenn du Léon** — notice Palissy `IM29005520`, première moitié du XXe siècle ;
 - 🧵 **Coiffe de Ploeuc-sur-Lié** — notice Palissy `IM22008035`, première moitié du XXe siècle ;
 - 🎀 **Bonnet à bec d’Andolsheim** — notice Joconde `M0028001460`, 4e quart du XVIIIe siècle ;
-- 🎀 **Bonnet à bec de Pfaffenhoffen** — notice Joconde `M0028002126`, 1er quart du XIXe siècle.
+- 🎀 **Bonnet à bec de Pfaffenhoffen** — notice Joconde `M0028002126`, 1er quart du XIXe siècle ;
+- 🧵 **Coiffe poitevine (cayon)** — famille documentaire reliée aux notices Joconde `M0846000951`, `M0846000961` et `M0846000958` ;
+- 🧵 **Cayon de Saint-Pierre-de-Maillé** — seconde moitié du XIXe siècle ;
+- 🧵 **Cayon de Buxeuil** — XIXe siècle ;
+- 🧵 **Cayon de la Vienne** — 4e quart du XVIIIe siècle et première moitié du XIXe siècle.
 
 Les notices ont été reliées à des sources datées et identifiables, avec leurs limites. Certaines sources sont des objets textiles, d’autres des notices d’inventaire, des sculptures, des dessins ou des enluminures : elles ne sont pas interchangeables.
 
@@ -126,7 +130,7 @@ src/
   types.ts          modèles TypeScript partagés
   styles.css        direction visuelle et responsive
 public/
-  images/           23 illustrations SVG locales
+  images/           27 illustrations SVG locales
   icons/            icônes de l’application installable
 scripts/
   validate-data.mjs contrôle automatique des données
@@ -233,7 +237,7 @@ Relier ensuite l’identifiant de l’article dans les notices concernées avec 
 ## 🗺️ Feuille de route
 
 1. **Définir la couverture visée** : matrice régions × périodes, en incluant les outre-mer et en distinguant les territoires réellement documentés des cases encore vides.
-2. **Continuer région par région** : la vague Bretagne–Alsace a ajouté cinq notices ; poursuivre ces pilotes, puis couvrir les autres régions métropolitaines et les outre-mer.
+2. **Continuer région par région** : les vagues Bretagne–Alsace et Poitou ont ajouté neuf notices ; poursuivre ces pilotes, puis couvrir les autres régions métropolitaines et les outre-mer.
 3. **Dans chaque région, avancer par périodes** : Moyen Âge, Temps modernes, XIXe, XXe et contemporain, sans supposer qu’une case vide signifie une absence historique.
 4. **Ajouter les variantes locales** avec `familleId`, `varianteLocale`, une source précise et des liens glossaire/encyclopédie cohérents.
 5. **Documenter les pratiques et les catégories de porteurs** uniquement lorsque la source les atteste ; conserver les formulations sources et les incertitudes.

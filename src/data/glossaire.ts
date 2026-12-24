@@ -5,8 +5,8 @@ export const glossaire: GlossaireEntry[] = [
     id: 'coiffe',
     terme: 'Coiffe',
     definition: 'Couvre-chef en tissu ou en une autre matière souple, ajusté ou non à la tête. Le terme recouvre des formes et des usages très différents selon les époques et les territoires.',
-    coiffeIds: ['coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'toque', 'giz-fouen', 'bonnet-bec-ried', 'bonnet-bord-droit', 'bonnet-nuit-chatellerault', 'toque-jean-paul-cartal', 'chaperon-dijon', 'kapenn-cap-sizun', 'chikolodenn-leon', 'coiffe-ploeuc-sur-lie', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen'],
-    articleIds: ['histoire-couvre-chefs', 'materiaux-et-techniques']
+    coiffeIds: ['coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'toque', 'giz-fouen', 'bonnet-bec-ried', 'bonnet-bord-droit', 'bonnet-nuit-chatellerault', 'toque-jean-paul-cartal', 'chaperon-dijon', 'kapenn-cap-sizun', 'chikolodenn-leon', 'coiffe-ploeuc-sur-lie', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen', 'coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'cayon-vienne-saint-pierre-saint-savin'],
+    articleIds: ['histoire-couvre-chefs', 'materiaux-et-techniques', 'traditions-bretonnes', 'alsace-traditions', 'traditions-poitevines']
   },
   {
     id: 'chaperon',
@@ -26,8 +26,8 @@ export const glossaire: GlossaireEntry[] = [
     id: 'dentelle',
     terme: 'Dentelle',
     definition: 'Ouvrage ajouré réalisé avec des fils et des techniques diverses. Sur une coiffe, elle peut être un élément de parure ou de finition.',
-    coiffeIds: ['bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'bonnet-bord-droit', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen'],
-    articleIds: ['materiaux-et-techniques', 'traditions-bretonnes']
+    coiffeIds: ['bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'bonnet-bord-droit', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen', 'coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil'],
+    articleIds: ['materiaux-et-techniques', 'traditions-bretonnes', 'alsace-traditions', 'traditions-poitevines']
   },
   {
     id: 'lin',
@@ -55,7 +55,7 @@ export const glossaire: GlossaireEntry[] = [
     terme: 'Coupe',
     definition: 'Traçage et découpe des pièces d’un vêtement ou d’un accessoire selon un patron ou une forme. La coupe conditionne le volume et l’ajustage.',
     coiffeIds: ['chaperon', 'coiffe-medievale', 'bonnet-nuit', 'coiffe-alsacienne', 'kepi', 'toque', 'kepi-modele-1867'],
-    articleIds: ['materiaux-et-techniques', 'metiers-et-symboles']
+    articleIds: ['materiaux-et-techniques', 'metiers-et-symboles', 'alsace-traditions']
   },
   {
     id: 'beret',
@@ -70,6 +70,13 @@ export const glossaire: GlossaireEntry[] = [
     definition: 'Coiffe militaire à visière. Les modèles, les insignes et les règles de port varient selon les périodes et les armées.',
     coiffeIds: ['kepi', 'kepi-modele-1867'],
     articleIds: ['metiers-et-symboles', 'histoire-couvre-chefs']
+  },
+  {
+    id: 'cayon',
+    terme: 'Cayon / caillon',
+    definition: 'Appellation locale attestée dans les notices Joconde pour des coiffes du Poitou. Les notices distinguent le dessus d’origine des parties reconstituées ; le terme ne définit pas un modèle unique.',
+    coiffeIds: ['coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'cayon-vienne-saint-pierre-saint-savin'],
+    articleIds: ['traditions-poitevines', 'materiaux-et-techniques']
   },
   {
     id: 'toque',

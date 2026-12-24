@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Reconstitution schématique du cayon de la Vienne</title>
+  <desc>Illustration originale fondée sur la description textuelle Joconde M0846000958 ; elle ne reproduit pas l’objet muséal.</desc>
+  <rect width="800" height="600" fill="#e8dfcf"/>
+  <circle cx="400" cy="285" r="220" fill="#f4ecdf"/>
+  <path d="M255 405c10-140 60-230 145-230s135 90 145 230c-80 50-210 50-290 0Z" fill="#fffaf0" stroke="#d8c9ac" stroke-width="8"/>
+  <path d="M295 370c15-95 45-155 105-155s90 60 105 155" fill="none" stroke="#ded1b9" stroke-width="10"/>
+  <path d="M255 405c90 40 200 40 290 0l20 60c-100 45-230 45-330 0Z" fill="#f0e4cf" stroke="#d8c9ac" stroke-width="7"/>
+  <path d="M300 220l100 70 100-70M400 290v120M350 410l50-35 50 35" fill="none" stroke="#b28a4e" stroke-width="8"/>
+  <path d="M280 445c80 25 160 25 240 0" fill="none" stroke="#71847a" stroke-width="10"/>
+</svg>
