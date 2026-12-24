@@ -14,11 +14,11 @@ Le projet explore les coiffes féminines, masculines et portées par tous les ge
 
 La version actuelle est un **prototype fonctionnel non exhaustif** :
 
-- **18 notices de coiffes** : 9 notices familles et 9 notices rattachées à une famille ;
+- **23 notices de coiffes** : 9 notices familles et 14 notices rattachées à une famille ;
 - **11 entrées de glossaire** ;
 - **5 articles de petite encyclopédie** ;
-- **18 illustrations vectorielles locales**, une par notice ;
-- **21 définitions de sources**, dont **13 notices précises** avec datation et inventaire/cote ou référence ;
+- **23 illustrations vectorielles locales**, une par notice ;
+- **26 définitions de sources**, dont **18 notices précises** avec datation et inventaire/cote ou référence ;
 - des pilotes documentaires en **Bretagne**, **Alsace**, pour les **usages professionnels ou militaires**, et pour le **Moyen Âge**.
 
 Les notices initiales ont été enrichies avec des sources datées et identifiables, avec leurs limites explicitement indiquées. L’exhaustivité globale du catalogue n’est pas revendiquée.
@@ -67,6 +67,12 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
   - `bonnet-nuit-chatellerault` ;
   - `chaperon-saumur` ;
   - `chaperon-dijon` ;
+- ajout de cinq notices supplémentaires dans les pilotes Bretagne et Alsace :
+  - `kapenn-cap-sizun` — Palissy `IM29005585` ;
+  - `chikolodenn-leon` — Palissy `IM29005520` ;
+  - `coiffe-ploeuc-sur-lie` — Palissy `IM22008035` ;
+  - `bonnet-bec-andolsheim` — Joconde `M0028001460` ;
+  - `bonnet-bec-pfaffenhoffen` — Joconde `M0028002126` ;
 - mise à jour des liens inverses entre notices, glossaire et articles pour les nouvelles notices.
 
 ### 3.4 Modèle de données et interface
@@ -81,13 +87,14 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
 
 ### 3.5 Illustrations
 
-- les 18 images sont des fichiers SVG locaux ;
+- les 23 images sont des fichiers SVG locaux ;
 - les illustrations sont des reconstitutions ou reconstitutions schématiques originales ;
 - `licence` est `null` pour le moment ;
 - le statut indique un usage illustratif uniquement et l’absence de valeur de document historique ;
 - aucune image de collection sous droits n’a été copiée dans le projet ;
 - les nouvelles images schématiques sont fondées sur des descriptions textuelles et ne reproduisent pas les objets sources ;
-- nouveaux fichiers SVG : `beret-conscrit.svg`, `bonnet-bec-ried.svg`, `bonnet-bord-droit.svg`, `bonnet-nuit-chatellerault.svg`, `chaperon-dijon.svg`, `chaperon-saumur.svg`, `giz-fouen.svg`, `kepi-modele-1867.svg` et `toque-jean-paul-cartal.svg`.
+- nouveaux fichiers SVG : `beret-conscrit.svg`, `bonnet-bec-ried.svg`, `bonnet-bord-droit.svg`, `bonnet-nuit-chatellerault.svg`, `chaperon-dijon.svg`, `chaperon-saumur.svg`, `giz-fouen.svg`, `kepi-modele-1867.svg` et `toque-jean-paul-cartal.svg` ;
+- fichiers SVG ajoutés dans la vague Bretagne–Alsace : `kapenn-cap-sizun.svg`, `chikolodenn-leon.svg`, `coiffe-ploeuc-sur-lie.svg`, `bonnet-bec-andolsheim.svg` et `bonnet-bec-pfaffenhoffen.svg`.
 
 ### 3.6 Validation et documentation
 
@@ -104,8 +111,8 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
 | **Coiffe médiévale** | Moyen Âge ; France, Europe | Enluminures `INI-D-76652` : femme ajustant sa coiffe, XIIIe–XIVe siècles, notice non illustrée ; Joconde `01380007058` : représentation iconographique. Pas d’objet textile autonome attesté par ces notices. |
 | **Bonnet de nuit** | Temps modernes, XIXe ; France, Europe | Joconde `M0846000865` : bonnet pour garçon en jersey blanc, XIXe siècle, utilisation au second semestre ; inventaires `1999.0.449`, `J.150`, `MC.1999.449`. Ne prouve pas une datation XVIe–XIXe siècle générale. |
 | **Bigoudène** | XIXe, XXe ; Bretagne, France | Palissy `IM29005540` : coiffe du Pays bigouden, première moitié du XXe siècle, enquête 2014, sans inventaire muséal distinct ; Joconde `M0205001087` : dessin de Pierre Cavellat de 1931–1934, droits réservés. |
-| **Coiffe bretonne** | XIXe, XXe ; Bretagne, France | Joconde `M08460036946` : coiffe du 3e quart du XIXe siècle, inventaire `2017.5.7` ; Palissy `IM29005580` : Giz Fouen de Rosporden, première moitié du XXe siècle, enquête 2015. |
-| **Coiffe alsacienne** | XIXe ; Alsace, France | Joconde `M0028002129` : bonnet à bec du Ried, 1er quart du XIXe siècle, inventaire `2009.8.1` ; Joconde `M0028001498` : bonnet à bord droit, 4e quart du XVIIIe et 1er quart du XIXe siècle, inventaire `R.90.70`. |
+| **Coiffe bretonne** | XIXe, XXe ; Bretagne, France | Joconde `M08460036946` : coiffe du 3e quart du XIXe siècle, inventaire `2017.5.7` ; Palissy `IM29005580`, `IM29005585`, `IM29005520` et `IM22008035` : Giz Fouen, Kapenn, Chikolodenn et coiffe de Ploeuc-sur-Lié, avec des notices d’inventaire et des localisations précises. |
+| **Coiffe alsacienne** | Temps modernes, XIXe, XXe ; Alsace, France | Joconde `M0028002129`, `M0028001498`, `M0028001460` et `M0028002126` : bonnets du Ried, de Colmar, d’Andolsheim et de Pfaffenhoffen, avec datations et inventaires. Les publics ne sont pas déduits de ces notices. |
 | **Béret** | XIXe, XXe, contemporain ; Béarn, France, Europe | Atelier-Musée du Chapeau : béret de conscrit de 1928, inventaire `97.11.292`. Cet exemplaire n’est pas spécifiquement un béret béarnais. |
 | **Képi** | XIXe, XXe ; France, Europe | Joconde `M0144005156` : képi modèle 1867 de sous-lieutenant, 1867–1871, inventaire `96.2.194`. Ne suffit pas à dater tous les képis. |
 | **Toque de cuisine** | XIXe, XXe, contemporain ; France, Europe | Atelier-Musée du Chapeau : toque de Jean-Paul Cartal de 1976, inventaire `2007.1.1`. N’établit pas une règle universelle de hauteur ou de grade. |
@@ -123,6 +130,11 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
 | **Bonnet de nuit pour garçon** | `bonnet-nuit` | XIXe ; France, Europe | Joconde `M0846000865`, inventaires `1999.0.449`, `J.150`, `MC.1999.449`. Garçons ; usages non précisés ; illustration schématique. |
 | **Chaperon liturgique de Saumur** | `chaperon` | Moyen Âge ; territoire non déduit | Joconde `M0759003208`, inventaires `919.13.3.149`, `Lair 591 E`, `Lair 652 E`. Usage religieux ; ne documente pas nécessairement le chaperon séculier. |
 | **Chaperon sur le relief de Dijon** | `chaperon` | Moyen Âge ; France | Joconde `01380007058`, inventaire `Arb.1182`. Source iconographique représentant hommes et femmes ; pas un objet textile. |
+| **Kapenn du Cap Sizun** | `coiffe-bretonne` | XXe ; Bretagne, France | Palissy `IM29005585`, première moitié du XXe siècle, enquête 2015. Notice d’inventaire localisée à Plogoff ; publics et usages non déduits. |
+| **Chikolodenn du Léon** | `coiffe-bretonne` | XXe ; Bretagne, France | Palissy `IM29005520`, première moitié du XXe siècle, enquête 2014. Notice d’inventaire ; pratiques de relevé des barbes rapportées, catégories non déduites. |
+| **Coiffe de Ploeuc-sur-Lié** | `coiffe-bretonne` | XXe ; Bretagne, France | Palissy `IM22008035`, première moitié du XXe siècle, enquête 2015. Notice d’inventaire ; rapprochement avec Lamballe présenté comme une hypothèse. |
+| **Bonnet à bec d’Andolsheim** | `coiffe-alsacienne` | Temps modernes ; Alsace, France | Joconde `M0028001460`, inventaire `R.90.32`, 4e quart du XVIIIe siècle. Accessoire de mode ; publics et usages des filtres non précisés. |
+| **Bonnet à bec de Pfaffenhoffen** | `coiffe-alsacienne` | XIXe ; Alsace, France | Joconde `M0028002126`, inventaire `2009.7.9`, 1er quart du XIXe siècle. Accessoire de mode ; publics et usages des filtres non précisés. |
 
 ## 6. Registre des sources précises ajoutées
 
@@ -141,6 +153,11 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
 | `bigoudenDessin` | Joconde `M0205001087` ; 1931–1934 ; inventaires `1994.5.34`, `94.5.34` | https://www.pop.culture.gouv.fr/notice/joconde/M0205001087 |
 | `coiffeBretonneChatellerault` | Joconde `M08460036946` ; 3e quart du XIXe ; inventaire `2017.5.7` | https://www.pop.culture.gouv.fr/notice/joconde/M08460036946 |
 | `coiffeRosporden` | Palissy `IM29005580` ; première moitié du XXe ; enquête 2015 | https://www.pop.culture.gouv.fr/notice/palissy/IM29005580 |
+| `coiffeKapenn` | Palissy `IM29005585` ; première moitié du XXe ; enquête 2015 | https://pop.culture.gouv.fr/notice/palissy/IM29005585 |
+| `coiffeChikolodenn` | Palissy `IM29005520` ; première moitié du XXe ; enquête 2014 | https://pop.culture.gouv.fr/notice/palissy/IM29005520 |
+| `coiffePloeuc` | Palissy `IM22008035` ; première moitié du XXe ; enquête 2015 | https://pop.culture.gouv.fr/notice/palissy/IM22008035 |
+| `coiffeAndolsheim` | Joconde `M0028001460` ; 4e quart du XVIIIe ; inventaire `R.90.32` | https://pop.culture.gouv.fr/notice/joconde/M0028001460 |
+| `coiffePfaffenhoffen` | Joconde `M0028002126` ; 1er quart du XIXe ; inventaire `2009.7.9` | https://pop.culture.gouv.fr/notice/joconde/M0028002126 |
 
 Les huit autres définitions de sources sont des portails institutionnels ou des points d’entrée de recherche : Cluny, Gallica, Musée de Bretagne, Musées de Strasbourg, POP, Musée de l’Armée, quai Branly et Arts et Métiers.
 
@@ -170,9 +187,9 @@ La CI GitHub Actions est définie dans `.github/workflows/ci.yml`. Elle exécute
 Vérifications automatisées réalisées lors du dernier contrôle :
 
 - `npm run typecheck` : réussi ;
-- `npm run validate:data` : réussi, 18 coiffes, 11 termes, 5 articles ;
+- `npm run validate:data` : réussi, 23 coiffes, 11 termes, 5 articles ;
 - `npm run build` : réussi ;
-- contrôle des relations : 9 familles et 9 notices rattachées à une famille.
+- contrôle des relations : 9 familles et 14 notices rattachées à une famille.
 
 Les tests manuels de clavier, de persistance des favoris et de parcours hors ligne ne sont pas documentés comme réalisés ; ils restent à effectuer dans le navigateur.
 
@@ -192,7 +209,7 @@ Les tests manuels de clavier, de persistance des favoris et de parcours hors lig
 ## 10. Prochaines étapes
 
 1. **Définir la matrice de couverture** régions × périodes, en incluant les outre-mer et en distinguant les données attestées des cases encore vides.
-2. **Continuer région par région** : terminer les pilotes Bretagne et Alsace, puis couvrir les autres régions métropolitaines et les outre-mer.
+2. **Continuer région par région** : la vague Bretagne–Alsace a ajouté cinq notices ; poursuivre ces pilotes, puis couvrir les autres régions métropolitaines et les outre-mer.
 3. **Avancer dans chaque région par périodes** : Moyen Âge, Temps modernes, XIXe, XXe et contemporain, sans déduire une absence historique d’une case vide.
 4. **Ajouter les variantes locales** avec `familleId`, `varianteLocale`, une source précise et des liens glossaire/encyclopédie cohérents.
 5. **Documenter les pratiques et catégories de porteurs** uniquement lorsque la source les atteste, en conservant les formulations sources et les incertitudes, et en harmonisant les vocabulaires sans effacer les termes sources.

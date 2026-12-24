@@ -163,5 +163,47 @@ export const sources = {
     date: '1ère moitié du XXe siècle ; enquête de 2015',
     reference: 'Palissy IM29005580',
     note: 'Coiffe « Giz Fouen » localisée à Rosporden, avec une description de ses variantes locales. Mentions légales : © Association Ijin ha spered ar vro ; © Région Bretagne. Notice d’inventaire Palissy ; aucun numéro d’inventaire muséal distinct n’est affiché.'
+  },
+  coiffeKapenn: {
+    titre: 'La KAPENN — notice Palissy IM29005585',
+    institution: 'Inventaire du patrimoine mobilier — Région Bretagne / POP',
+    url: 'https://pop.culture.gouv.fr/notice/palissy/IM29005585',
+    date: 'Première moitié du XXe siècle ; enquête de 2015',
+    reference: 'Palissy IM29005585',
+    note: 'Coiffe du Cap Sizun localisée à Plogoff, avec une mention de Plouénan comme lieu de création. La notice décrit aussi les formes anciennes et ultérieures ; il s’agit d’une notice d’inventaire Palissy et aucun numéro d’inventaire muséal distinct n’est affiché. Mentions légales : © Association Ijin ha spered ar vro ; © Région Bretagne.'
+  },
+  coiffeChikolodenn: {
+    titre: 'La CHIKOLODENN — notice Palissy IM29005520',
+    institution: 'Inventaire du patrimoine mobilier — Région Bretagne / POP',
+    url: 'https://pop.culture.gouv.fr/notice/palissy/IM29005520',
+    date: 'Première moitié du XXe siècle ; enquête de 2014',
+    reference: 'Palissy IM29005520',
+    note: 'Coiffe du Léon localisée à Plouénan, avec les cantons de Plouzévédé, Saint-Pol-de-Léon et Plouescat comme territoire de port. La notice décrit un fond froncé et des barbes ; elle ne fournit pas de numéro d’inventaire muséal distinct. Mentions légales : © Association Ijin ha spered ar vro ; © Région Bretagne.'
+  },
+  coiffePloeuc: {
+    titre: 'La coiffe de Ploeuc-sur-Lié — notice Palissy IM22008035',
+    institution: 'Inventaire du patrimoine mobilier — Région Bretagne / POP',
+    url: 'https://pop.culture.gouv.fr/notice/palissy/IM22008035',
+    date: 'Première moitié du XXe siècle ; enquête de 2015',
+    reference: 'Palissy IM22008035',
+    note: 'Coiffe localisée à Ploeuc-sur-Lié, commune fusionnée en Ploeuc-L’Hermitage en 2016. La notice décrit les modifications du début du XXe siècle et présente le rapprochement avec la coiffe de Lamballe comme une hypothèse. Notice d’inventaire Palissy, sans numéro d’inventaire muséal distinct affiché. Mentions légales : © Association Ijin ha spered ar vro ; © Région Bretagne.'
+  },
+  coiffeAndolsheim: {
+    titre: 'coiffe — bonnet à bec d’Andolsheim (Joconde M0028001460)',
+    institution: 'musée d’Unterlinden, Colmar — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/M0028001460',
+    date: '4e quart du XVIIIe siècle',
+    inventaire: 'R.90.32',
+    reference: 'Joconde M0028001460',
+    note: 'Bonnet à bec associé à Andolsheim comme lieu d’exécution ou d’utilisation, avec une utilisation comme accessoire de mode. Notice d’objet muséal ; elle ne précise pas la catégorie de porteur et ne documente pas toutes les coiffes alsaciennes.'
+  },
+  coiffePfaffenhoffen: {
+    titre: 'coiffe ; bonnet — bonnet à bec de Pfaffenhoffen (Joconde M0028002126)',
+    institution: 'musée d’Unterlinden, Colmar — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/M0028002126',
+    date: '1er quart du XIXe siècle',
+    inventaire: '2009.7.9',
+    reference: 'Joconde M0028002126',
+    note: 'Bonnet à bec associé à Pfaffenhoffen comme lieu d’exécution ou d’utilisation, avec une utilisation comme accessoire de mode. Crédit photographique : © Musée Unterlinden Colmar / Frantisek Zvardon. Cet exemplaire ne documente pas toutes les variantes alsaciennes.'
   }
 } satisfies Record<string, Source>;

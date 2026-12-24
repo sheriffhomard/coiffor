@@ -36,11 +36,11 @@ Le catalogue couvre aussi, lorsque les sources le permettent, les variantes de n
 
 | 📚 Contenu | Volume / état |
 | --- | --- |
-| 🗂️ Notices de coiffes | **18** : 9 familles et 9 notices rattachées à une famille |
+| 🗂️ Notices de coiffes | **23** : 9 familles et 14 notices rattachées à une famille |
 | 🔤 Entrées de glossaire | **11** |
 | 📖 Articles de petite encyclopédie | **5** |
-| 🖼️ Illustrations vectorielles locales | **18** |
-| 🔗 Définitions de sources | **21**, dont **13 notices précises** avec datation et inventaire/cote ou référence |
+| 🖼️ Illustrations vectorielles locales | **23** |
+| 🔗 Définitions de sources | **26**, dont **18 notices précises** avec datation et inventaire/cote ou référence |
 | 🗺️ Régions renseignées | Île-de-France, Europe, France, Bretagne, Alsace, Béarn — **couverture non exhaustive** |
 | ⏳ Périodes représentées | Moyen Âge, Temps modernes, XIXe siècle, XXe siècle, période contemporaine — couverture inégale |
 | 📦 Release GitHub | `v0.2.0` publiée ; les changements postérieurs ne constituent pas une nouvelle release |
@@ -55,9 +55,14 @@ Le catalogue couvre aussi, lorsque les sources le permettent, les variantes de n
 - 👨‍🍳 **Toque de Jean-Paul Cartal (1976)** — inventaire `2007.1.1` ;
 - 🌙 **Bonnet de nuit pour garçon** — notice Joconde `M0846000865` ;
 - ⛪ **Chaperon liturgique de Saumur** — notice Joconde `M0759003208` ;
-- 🪨 **Chaperon sur le relief de Dijon** — notice Joconde `01380007058`, source iconographique.
+- 🪨 **Chaperon sur le relief de Dijon** — notice Joconde `01380007058`, source iconographique ;
+- 🧵 **Kapenn du Cap Sizun** — notice Palissy `IM29005585`, première moitié du XXe siècle ;
+- 🧵 **Chikolodenn du Léon** — notice Palissy `IM29005520`, première moitié du XXe siècle ;
+- 🧵 **Coiffe de Ploeuc-sur-Lié** — notice Palissy `IM22008035`, première moitié du XXe siècle ;
+- 🎀 **Bonnet à bec d’Andolsheim** — notice Joconde `M0028001460`, 4e quart du XVIIIe siècle ;
+- 🎀 **Bonnet à bec de Pfaffenhoffen** — notice Joconde `M0028002126`, 1er quart du XIXe siècle.
 
-Les notices existantes ont été reliées à des sources datées et identifiables, avec leurs limites. certaines sources sont des objets textiles, d’autres des notices d’inventaire, des sculptures, des dessins ou des enluminures : elles ne sont pas interchangeables.
+Les notices ont été reliées à des sources datées et identifiables, avec leurs limites. Certaines sources sont des objets textiles, d’autres des notices d’inventaire, des sculptures, des dessins ou des enluminures : elles ne sont pas interchangeables.
 
 <a id="demarrage"></a>
 ## 🚀 Démarrage
@@ -121,7 +126,7 @@ src/
   types.ts          modèles TypeScript partagés
   styles.css        direction visuelle et responsive
 public/
-  images/           18 illustrations SVG locales
+  images/           23 illustrations SVG locales
   icons/            icônes de l’application installable
 scripts/
   validate-data.mjs contrôle automatique des données
@@ -228,7 +233,7 @@ Relier ensuite l’identifiant de l’article dans les notices concernées avec 
 ## 🗺️ Feuille de route
 
 1. **Définir la couverture visée** : matrice régions × périodes, en incluant les outre-mer et en distinguant les territoires réellement documentés des cases encore vides.
-2. **Continuer région par région** : terminer les pilotes Bretagne et Alsace, puis couvrir les autres régions métropolitaines et les outre-mer.
+2. **Continuer région par région** : la vague Bretagne–Alsace a ajouté cinq notices ; poursuivre ces pilotes, puis couvrir les autres régions métropolitaines et les outre-mer.
 3. **Dans chaque région, avancer par périodes** : Moyen Âge, Temps modernes, XIXe, XXe et contemporain, sans supposer qu’une case vide signifie une absence historique.
 4. **Ajouter les variantes locales** avec `familleId`, `varianteLocale`, une source précise et des liens glossaire/encyclopédie cohérents.
 5. **Documenter les pratiques et les catégories de porteurs** uniquement lorsque la source les atteste ; conserver les formulations sources et les incertitudes.

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Reconstitution schématique du bonnet à bec de Pfaffenhoffen</title>
+  <desc>Illustration originale fondée sur la description textuelle Joconde M0028002126 ; elle ne reproduit pas l’objet muséal.</desc>
+  <rect width="800" height="600" fill="#302f3a"/>
+  <circle cx="400" cy="290" r="220" fill="#41404e"/>
+  <path d="M250 410c5-145 65-245 150-245 60 0 105 40 135 105l65 100c-90 60-230 65-350 40Z" fill="#202127" stroke="#d8c9ac" stroke-width="8"/>
+  <path d="M300 360c25-100 60-155 110-155 45 0 75 30 100 80" fill="none" stroke="#f4e7bd" stroke-width="15"/>
+  <path d="M250 410c100 50 225 50 340 10l20 60c-110 50-245 50-360 5Z" fill="#171920" stroke="#d8c9ac" stroke-width="7"/>
+  <path d="M275 440c90 30 180 25 265-5" fill="none" stroke="#fffaf0" stroke-width="12"/>
+  <path d="M535 455c45 20 70 55 55 85-20 25-55 5-65-45M535 470c-35 25-45 60-20 75 25 10 45-15 45-50" fill="#202127" stroke="#d8c9ac" stroke-width="6"/>
+  <g fill="#fffaf0"><circle cx="335" cy="250" r="12"/><circle cx="400" cy="210" r="12"/><circle cx="465" cy="250" r="12"/><circle cx="370" cy="300" r="9"/><circle cx="440" cy="300" r="9"/></g>
+</svg>

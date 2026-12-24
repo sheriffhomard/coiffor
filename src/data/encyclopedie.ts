@@ -26,7 +26,7 @@ export const articles: ArticleEncyclopedie[] = [
       'Le feutrage transforme des fibres en une matière compactée ; le façonnage lui donne ensuite une silhouette. La dentelle et la broderie ajoutent des valeurs esthétiques et parfois symboliques. Ces techniques ne sont pas exclusives d’une région ou d’une période.',
       'Les outils — ciseaux, aiguilles, patrons, formes de modelage ou machines à coudre — doivent être rattachés à une pratique précise. Une liste générique ne remplace pas l’inventaire d’un atelier.'
     ],
-    coiffeIds: ['coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'beret', 'toque', 'giz-fouen', 'bonnet-bec-ried', 'bonnet-bord-droit', 'beret-conscrit', 'kepi-modele-1867', 'toque-jean-paul-cartal', 'bonnet-nuit-chatellerault'],
+    coiffeIds: ['chaperon', 'coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'beret', 'toque', 'giz-fouen', 'bonnet-bec-ried', 'bonnet-bord-droit', 'beret-conscrit', 'kepi-modele-1867', 'toque-jean-paul-cartal', 'bonnet-nuit-chatellerault', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen'],
     glossaireIds: ['lin', 'feutre', 'dentelle', 'coupe', 'faconnage'],
     sources: [sources.bretagne, sources.patrimoine, sources.quaiBranly]
   },
@@ -40,7 +40,7 @@ export const articles: ArticleEncyclopedie[] = [
       'Le port de fête, le travail quotidien et les rituels ne doivent pas être confondus. Les collections et les enquêtes de terrain permettent de documenter ces différences, plutôt que de figer une image idéalisée du costume.',
       'Les notices de ce catalogue sont des points de départ. Pour une publication patrimoniale, chaque variante devrait être reliée à une notice locale datée et créditée.'
     ],
-    coiffeIds: ['bigoudene', 'coiffe-bretonne', 'giz-fouen'],
+    coiffeIds: ['bigoudene', 'coiffe-bretonne', 'giz-fouen', 'kapenn-cap-sizun', 'chikolodenn-leon', 'coiffe-ploeuc-sur-lie'],
     glossaireIds: ['bigoudene', 'coiffe', 'dentelle'],
     sources: [sources.bretagne, sources.patrimoine]
   },
@@ -54,7 +54,7 @@ export const articles: ArticleEncyclopedie[] = [
       'Les influences et les circulations entre territoires doivent être étudiées avec prudence. Une ressemblance formelle ne prouve pas, à elle seule, une origine commune.',
       'Le Musée alsacien et les archives locales sont des portes d’entrée pour identifier les variantes et leurs contextes d’usage.'
     ],
-    coiffeIds: ['coiffe-alsacienne', 'bonnet-bec-ried', 'bonnet-bord-droit'],
+    coiffeIds: ['coiffe-alsacienne', 'bonnet-bec-ried', 'bonnet-bord-droit', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen'],
     glossaireIds: ['coiffe', 'dentelle', 'coupe'],
     sources: [sources.alsace, sources.patrimoine]
   },

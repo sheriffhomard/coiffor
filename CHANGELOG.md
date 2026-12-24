@@ -13,6 +13,7 @@ Toutes les modifications notables du projet sont documentées ici.
 ### Catalogue et modèle de données
 
 - Passage de **9 notices familles initiales à 18 notices au total** : 9 familles et 9 notices rattachées à une famille.
+- Vague Bretagne–Alsace : ajout de cinq variantes locales, portant le catalogue à **23 notices** : 9 familles et 14 notices rattachées à une famille.
 - Ajout des champs facultatifs `familleId` et `varianteLocale` pour documenter les variantes locales sans les fusionner dans un modèle générique.
 - Ajout des champs facultatifs `date`, `inventaire` et `reference` aux sources.
 - Ajout des notices :
@@ -27,11 +28,13 @@ Toutes les modifications notables du projet sont documentées ici.
   - `chaperon-dijon` — Joconde `01380007058`.
 - Enrichissement des notices familles avec des sources datées et identifiables, en conservant leurs incertitudes.
 - Ajout de **13 notices sources précises** dans `src/data/sources.ts`, soit 21 définitions de sources au total.
+- Ajout de cinq notices sources précises pour la Kapenn, la Chikolodenn, la coiffe de Ploeuc-sur-Lié et les bonnets d’Andolsheim et de Pfaffenhoffen : **26 définitions de sources**, dont **18 notices précises**.
 
 ### Sources et illustrations
 
 - Distinction entre objets textiles, notices d’inventaire Palissy, sculptures, dessins, enluminures, notices liturgiques et portails de recherche.
 - Ajout de neuf illustrations SVG locales pour les nouvelles notices.
+- Ajout de cinq reconstitutions schématiques SVG pour la vague Bretagne–Alsace, avec le même statut illustratif et l’absence de licence renseignée.
 - Clarification de toutes les illustrations : reconstitutions originales ou schématiques, licence non renseignée pour le moment, usage illustratif uniquement et absence de valeur de document historique.
 - Aucune image de collection sous droits n’a été copiée.
 
@@ -42,7 +45,7 @@ Toutes les modifications notables du projet sont documentées ici.
 - Affichage de **« Non précisé dans la source »** pour les informations non attestées.
 - Affichage séparé de la licence et du statut d’utilisation des images.
 - Renforcement de `scripts/validate-data.mjs` : familles inconnues, variantes sans nom local, datations des sources identifiées et mention explicite d’une licence non renseignée.
-- Mise à jour des liens inverses entre notices, glossaire et articles.
+- Mise à jour des liens inverses entre notices, glossaire et articles, avec correction de liens préexistants détectés lors du contrôle de cohérence bidirectionnelle.
 
 ## [0.2.0] - 2026-12-22
 

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Reconstitution schématique de la Kapenn du Cap Sizun</title>
+  <desc>Illustration originale fondée sur la description textuelle de la notice Palissy IM29005585 ; elle ne reproduit pas un objet historique.</desc>
+  <rect width="800" height="600" fill="#e8dfcf"/>
+  <circle cx="400" cy="290" r="220" fill="#f4ecdf"/>
+  <path d="M245 405c15-145 70-235 155-235s140 90 155 235c-85 55-225 55-310 0Z" fill="#fffaf0" stroke="#d8c9ac" stroke-width="8"/>
+  <path d="M260 300c-70-35-105 5-85 85 20 65 75 85 125 55M540 300c70-35 105 5 85 85-20 65-75 85-125 55" fill="#f0e4cf" stroke="#d8c9ac" stroke-width="7"/>
+  <path d="M245 405c95 45 215 45 310 0l20 65c-105 50-245 50-350 0Z" fill="#e6d7bd" stroke="#d8c9ac" stroke-width="7"/>
+  <path d="M280 445c85 30 175 30 260 0" fill="none" stroke="#71847a" stroke-width="11"/>
+  <path d="M400 175v245M350 205l50 30 50-30" fill="none" stroke="#b28a4e" stroke-width="7"/>
+</svg>

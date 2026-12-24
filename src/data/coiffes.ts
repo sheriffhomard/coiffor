@@ -128,7 +128,7 @@ export const coiffes: Coiffe[] = [
       'Bigoudène — reconstitution illustrative d’une coiffe traditionnelle, sans valeur de document historique.'
     ),
     sources: [sources.bigoudenPalissy, sources.bigoudenDessin, sources.bretagne, sources.patrimoine],
-    glossaireIds: ['bigoudene', 'dentelle', 'coiffe'],
+    glossaireIds: ['bigoudene', 'dentelle', 'coiffe', 'lin'],
     encyclopedieIds: ['traditions-bretonnes', 'materiaux-et-techniques']
   },
   {
@@ -151,14 +151,14 @@ export const coiffes: Coiffe[] = [
     techniques: ['Coupe', 'Couture', 'Dentelle', 'Broderie'],
     outils: ['Aiguille', 'Dé à coudre', 'Fil'],
     pratiques: ['Port régional', 'Cérémonie', 'Transmission des savoir-faire'],
-    incertitudes: 'La notice Joconde M08460036946 documente une coiffe du 3e quart du XIXe siècle associée à la Bretagne (inventaire 2017.5.7). La notice Palissy IM29005580 documente la coiffe « La GIZ FOUEN » de Rosporden, datée de la première moitié du XXe siècle (enquête de 2015). Ces exemplaires ne couvrent pas toutes les variantes bretonnes.',
+    incertitudes: 'La notice Joconde M08460036946 documente une coiffe du 3e quart du XIXe siècle associée à la Bretagne (inventaire 2017.5.7). Les notices Palissy IM29005580, IM29005585, IM29005520 et IM22008035 documentent respectivement la Giz Fouen de Rosporden, la Kapenn du Cap Sizun, la Chikolodenn du Léon et la coiffe de Ploeuc-sur-Lié, avec des datations et des localisations précises. Ces notices, dont certaines sont des notices d’inventaire plutôt que des objets muséaux, ne couvrent pas toutes les variantes bretonnes.',
     image: illustration(
       '/images/coiffe-bretonne.svg',
       'Reconstitution vectorielle d’une coiffe bretonne blanche avec un ruban et une broderie.',
       'Coiffe bretonne — reconstitution illustrative d’un ensemble de formes, non un modèle unique.'
     ),
-    sources: [sources.coiffeBretonneChatellerault, sources.coiffeRosporden, sources.bretagne, sources.patrimoine],
-    glossaireIds: ['coiffe', 'dentelle', 'faconnage'],
+    sources: [sources.coiffeBretonneChatellerault, sources.coiffeRosporden, sources.coiffeKapenn, sources.coiffeChikolodenn, sources.coiffePloeuc, sources.bretagne, sources.patrimoine],
+    glossaireIds: ['coiffe', 'dentelle', 'faconnage', 'bigoudene', 'lin'],
     encyclopedieIds: ['traditions-bretonnes', 'materiaux-et-techniques']
   },
   {
@@ -167,9 +167,9 @@ export const coiffes: Coiffe[] = [
     nom: 'Coiffe alsacienne',
     variantes: ['Coiffe traditionnelle alsacienne'],
     type: 'coiffe',
-    periodes: ['xixe', 'xxe'],
-    datation: 'XIXe–XXe siècles, formes à dater par notice locale',
-    datationDebut: 1800,
+    periodes: ['temps-modernes', 'xixe', 'xxe'],
+    datation: 'XVIIIe–XXe siècles, formes à dater par notice locale',
+    datationDebut: 1775,
     datationFin: 1999,
     regions: ['alsace', 'france'],
     publics: ['Femmes', 'Variantes selon les localités'],
@@ -181,14 +181,14 @@ export const coiffes: Coiffe[] = [
     techniques: ['Coupe', 'Couture', 'Dentelle', 'Broderie'],
     outils: ['Aiguille', 'Dé à coudre', 'Fil'],
     pratiques: ['Port régional', 'Fête', 'Transmission familiale'],
-    incertitudes: 'Les notices Joconde du musée d’Unterlinden (M0028002129 et M0028001498) documentent deux bonnets alsaciens datés et inventoriés. Elles ne couvrent pas la diversité des appellations locales et des datations alsaciennes.',
+    incertitudes: 'Les notices Joconde du musée d’Unterlinden M0028002129, M0028001498, M0028001460 et M0028002126 documentent quatre bonnets alsaciens datés et inventoriés, associés au Ried, à Colmar, à Andolsheim et à Pfaffenhoffen. Elles ne couvrent pas la diversité des appellations locales, des publics ou des datations alsaciennes.',
     image: illustration(
       '/images/coiffe-alsacienne.svg',
       'Reconstitution vectorielle d’une coiffe alsacienne blanche plissée avec ruban.',
       'Coiffe alsacienne — reconstitution illustrative d’une forme traditionnelle, non un document historique.'
     ),
-    sources: [sources.coiffeUnterlindenRied, sources.coiffeUnterlindenBordDroit, sources.alsace, sources.patrimoine],
-    glossaireIds: ['coiffe', 'dentelle', 'coupe'],
+    sources: [sources.coiffeUnterlindenRied, sources.coiffeUnterlindenBordDroit, sources.coiffeAndolsheim, sources.coiffePfaffenhoffen, sources.alsace, sources.patrimoine],
+    glossaireIds: ['coiffe', 'dentelle', 'coupe', 'lin'],
     encyclopedieIds: ['alsace-traditions', 'materiaux-et-techniques']
   },
   {
@@ -311,7 +311,7 @@ export const coiffes: Coiffe[] = [
     ),
     sources: [sources.coiffeRosporden, sources.bretagne, sources.patrimoine],
     glossaireIds: ['coiffe'],
-    encyclopedieIds: ['traditions-bretonnes']
+    encyclopedieIds: ['traditions-bretonnes', 'materiaux-et-techniques']
   },
   {
     id: 'bonnet-bec-ried',
@@ -407,7 +407,7 @@ export const coiffes: Coiffe[] = [
     ),
     sources: [sources.beretConscrit, sources.patrimoine],
     glossaireIds: ['beret'],
-    encyclopedieIds: ['metiers-et-symboles']
+    encyclopedieIds: ['metiers-et-symboles', 'materiaux-et-techniques']
   },
   {
     id: 'kepi-modele-1867',
@@ -439,7 +439,7 @@ export const coiffes: Coiffe[] = [
     ),
     sources: [sources.kepiNuits, sources.arme, sources.patrimoine],
     glossaireIds: ['kepi', 'coupe'],
-    encyclopedieIds: ['metiers-et-symboles', 'histoire-couvre-chefs']
+    encyclopedieIds: ['metiers-et-symboles', 'histoire-couvre-chefs', 'materiaux-et-techniques']
   },
   {
     id: 'toque-jean-paul-cartal',
@@ -568,6 +568,166 @@ export const coiffes: Coiffe[] = [
     sources: [sources.chaperonDijon, sources.cluny, sources.patrimoine],
     glossaireIds: ['chaperon', 'coiffe'],
     encyclopedieIds: ['histoire-couvre-chefs']
+  },
+  {
+    id: 'kapenn-cap-sizun',
+    slug: 'kapenn-cap-sizun',
+    nom: 'Kapenn du Cap Sizun',
+    familleId: 'coiffe-bretonne',
+    varianteLocale: 'Kapenn — Cap Sizun, notice localisée à Plogoff',
+    variantes: ['La KAPENN'],
+    type: 'coiffe',
+    periodes: ['xxe'],
+    datation: 'Première moitié du XXe siècle ; enquête de 2015',
+    datationDebut: 1900,
+    datationFin: 1949,
+    regions: ['bretagne', 'france'],
+    publics: [],
+    usages: [],
+    description: 'Coiffe du Cap Sizun documentée par la notice Palissy IM29005585, localisée à Plogoff.',
+    descriptionHistorique: 'La notice situe la Kapenn au Cap Sizun et mentionne Plouénan comme lieu de création. Elle rapporte une forme ancienne en lin, la Kapenn gozh, portée au XIXe siècle, puis une forme plus petite, la Kapenn vihan, au cours du XXe siècle. Ces formes sont présentées par la notice sans être fusionnées dans une notice unique.',
+    materiaux: ['Lin', 'Filet brodé'],
+    fabrication: 'La notice décrit une coiffe en filet brodé au cours du XXe siècle et une forme ancienne en lin ; elle ne fournit pas de patron détaillé.',
+    techniques: ['Broderie'],
+    outils: [],
+    pratiques: [],
+    incertitudes: 'La notice Palissy IM29005585 est une notice d’inventaire datée de la première moitié du XXe siècle, avec une enquête de 2015 ; elle ne fournit pas de numéro d’inventaire muséal distinct. Elle ne précise pas la catégorie de porteur ni les usages de la Kapenn principale. Les matières et les techniques sont rattachées aux formes décrites par la notice, pas à un exemplaire unique. L’illustration est schématique.',
+    image: illustration(
+      '/images/kapenn-cap-sizun.svg',
+      'Reconstitution schématique d’une coiffe claire à deux ailes latérales, d’après la description Palissy de la Kapenn.',
+      'Kapenn du Cap Sizun — reconstitution schématique d’après la notice Palissy IM29005585, sans valeur de document visuel historique.'
+    ),
+    sources: [sources.coiffeKapenn, sources.bretagne, sources.patrimoine],
+    glossaireIds: ['coiffe'],
+    encyclopedieIds: ['traditions-bretonnes']
+  },
+  {
+    id: 'chikolodenn-leon',
+    slug: 'chikolodenn-leon',
+    nom: 'Chikolodenn du Léon',
+    familleId: 'coiffe-bretonne',
+    varianteLocale: 'Chikolodenn — Léon, notice localisée à Plouénan',
+    variantes: ['La CHIKOLODENN'],
+    type: 'coiffe',
+    periodes: ['xxe'],
+    datation: 'Première moitié du XXe siècle ; enquête de 2014',
+    datationDebut: 1900,
+    datationFin: 1949,
+    regions: ['bretagne', 'france'],
+    publics: [],
+    usages: [],
+    description: 'Coiffe du Léon documentée par la notice Palissy IM29005520, avec un fond froncé et des barbes.',
+    descriptionHistorique: 'La notice situe la Chikolodenn dans les cantons de Plouzévédé, Saint-Pol-de-Léon et Plouescat. Elle raconte l’évolution des matières et des ornamentations, puis décrit des barbes généralement relevées vers l’arrière pour le travail et le repas. Ces pratiques sont rapportées par la source et ne sont pas généralisées à toutes les coiffes bretonnes.',
+    materiaux: ['Toile fine', 'Tulle de coton', 'Filet', 'Soie', 'Nylon'],
+    fabrication: 'La notice décrit un fond froncé et des barbes réunies par un nœud ou un pliage, avec des matières variables selon les époques.',
+    techniques: ['Framage', 'Nœud', 'Pliage'],
+    outils: [],
+    pratiques: ['Relever les barbes pour le travail et le repas'],
+    incertitudes: 'La notice Palissy IM29005520 est une notice d’inventaire de la première moitié du XXe siècle, avec une enquête de 2014 ; elle ne fournit pas de numéro d’inventaire muséal distinct. Les matériaux listés correspondent aux formes successives évoquées dans le texte ; la notice ne documente pas un exemplaire unique. La catégorie de porteur et les usages au sens des filtres ne sont pas déduits. L’illustration est schématique.',
+    image: illustration(
+      '/images/chikolodenn-leon.svg',
+      'Reconstitution schématique d’une coiffe froncée avec deux longues barbes, d’après la description Palissy de la Chikolodenn.',
+      'Chikolodenn du Léon — reconstitution schématique d’après la notice Palissy IM29005520, sans valeur de document visuel historique.'
+    ),
+    sources: [sources.coiffeChikolodenn, sources.bretagne, sources.patrimoine],
+    glossaireIds: ['coiffe'],
+    encyclopedieIds: ['traditions-bretonnes']
+  },
+  {
+    id: 'coiffe-ploeuc-sur-lie',
+    slug: 'coiffe-ploeuc-sur-lie',
+    nom: 'Coiffe de Ploeuc-sur-Lié',
+    familleId: 'coiffe-bretonne',
+    varianteLocale: 'Coiffe de Ploeuc-sur-Lié — commune fusionnée en Ploeuc-L’Hermitage en 2016',
+    variantes: ['La coiffe de Ploeuc-sur-Lié'],
+    type: 'coiffe',
+    periodes: ['xxe'],
+    datation: 'Première moitié du XXe siècle ; enquête de 2015',
+    datationDebut: 1900,
+    datationFin: 1949,
+    regions: ['bretagne', 'france'],
+    publics: [],
+    usages: [],
+    description: 'Coiffe de Ploeuc-sur-Lié documentée par la notice Palissy IM22008035.',
+    descriptionHistorique: 'La notice décrit une coiffe dont le fond et la mentonnière se réduisent au début du XXe siècle, avec un nœud arrière empesé maintenu à l’horizontale. Elle indique que la forme du XIXe siècle aurait été proche de celle de Lamballe : ce rapprochement est présenté comme une hypothèse dans la source, pas comme un fait établi.',
+    materiaux: [],
+    fabrication: 'La notice décrit la réduction du fond et de la mentonnière, puis l’ajout d’un nœud arrière empesé ; elle ne donne pas de matière ou de patron précis pour un exemplaire.',
+    techniques: ['Empesage'],
+    outils: [],
+    pratiques: [],
+    incertitudes: 'La notice Palissy IM22008035 est une notice d’inventaire de la première moitié du XXe siècle, avec une enquête de 2015 ; elle ne fournit pas de numéro d’inventaire muséal distinct. Les matériaux, les publics et les usages ne sont pas précisés pour cette coiffe. La commune de Ploeuc-sur-Lié a fusionné en Ploeuc-L’Hermitage en 2016. L’illustration est schématique.',
+    image: illustration(
+      '/images/coiffe-ploeuc-sur-lie.svg',
+      'Reconstitution schématique d’une coiffe claire avec un nœud arrière, d’après la description Palissy de Ploeuc-sur-Lié.',
+      'Coiffe de Ploeuc-sur-Lié — reconstitution schématique d’après la notice Palissy IM22008035, sans valeur de document visuel historique.'
+    ),
+    sources: [sources.coiffePloeuc, sources.bretagne, sources.patrimoine],
+    glossaireIds: ['coiffe'],
+    encyclopedieIds: ['traditions-bretonnes']
+  },
+  {
+    id: 'bonnet-bec-andolsheim',
+    slug: 'bonnet-bec-andolsheim',
+    nom: 'Bonnet à bec d’Andolsheim',
+    familleId: 'coiffe-alsacienne',
+    varianteLocale: 'Bonnet à bec — Andolsheim, 4e quart du XVIIIe siècle',
+    variantes: ['coiffe', 'bonnet à bec'],
+    type: 'bonnet',
+    periodes: ['temps-modernes'],
+    datation: '4e quart du XVIIIe siècle',
+    datationDebut: 1775,
+    datationFin: 1799,
+    regions: ['alsace', 'france'],
+    publics: [],
+    usages: [],
+    description: 'Bonnet à bec d’Andolsheim documenté par la notice Joconde M0028001460.',
+    descriptionHistorique: 'La notice associe ce bonnet à Andolsheim comme lieu d’exécution ou d’utilisation et le date du quatrième quart du XVIIIe siècle. Elle décrit un fond en damas de soie verte, des motifs floraux, une dentelle métallique dorée et un ruban jaune. La destination indiquée est celle d’un accessoire de mode ; la catégorie de porteur n’est pas précisée.',
+    materiaux: ['Soie', 'Coton', 'Métal', 'Fibre cellulosique'],
+    fabrication: 'Bonnet à bec avec fond en damas de soie, broderie de filets métalliques, dentelle métallique aux fuseaux, ruban et doublure, selon la notice Joconde.',
+    techniques: ['Broderie', 'Dentelle aux fuseaux', 'Couture main'],
+    outils: [],
+    pratiques: ['Utilisation comme accessoire de mode'],
+    incertitudes: 'La notice Joconde M0028001460 documente un objet muséal du quatrième quart du XVIIIe siècle, inventaire R.90.32, associé à Andolsheim. Elle ne précise pas la catégorie de porteur et ne documente pas toutes les coiffes alsaciennes. Les usages des filtres ne sont pas déduits de la destination « accessoire de mode ». L’illustration est schématique.',
+    image: illustration(
+      '/images/bonnet-bec-andolsheim.svg',
+      'Reconstitution schématique d’un bonnet à bec vert avec parures dorées, d’après la description Joconde M0028001460.',
+      'Bonnet à bec d’Andolsheim — reconstitution schématique d’après la notice Joconde, sans valeur de document visuel historique.'
+    ),
+    sources: [sources.coiffeAndolsheim, sources.alsace, sources.patrimoine],
+    glossaireIds: ['coiffe', 'dentelle'],
+    encyclopedieIds: ['alsace-traditions', 'materiaux-et-techniques']
+  },
+  {
+    id: 'bonnet-bec-pfaffenhoffen',
+    slug: 'bonnet-bec-pfaffenhoffen',
+    nom: 'Bonnet à bec de Pfaffenhoffen',
+    familleId: 'coiffe-alsacienne',
+    varianteLocale: 'Bonnet à bec — Pfaffenhoffen, 1er quart du XIXe siècle',
+    variantes: ['coiffe ; bonnet', 'bonnet à bec'],
+    type: 'bonnet',
+    periodes: ['xixe'],
+    datation: '1er quart du XIXe siècle',
+    datationDebut: 1800,
+    datationFin: 1824,
+    regions: ['alsace', 'france'],
+    publics: [],
+    usages: [],
+    description: 'Bonnet à bec de Pfaffenhoffen documenté par la notice Joconde M0028002126.',
+    descriptionHistorique: 'La notice associe ce bonnet à Pfaffenhoffen comme lieu d’exécution ou d’utilisation et le date du premier quart du XIXe siècle. Elle décrit une soie noire à motifs floraux, une large dentelle, un ruban et un nœud de nuque. Il appartient à une donation de onze coiffes et sa destination est celle d’un accessoire de mode.',
+    materiaux: ['Soie', 'Fibre cellulosique'],
+    fabrication: 'Bonnet à bec en soie avec motifs floraux, dentelle, ruban, nœud de nuque et doublure, selon la notice Joconde.',
+    techniques: ['Tissage', 'Rubanerie', 'Dentelle aux fuseaux', 'Couture main'],
+    outils: [],
+    pratiques: ['Utilisation comme accessoire de mode'],
+    incertitudes: 'La notice Joconde M0028002126 documente un objet muséal du premier quart du XIXe siècle, inventaire 2009.7.9, associé à Pfaffenhoffen. Elle ne précise pas la catégorie de porteur et ne documente pas toutes les variantes alsaciennes. Les usages des filtres ne sont pas déduits de la destination « accessoire de mode ». L’illustration est schématique.',
+    image: illustration(
+      '/images/bonnet-bec-pfaffenhoffen.svg',
+      'Reconstitution schématique d’un bonnet à bec noir à motifs clairs et dentelle, d’après la description Joconde M0028002126.',
+      'Bonnet à bec de Pfaffenhoffen — reconstitution schématique d’après la notice Joconde, sans valeur de document visuel historique.'
+    ),
+    sources: [sources.coiffePfaffenhoffen, sources.alsace, sources.patrimoine],
+    glossaireIds: ['coiffe', 'dentelle'],
+    encyclopedieIds: ['alsace-traditions', 'materiaux-et-techniques']
   }
 ];
 
