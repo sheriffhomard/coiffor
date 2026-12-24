@@ -340,5 +340,32 @@ export const sources = {
     inventaire: 'D 86.841',
     reference: 'Joconde 0964-003783',
     note: 'Coiffe avec rangs de ruche tuyautés formant une mentonnière boutonnée, en batiste de lin, avec broderie et dentelle. Utilisation dans l’Ain. Crédit : © Musées des Pays de l’Ain, © Direction des Musées de France, 1999 ; photo © Georges Alves, reproduction soumise à autorisation.'
+  },
+  vendeeLucon: {
+    titre: 'coiffe de Luçon — notice Joconde M0846000933',
+    institution: 'musée municipal de l’hôtel de Sully, Châtellerault — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/M0846000933',
+    date: '4e quart du XIXe siècle et 1er quart du XXe siècle',
+    inventaire: '1999.0.563 ; m.102 ; MC.1999.563',
+    reference: 'Joconde M0846000933',
+    note: 'Coiffe avec cayenne en carton, caye (doublure) en coton bleu et coton fantaisie blanc, bordure visage en dentelle type guipure et dessus. Lieu d’exécution : Luçon ; lieu d’utilisation : Le Boupère et Sainte-Hermine. Crédit : © Alienor.org, Musées de Châtellerault, 2026 ; photo © musées de Châtellerault, Laetitia Briand.'
+  },
+  vendeeFontenay: {
+    titre: 'coiffe de Fontenay-le-Comte — notice Joconde M0846000939',
+    institution: 'musée municipal de l’hôtel de Sully, Châtellerault — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/M0846000939',
+    date: '1er quart du XIXe siècle',
+    inventaire: '1999.0.569 ; m.108 ; MC.1999.569',
+    reference: 'Joconde M0846000939',
+    note: 'Coiffe avec cayenne matelassée reconstituée avec des matériaux modernes, mousseline et dessus ; dos plissé en cœur. Lieu d’exécution : Fontenay-le-Comte ; utilisation en Vendée. Crédit : © Alienor.org, Musées de Châtellerault, 2026 ; photo © musées de Châtellerault, Laetitia Briand.'
+  },
+  vendeeClaque: {
+    titre: 'élément de coiffe claque — notice Joconde M0846001370',
+    institution: 'musée municipal de l’hôtel de Sully, Châtellerault — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/M0846001370',
+    date: '2e moitié du XIXe siècle',
+    inventaire: '1999.0.1001 ; T.110 ; MC.1999.1001',
+    reference: 'Joconde M0846001370',
+    note: 'Élément de coiffe (partie dos et passe), dessus de la coiffe nommée claque portée à La Châtaigneraie en Vendée ; 14 motifs brodés. Lieu d’exécution : La Châtaigneraie ; utilisation en Vendée. Crédit : © Alienor.org, Musées de Châtellerault, 2026 ; photo © musées de Châtellerault, Laetitia Briand.'
   }
 } satisfies Record<string, Source>;

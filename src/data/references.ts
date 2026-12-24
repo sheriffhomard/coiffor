@@ -21,7 +21,8 @@ export const regions: Region[] = [
   { id: 'guyane', label: 'Guyane', description: 'Représentations liées à Cayenne et à la Guyane, avec leurs limites iconographiques.' },
   { id: 'antilles', label: 'Antilles', description: 'Représentations de costumes et de coiffes antillaises, sans attribution insulaire non attestée.' },
   { id: 'bourgogne', label: 'Bourgogne', description: 'Coiffes et costumes bourguignons, avec des variantes documentées à Mâcon et Tournus.' },
-  { id: 'ain', label: 'Ain / Pays de l’Ain', description: 'Coiffes et costumes de l’Ain, avec des variantes documentées à Pont-de-Vaux et dans le département.' }
+  { id: 'ain', label: 'Ain / Pays de l’Ain', description: 'Coiffes et costumes de l’Ain, avec des variantes documentées à Pont-de-Vaux et dans le département.' },
+  { id: 'vendee', label: 'Vendée', description: 'Coiffes et éléments de coiffes vendéens, avec des localisations communales attestées.' }
 ];
 
 export const typeLabels: Record<string, string> = {

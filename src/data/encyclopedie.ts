@@ -26,8 +26,8 @@ export const articles: ArticleEncyclopedie[] = [
       'Le feutrage transforme des fibres en une matière compactée ; le façonnage lui donne ensuite une silhouette. La dentelle et la broderie ajoutent des valeurs esthétiques et parfois symboliques. Ces techniques ne sont pas exclusives d’une région ou d’une période.',
       'Les outils — ciseaux, aiguilles, patrons, formes de modelage ou machines à coudre — doivent être rattachés à une pratique précise. Une liste générique ne remplace pas l’inventaire d’un atelier.'
     ],
-    coiffeIds: ['chaperon', 'coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'beret', 'toque', 'giz-fouen', 'bonnet-bec-ried', 'bonnet-bord-droit', 'beret-conscrit', 'kepi-modele-1867', 'toque-jean-paul-cartal', 'bonnet-nuit-chatellerault', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen', 'coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'cayon-vienne-saint-pierre-saint-savin', 'coiffe-normande', 'coiffe-type-normande', 'coiffe-mousseline-tulle', 'bonnet-rond-eure', 'coiffe-macon', 'coiffe-macon-type-a', 'coiffe-macon-type-b', 'coiffe-macon-type-c', 'coiffe-ain', 'coiffe-pont-de-vaux-satin', 'coiffe-pont-de-vaux-mariee', 'coiffe-ain-ruche'],
-    glossaireIds: ['coiffe', 'lin', 'feutre', 'dentelle', 'coupe', 'faconnage', 'beret', 'cayon', 'coiffe-normande', 'coiffe-macon', 'coiffe-ain'],
+    coiffeIds: ['chaperon', 'coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'beret', 'toque', 'giz-fouen', 'bonnet-bec-ried', 'bonnet-bord-droit', 'beret-conscrit', 'kepi-modele-1867', 'toque-jean-paul-cartal', 'bonnet-nuit-chatellerault', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen', 'coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'cayon-vienne-saint-pierre-saint-savin', 'coiffe-normande', 'coiffe-type-normande', 'coiffe-mousseline-tulle', 'bonnet-rond-eure', 'coiffe-macon', 'coiffe-macon-type-a', 'coiffe-macon-type-b', 'coiffe-macon-type-c', 'coiffe-ain', 'coiffe-pont-de-vaux-satin', 'coiffe-pont-de-vaux-mariee', 'coiffe-ain-ruche', 'coiffe-vendeenne', 'coiffe-lucon', 'coiffe-fontenay-le-comte', 'coiffe-claque-chataigneraie'],
+    glossaireIds: ['coiffe', 'lin', 'feutre', 'dentelle', 'coupe', 'faconnage', 'beret', 'cayon', 'coiffe-normande', 'coiffe-macon', 'coiffe-ain', 'coiffe-vendeenne'],
     sources: [sources.bretagne, sources.patrimoine, sources.quaiBranly]
   },
   {
@@ -127,6 +127,20 @@ export const articles: ArticleEncyclopedie[] = [
     coiffeIds: ['coiffe-ain', 'coiffe-pont-de-vaux-satin', 'coiffe-pont-de-vaux-mariee', 'coiffe-ain-ruche'],
     glossaireIds: ['coiffe', 'coiffe-ain', 'dentelle'],
     sources: [sources.ainSatin, sources.ainMariee, sources.ainRuche, sources.patrimoine]
+  },
+  {
+    id: 'traditions-vendeennes',
+    slug: 'coiffes-vendeennes',
+    titre: 'Coiffes et éléments de coiffes vendéens',
+    resume: 'Coiffes de Luçon et de Fontenay-le-Comte, élément de claque de La Châtaigneraie : objets, parties et reconstructions.',
+    paragraphs: [
+      'Trois notices du musée municipal de l’hôtel de Sully de Châtellerault documentent des coiffes ou des éléments de coiffes associés à la Vendée.',
+      'La coiffe de Luçon est datée du quatrième quart du XIXe siècle et du premier quart du XXe siècle. Celle de Fontenay-le-Comte est datée du premier quart du XIXe siècle et comporte une cayenne matelassée explicitement reconstituée avec des matériaux modernes. L’élément de La Châtaigneraie appartient à la seconde moitié du XIXe siècle et ne documente que la partie dos et la passe d’une coiffe nommée claque.',
+      'Ces notices ne permettent pas de déduire les publics, les usages, les outils ou les pratiques des filtres. Les objets complets, les éléments et les parties reconstituées doivent rester distincts.'
+    ],
+    coiffeIds: ['coiffe-vendeenne', 'coiffe-lucon', 'coiffe-fontenay-le-comte', 'coiffe-claque-chataigneraie'],
+    glossaireIds: ['coiffe', 'coiffe-vendeenne', 'dentelle'],
+    sources: [sources.vendeeLucon, sources.vendeeFontenay, sources.vendeeClaque, sources.patrimoine]
   },
   {
     id: 'metiers-et-symboles',

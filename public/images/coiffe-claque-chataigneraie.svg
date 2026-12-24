@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Reconstitution schématique d’un élément de claque de La Châtaigneraie</title>
+  <desc>Illustration originale d’un élément de coiffe fondée sur la description textuelle Joconde M0846001370 ; elle ne reproduit pas l’objet muséal.</desc>
+  <rect width="800" height="600" fill="#e3e8e4"/>
+  <circle cx="400" cy="285" r="220" fill="#f0f4ef"/>
+  <path d="M285 420c10-150 55-245 115-245s105 95 115 245c-70 35-160 35-230 0Z" fill="#fffaf0" stroke="#a9c1b2" stroke-width="8"/>
+  <path d="M315 385c15-100 45-165 85-165s70 65 85 165" fill="none" stroke="#c9d9cc" stroke-width="12"/>
+  <path d="M285 420c70 30 150 30 230 0l15 55c-80 35-180 35-260 0Z" fill="#eee7d8" stroke="#a9c1b2" stroke-width="7"/>
+  <g fill="none" stroke="#71847a" stroke-width="5"><path d="M340 245c20-25 40-25 60 0s40 25 60 0"/><path d="M360 285c15-20 35-20 50 0s35 20 50 0"/><path d="M380 325c10-15 30-15 40 0s30 15 40 0"/></g>
+  <path d="M320 450c50 25 110 25 160 0" fill="none" stroke="#a77b45" stroke-width="9"/>
+</svg>

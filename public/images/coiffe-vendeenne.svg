@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Reconstitution schématique d’une coiffe vendéenne</title>
+  <desc>Illustration originale fondée sur des descriptions textuelles Joconde ; elle ne reproduit pas les objets muséaux.</desc>
+  <rect width="800" height="600" fill="#e7e3d8"/>
+  <circle cx="400" cy="285" r="220" fill="#f4f0e5"/>
+  <path d="M245 410c10-145 70-235 155-235s145 90 155 235c-85 50-225 50-310 0Z" fill="#fffaf0" stroke="#c9b98f" stroke-width="8"/>
+  <path d="M285 375c20-105 55-170 115-170s95 65 115 170" fill="none" stroke="#ddd0b2" stroke-width="12"/>
+  <path d="M245 410c90 40 220 40 310 0l20 65c-105 45-245 45-350 0Z" fill="#eee4cf" stroke="#c9b98f" stroke-width="7"/>
+  <path d="M275 445c85 30 185 30 270 0" fill="none" stroke="#a77b45" stroke-width="10"/>
+  <g fill="none" stroke="#71847a" stroke-width="6"><path d="M325 230c20-25 40-25 60 0s40 25 60 0"/><path d="M345 275c15-20 35-20 50 0s35 20 50 0"/></g>
+</svg>

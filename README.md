@@ -36,12 +36,12 @@ Le catalogue couvre aussi, lorsque les sources le permettent, les variantes de n
 
 | 📚 Contenu | Volume / état |
 | --- | --- |
-| 🗂️ Notices de coiffes | **43** : 14 familles et 29 notices rattachées à une famille |
-| 🔤 Entrées de glossaire | **15** |
-| 📖 Articles de petite encyclopédie | **10** |
-| 🖼️ Illustrations vectorielles locales | **43** |
-| 🔗 Définitions de sources | **41**, dont **33 notices précises** avec datation et inventaire/cote ou référence |
-| 🗺️ Régions renseignées | Île-de-France, Europe, France, Bretagne, Alsace, Béarn, Poitou, Normandie, Corse, Guyane, Antilles, Bourgogne, Ain / Pays de l’Ain — **couverture non exhaustive** |
+| 🗂️ Notices de coiffes | **47** : 15 familles et 32 notices rattachées à une famille |
+| 🔤 Entrées de glossaire | **16** |
+| 📖 Articles de petite encyclopédie | **11** |
+| 🖼️ Illustrations vectorielles locales | **47** |
+| 🔗 Définitions de sources | **44**, dont **36 notices précises** avec datation et inventaire/cote ou référence |
+| 🗺️ Régions renseignées | Île-de-France, Europe, France, Bretagne, Alsace, Béarn, Poitou, Normandie, Corse, Guyane, Antilles, Bourgogne, Ain / Pays de l’Ain, Vendée — **couverture non exhaustive** |
 | ⏳ Périodes représentées | Moyen Âge, Temps modernes, XIXe siècle, XXe siècle, période contemporaine — couverture inégale |
 | 📦 Release GitHub | `v0.2.0` publiée ; les changements postérieurs ne constituent pas une nouvelle release |
 
@@ -80,7 +80,11 @@ Le catalogue couvre aussi, lorsque les sources le permettent, les variantes de n
 - 🧵 **Coiffe de l’Ain** — famille documentaire reliée aux notices Joconde `0964-003803`, `0964-003802` et `0964-003783` ;
 - 🧵 **Coiffe en satin de Pont-de-Vaux** — XIXe siècle, inventaire `D 86.840` ;
 - 🧵 **Coiffe de femme mariée de Pont-de-Vaux** — XIXe siècle, inventaire `D 86.867` ;
-- 🧵 **Coiffe à ruche et mentonnière de l’Ain** — XIXe siècle, inventaire `D 86.841`.
+- 🧵 **Coiffe à ruche et mentonnière de l’Ain** — XIXe siècle, inventaire `D 86.841` ;
+- 🧵 **Coiffe vendéenne** — famille documentaire reliée aux notices Joconde `M0846000933`, `M0846000939` et `M0846001370` ;
+- 🧵 **Coiffe de Luçon** — 4e quart du XIXe siècle et 1er quart du XXe siècle, inventaire `1999.0.563` ;
+- 🧵 **Coiffe de Fontenay-le-Comte** — 1er quart du XIXe siècle, inventaire `1999.0.569`, cayenne reconstituée signalée ;
+- 🧵 **Élément de claque de La Châtaigneraie** — 2e moitié du XIXe siècle, inventaire `1999.0.1001`, élément et non coiffe complète.
 
 Les notices ont été reliées à des sources datées et identifiables, avec leurs limites. Certaines sources sont des objets textiles, d’autres des notices d’inventaire, des sculptures, des dessins ou des enluminures : elles ne sont pas interchangeables.
 
@@ -146,7 +150,7 @@ src/
   types.ts          modèles TypeScript partagés
   styles.css        direction visuelle et responsive
 public/
-  images/           43 illustrations SVG locales
+  images/           47 illustrations SVG locales
   icons/            icônes de l’application installable
 scripts/
   validate-data.mjs contrôle automatique des données
