@@ -5,8 +5,8 @@ export const glossaire: GlossaireEntry[] = [
     id: 'coiffe',
     terme: 'Coiffe',
     definition: 'Couvre-chef en tissu ou en une autre matière souple, ajusté ou non à la tête. Le terme recouvre des formes et des usages très différents selon les époques et les territoires.',
-    coiffeIds: ['coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'toque', 'giz-fouen', 'bonnet-bec-ried', 'bonnet-bord-droit', 'bonnet-nuit-chatellerault', 'toque-jean-paul-cartal', 'chaperon-dijon', 'kapenn-cap-sizun', 'chikolodenn-leon', 'coiffe-ploeuc-sur-lie', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen', 'coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'cayon-vienne-saint-pierre-saint-savin', 'coiffe-normande', 'coiffe-type-normande', 'coiffe-mousseline-tulle', 'bonnet-rond-eure', 'representations-coiffes', 'portrait-femme-corse', 'creole-de-cayenne', 'deux-antillaises'],
-    articleIds: ['histoire-couvre-chefs', 'materiaux-et-techniques', 'traditions-bretonnes', 'alsace-traditions', 'traditions-poitevines', 'traditions-normandes', 'representations-iconographiques']
+    coiffeIds: ['coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'toque', 'giz-fouen', 'bonnet-bec-ried', 'bonnet-bord-droit', 'bonnet-nuit-chatellerault', 'toque-jean-paul-cartal', 'chaperon-dijon', 'kapenn-cap-sizun', 'chikolodenn-leon', 'coiffe-ploeuc-sur-lie', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen', 'coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'cayon-vienne-saint-pierre-saint-savin', 'coiffe-normande', 'coiffe-type-normande', 'coiffe-mousseline-tulle', 'bonnet-rond-eure', 'representations-coiffes', 'portrait-femme-corse', 'creole-de-cayenne', 'deux-antillaises', 'coiffe-macon', 'coiffe-macon-type-a', 'coiffe-macon-type-b', 'coiffe-macon-type-c'],
+    articleIds: ['histoire-couvre-chefs', 'materiaux-et-techniques', 'traditions-bretonnes', 'alsace-traditions', 'traditions-poitevines', 'traditions-normandes', 'representations-iconographiques', 'traditions-bourguignonnes']
   },
   {
     id: 'chaperon',
@@ -26,8 +26,8 @@ export const glossaire: GlossaireEntry[] = [
     id: 'dentelle',
     terme: 'Dentelle',
     definition: 'Ouvrage ajouré réalisé avec des fils et des techniques diverses. Sur une coiffe, elle peut être un élément de parure ou de finition.',
-    coiffeIds: ['bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'bonnet-bord-droit', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen', 'coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'coiffe-normande', 'bonnet-rond-eure'],
-    articleIds: ['materiaux-et-techniques', 'traditions-bretonnes', 'alsace-traditions', 'traditions-poitevines', 'traditions-normandes']
+    coiffeIds: ['bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'bonnet-bord-droit', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen', 'coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'coiffe-normande', 'bonnet-rond-eure', 'coiffe-macon', 'coiffe-macon-type-a', 'coiffe-macon-type-b', 'coiffe-macon-type-c'],
+    articleIds: ['materiaux-et-techniques', 'traditions-bretonnes', 'alsace-traditions', 'traditions-poitevines', 'traditions-normandes', 'traditions-bourguignonnes']
   },
   {
     id: 'lin',
@@ -84,6 +84,13 @@ export const glossaire: GlossaireEntry[] = [
     definition: 'Ensemble de formes normandes documentées par objets, notamment une coiffe de type normande et un bonnet rond. Les notices permettent de comparer les matières et les ornements sans définir un modèle unique.',
     coiffeIds: ['coiffe-normande', 'coiffe-type-normande', 'coiffe-mousseline-tulle', 'bonnet-rond-eure'],
     articleIds: ['traditions-normandes', 'materiaux-et-techniques']
+  },
+  {
+    id: 'coiffe-macon',
+    terme: 'Coiffe mâconnaise',
+    definition: 'Ensemble de coiffes mâconnaises documentées par objets, avec des types A, B atypique et C atypique, des broderies blanches et des dentelles.',
+    coiffeIds: ['coiffe-macon', 'coiffe-macon-type-a', 'coiffe-macon-type-b', 'coiffe-macon-type-c'],
+    articleIds: ['traditions-bourguignonnes', 'materiaux-et-techniques']
   },
   {
     id: 'toque',

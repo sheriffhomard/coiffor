@@ -26,8 +26,8 @@ export const articles: ArticleEncyclopedie[] = [
       'Le feutrage transforme des fibres en une matière compactée ; le façonnage lui donne ensuite une silhouette. La dentelle et la broderie ajoutent des valeurs esthétiques et parfois symboliques. Ces techniques ne sont pas exclusives d’une région ou d’une période.',
       'Les outils — ciseaux, aiguilles, patrons, formes de modelage ou machines à coudre — doivent être rattachés à une pratique précise. Une liste générique ne remplace pas l’inventaire d’un atelier.'
     ],
-    coiffeIds: ['chaperon', 'coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'beret', 'toque', 'giz-fouen', 'bonnet-bec-ried', 'bonnet-bord-droit', 'beret-conscrit', 'kepi-modele-1867', 'toque-jean-paul-cartal', 'bonnet-nuit-chatellerault', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen', 'coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'cayon-vienne-saint-pierre-saint-savin', 'coiffe-normande', 'coiffe-type-normande', 'coiffe-mousseline-tulle', 'bonnet-rond-eure'],
-    glossaireIds: ['coiffe', 'lin', 'feutre', 'dentelle', 'coupe', 'faconnage', 'beret', 'cayon', 'coiffe-normande'],
+    coiffeIds: ['chaperon', 'coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'beret', 'toque', 'giz-fouen', 'bonnet-bec-ried', 'bonnet-bord-droit', 'beret-conscrit', 'kepi-modele-1867', 'toque-jean-paul-cartal', 'bonnet-nuit-chatellerault', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen', 'coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'cayon-vienne-saint-pierre-saint-savin', 'coiffe-normande', 'coiffe-type-normande', 'coiffe-mousseline-tulle', 'bonnet-rond-eure', 'coiffe-macon', 'coiffe-macon-type-a', 'coiffe-macon-type-b', 'coiffe-macon-type-c'],
+    glossaireIds: ['coiffe', 'lin', 'feutre', 'dentelle', 'coupe', 'faconnage', 'beret', 'cayon', 'coiffe-normande', 'coiffe-macon'],
     sources: [sources.bretagne, sources.patrimoine, sources.quaiBranly]
   },
   {
@@ -99,6 +99,20 @@ export const articles: ArticleEncyclopedie[] = [
     coiffeIds: ['representations-coiffes', 'portrait-femme-corse', 'creole-de-cayenne', 'deux-antillaises'],
     glossaireIds: ['coiffe'],
     sources: [sources.portraitCorse, sources.creoleCayenne, sources.deuxAntillaises, sources.patrimoine]
+  },
+  {
+    id: 'traditions-bourguignonnes',
+    slug: 'coiffes-bourguignonnes',
+    titre: 'Coiffes bourguignonnes et mâconnaises',
+    resume: 'Types A, B atypique et C atypique documentés par objets, avec broderies blanches, dentelles et plis.',
+    paragraphs: [
+      'Les notices du musée de la vie bourguignonne de Dijon documentent trois coiffes mâconnaises de types A, B atypique et C atypique.',
+      'Elles décrivent une passe plate, une broderie blanche, un fond plissé et des brides, avec des localisations en Saône-et-Loire et à Tournus.',
+      'Les notices ne permettent pas de déduire les publics ou les usages au-delà des mentions de costume ; les fiches conservent ces limites et les droits des photographies sources.'
+    ],
+    coiffeIds: ['coiffe-macon', 'coiffe-macon-type-a', 'coiffe-macon-type-b', 'coiffe-macon-type-c'],
+    glossaireIds: ['coiffe', 'coiffe-macon', 'dentelle'],
+    sources: [sources.maconTypeA, sources.maconTypeB, sources.maconTypeC, sources.patrimoine]
   },
   {
     id: 'metiers-et-symboles',

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Reconstitution schématique de la coiffe mâconnaise type A</title>
+  <desc>Illustration originale fondée sur la description textuelle Joconde 01390017815 ; elle ne reproduit pas l’objet muséal.</desc>
+  <rect width="800" height="600" fill="#e9e1d2"/>
+  <circle cx="400" cy="285" r="220" fill="#f5eee2"/>
+  <path d="M250 410c5-145 65-245 150-245s145 100 150 245c-85 50-215 50-300 0Z" fill="#fffaf0" stroke="#d8c9ac" stroke-width="8"/>
+  <path d="M285 380c15-110 50-180 115-180s100 70 115 180" fill="none" stroke="#ded1b9" stroke-width="10"/>
+  <path d="M250 410c95 45 205 45 300 0l20 60c-105 45-235 45-340 0Z" fill="#f0e4cf" stroke="#d8c9ac" stroke-width="7"/>
+  <path d="M275 445c85 30 175 30 260 0" fill="none" stroke="#b28a4e" stroke-width="11"/>
+  <g fill="none" stroke="#71847a" stroke-width="5"><path d="M320 230c20-25 40-25 60 0s40 25 60 0 40 25 60 0"/><path d="M340 275c15-20 35-20 50 0s35 20 50 0"/></g>
+</svg>

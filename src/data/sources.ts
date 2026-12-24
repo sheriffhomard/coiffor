@@ -286,5 +286,32 @@ export const sources = {
     inventaire: '2003.4.32 ; L29 (Collection Chatillon)',
     reference: 'Joconde 00640030975',
     note: 'Peinture à l’huile sur toile représentant un groupe de figures antillaises, dont des femmes avec collier et coiffe. Le sujet ne permet pas d’identifier une île précise. Crédit : © Bordeaux, musée d’Aquitaine, © Service des musées de France, 2015 ; photo © musée d’Aquitaine.'
+  },
+  maconTypeA: {
+    titre: 'coiffe mâconnaise type A — notice Joconde 01390017815',
+    institution: 'musée de la vie bourguignonne, Dijon — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/01390017815',
+    date: '1er quart du XXe siècle',
+    inventaire: '84.78.4',
+    reference: 'Joconde 01390017815',
+    note: 'Coiffe mâconnaise type A à passe plate, couverte de broderie blanche de bouquets stylisés, avec dentelle, tulle et tuyautage. Création et utilisation en Saône-et-Loire. Crédit : © Dijon, musée de la vie bourguignonne, © Service des musées de France, 2011 ; photo © Perrodin François, utilisation soumise à autorisation.'
+  },
+  maconTypeB: {
+    titre: 'coiffe mâconnaise type B atypique — notice Joconde 01390019553',
+    institution: 'musée de la vie bourguignonne, Dijon — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/01390019553',
+    date: '4e quart du XIXe siècle',
+    inventaire: '89.70.329',
+    reference: 'Joconde 01390019553',
+    note: 'Coiffe mâconnaise type B atypique à passe plate, avec broderie blanche de fleurs ajourées, fond plissé et trois brides. Création en Saône-et-Loire et utilisation à Tournus. Crédit : © Dijon, musée de la vie bourguignonne, © Service des musées de France, 2011 ; photo © Perrodin François, utilisation soumise à autorisation.'
+  },
+  maconTypeC: {
+    titre: 'coiffe mâconnaise type C atypique — notice Joconde 01390019229',
+    institution: 'musée de la vie bourguignonne, Dijon — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/01390019229',
+    date: '4e quart du XIXe siècle',
+    inventaire: '89.70.251',
+    reference: 'Joconde 01390019229',
+    note: 'Coiffe mâconnaise type C atypique à passe plate, avec broderie blanche de bouquets ajourés, dentelle, fond plissé et deux brides. Association à la Saône-et-Loire et utilisation à Tournus. Crédit : © Dijon, musée de la vie bourguignonne, © Service des musées de France, 2011 ; photo © Anonyme.'
   }
 } satisfies Record<string, Source>;

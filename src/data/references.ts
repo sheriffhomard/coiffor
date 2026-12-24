@@ -19,7 +19,8 @@ export const regions: Region[] = [
   { id: 'normandie', label: 'Normandie', description: 'Coiffes et costumes normands, avec des formes et des matières documentées par objets.' },
   { id: 'corse', label: 'Corse', description: 'Sujets corses représentés dans les collections, sans déduction du lieu de réalisation.' },
   { id: 'guyane', label: 'Guyane', description: 'Représentations liées à Cayenne et à la Guyane, avec leurs limites iconographiques.' },
-  { id: 'antilles', label: 'Antilles', description: 'Représentations de costumes et de coiffes antillaises, sans attribution insulaire non attestée.' }
+  { id: 'antilles', label: 'Antilles', description: 'Représentations de costumes et de coiffes antillaises, sans attribution insulaire non attestée.' },
+  { id: 'bourgogne', label: 'Bourgogne', description: 'Coiffes et costumes bourguignons, avec des variantes documentées à Mâcon et Tournus.' }
 ];
 
 export const typeLabels: Record<string, string> = {

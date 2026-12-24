@@ -36,12 +36,12 @@ Le catalogue couvre aussi, lorsque les sources le permettent, les variantes de n
 
 | 📚 Contenu | Volume / état |
 | --- | --- |
-| 🗂️ Notices de coiffes | **35** : 12 familles et 23 notices rattachées à une famille |
-| 🔤 Entrées de glossaire | **13** |
-| 📖 Articles de petite encyclopédie | **8** |
-| 🖼️ Illustrations vectorielles locales | **35** |
-| 🔗 Définitions de sources | **35**, dont **27 notices précises** avec datation et inventaire/cote ou référence |
-| 🗺️ Régions renseignées | Île-de-France, Europe, France, Bretagne, Alsace, Béarn, Poitou, Normandie, Corse, Guyane, Antilles — **couverture non exhaustive** |
+| 🗂️ Notices de coiffes | **39** : 13 familles et 26 notices rattachées à une famille |
+| 🔤 Entrées de glossaire | **14** |
+| 📖 Articles de petite encyclopédie | **9** |
+| 🖼️ Illustrations vectorielles locales | **39** |
+| 🔗 Définitions de sources | **38**, dont **30 notices précises** avec datation et inventaire/cote ou référence |
+| 🗺️ Régions renseignées | Île-de-France, Europe, France, Bretagne, Alsace, Béarn, Poitou, Normandie, Corse, Guyane, Antilles, Bourgogne — **couverture non exhaustive** |
 | ⏳ Périodes représentées | Moyen Âge, Temps modernes, XIXe siècle, XXe siècle, période contemporaine — couverture inégale |
 | 📦 Release GitHub | `v0.2.0` publiée ; les changements postérieurs ne constituent pas une nouvelle release |
 
@@ -72,7 +72,11 @@ Le catalogue couvre aussi, lorsque les sources le permettent, les variantes de n
 - 🖼️ **Coiffes représentées (sources iconographiques)** — famille distincte des objets textiles ;
 - 🖼️ **Portrait de femme corse** — Joconde `04500031826`, XIXe siècle ;
 - 🖼️ **La Créole de Cayenne** — Joconde `00640035311`, 2e quart du XIXe siècle ;
-- 🖼️ **Deux Antillaises** — Joconde `00640030975`, XVIIIe siècle.
+- 🖼️ **Deux Antillaises** — Joconde `00640030975`, XVIIIe siècle ;
+- 🧵 **Coiffe mâconnaise** — famille documentaire reliée aux notices Joconde `01390017815`, `01390019553` et `01390019229` ;
+- 🧵 **Coiffe mâconnaise type A** — 1er quart du XXe siècle ;
+- 🧵 **Coiffe mâconnaise type B atypique** — 4e quart du XIXe siècle ;
+- 🧵 **Coiffe mâconnaise type C atypique** — 4e quart du XIXe siècle.
 
 Les notices ont été reliées à des sources datées et identifiables, avec leurs limites. Certaines sources sont des objets textiles, d’autres des notices d’inventaire, des sculptures, des dessins ou des enluminures : elles ne sont pas interchangeables.
 
@@ -138,7 +142,7 @@ src/
   types.ts          modèles TypeScript partagés
   styles.css        direction visuelle et responsive
 public/
-  images/           35 illustrations SVG locales
+  images/           39 illustrations SVG locales
   icons/            icônes de l’application installable
 scripts/
   validate-data.mjs contrôle automatique des données
