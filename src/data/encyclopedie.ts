@@ -26,8 +26,8 @@ export const articles: ArticleEncyclopedie[] = [
       'Le feutrage transforme des fibres en une matière compactée ; le façonnage lui donne ensuite une silhouette. La dentelle et la broderie ajoutent des valeurs esthétiques et parfois symboliques. Ces techniques ne sont pas exclusives d’une région ou d’une période.',
       'Les outils — ciseaux, aiguilles, patrons, formes de modelage ou machines à coudre — doivent être rattachés à une pratique précise. Une liste générique ne remplace pas l’inventaire d’un atelier.'
     ],
-    coiffeIds: ['chaperon', 'coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'beret', 'toque', 'giz-fouen', 'bonnet-bec-ried', 'bonnet-bord-droit', 'beret-conscrit', 'kepi-modele-1867', 'toque-jean-paul-cartal', 'bonnet-nuit-chatellerault', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen', 'coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'cayon-vienne-saint-pierre-saint-savin', 'coiffe-normande', 'coiffe-type-normande', 'coiffe-mousseline-tulle', 'bonnet-rond-eure', 'coiffe-macon', 'coiffe-macon-type-a', 'coiffe-macon-type-b', 'coiffe-macon-type-c', 'coiffe-ain', 'coiffe-pont-de-vaux-satin', 'coiffe-pont-de-vaux-mariee', 'coiffe-ain-ruche', 'coiffe-vendeenne', 'coiffe-lucon', 'coiffe-fontenay-le-comte', 'coiffe-claque-chataigneraie'],
-    glossaireIds: ['coiffe', 'lin', 'feutre', 'dentelle', 'coupe', 'faconnage', 'beret', 'cayon', 'coiffe-normande', 'coiffe-macon', 'coiffe-ain', 'coiffe-vendeenne'],
+    coiffeIds: ['chaperon', 'coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'beret', 'toque', 'giz-fouen', 'bonnet-bec-ried', 'bonnet-bord-droit', 'beret-conscrit', 'kepi-modele-1867', 'toque-jean-paul-cartal', 'bonnet-nuit-chatellerault', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen', 'coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'cayon-vienne-saint-pierre-saint-savin', 'coiffe-normande', 'coiffe-type-normande', 'coiffe-mousseline-tulle', 'bonnet-rond-eure', 'coiffe-macon', 'coiffe-macon-type-a', 'coiffe-macon-type-b', 'coiffe-macon-type-c', 'coiffe-ain', 'coiffe-pont-de-vaux-satin', 'coiffe-pont-de-vaux-mariee', 'coiffe-ain-ruche', 'coiffe-vendeenne', 'coiffe-lucon', 'coiffe-fontenay-le-comte', 'coiffe-claque-chataigneraie', 'coiffe-limousine', 'coiffe-barbichet-brive', 'coiffe-brive-grand-devant', 'element-barbichet-limoges'],
+    glossaireIds: ['coiffe', 'lin', 'feutre', 'dentelle', 'coupe', 'faconnage', 'beret', 'cayon', 'coiffe-normande', 'coiffe-macon', 'coiffe-ain', 'coiffe-vendeenne', 'coiffe-limousine'],
     sources: [sources.bretagne, sources.patrimoine, sources.quaiBranly]
   },
   {
@@ -141,6 +141,20 @@ export const articles: ArticleEncyclopedie[] = [
     coiffeIds: ['coiffe-vendeenne', 'coiffe-lucon', 'coiffe-fontenay-le-comte', 'coiffe-claque-chataigneraie'],
     glossaireIds: ['coiffe', 'coiffe-vendeenne', 'dentelle'],
     sources: [sources.vendeeLucon, sources.vendeeFontenay, sources.vendeeClaque, sources.patrimoine]
+  },
+  {
+    id: 'traditions-limousines',
+    slug: 'coiffes-limousines',
+    titre: 'Coiffes et éléments de coiffes limousins',
+    resume: 'Barbichet de Brive-la-Gaillarde, coiffe d’origine et partie avant de Limoges : objets et parties du XIXe siècle.',
+    paragraphs: [
+      'Trois notices du musée municipal de l’hôtel de Sully de Châtellerault documentent des coiffes ou des éléments de coiffes associés au Limousin.',
+      'La coiffe barbichet de Brive-la-Gaillarde et la coiffe à grand devant de Brive-la-Gaillarde sont datées du XIXe siècle ; la notice de cette dernière indique qu’elle est d’origine. L’élément de Limoges, daté de la seconde moitié du XIXe siècle, correspond à la partie avant d’une coiffe nommée barbichet.',
+      'Les notices citent des modèles de jours et décrivent la broderie, la mousseline et, pour certains objets, la dentelle. Elles ne permettent pas de déduire les publics, les usages, les outils ou les pratiques des filtres ; les objets complets et les éléments doivent rester distincts.'
+    ],
+    coiffeIds: ['coiffe-limousine', 'coiffe-barbichet-brive', 'coiffe-brive-grand-devant', 'element-barbichet-limoges'],
+    glossaireIds: ['coiffe', 'coiffe-limousine', 'dentelle'],
+    sources: [sources.limousinBarbichet, sources.limousinBrive, sources.limousinElement, sources.patrimoine]
   },
   {
     id: 'metiers-et-symboles',

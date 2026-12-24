@@ -22,7 +22,8 @@ export const regions: Region[] = [
   { id: 'antilles', label: 'Antilles', description: 'Représentations de costumes et de coiffes antillaises, sans attribution insulaire non attestée.' },
   { id: 'bourgogne', label: 'Bourgogne', description: 'Coiffes et costumes bourguignons, avec des variantes documentées à Mâcon et Tournus.' },
   { id: 'ain', label: 'Ain / Pays de l’Ain', description: 'Coiffes et costumes de l’Ain, avec des variantes documentées à Pont-de-Vaux et dans le département.' },
-  { id: 'vendee', label: 'Vendée', description: 'Coiffes et éléments de coiffes vendéens, avec des localisations communales attestées.' }
+  { id: 'vendee', label: 'Vendée', description: 'Coiffes et éléments de coiffes vendéens, avec des localisations communales attestées.' },
+  { id: 'limousin', label: 'Limousin', description: 'Coiffes et éléments de coiffes limousins, avec des localisations à Brive-la-Gaillarde et Limoges.' }
 ];
 
 export const typeLabels: Record<string, string> = {

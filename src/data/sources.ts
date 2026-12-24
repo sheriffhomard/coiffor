@@ -367,5 +367,32 @@ export const sources = {
     inventaire: '1999.0.1001 ; T.110 ; MC.1999.1001',
     reference: 'Joconde M0846001370',
     note: 'Élément de coiffe (partie dos et passe), dessus de la coiffe nommée claque portée à La Châtaigneraie en Vendée ; 14 motifs brodés. Lieu d’exécution : La Châtaigneraie ; utilisation en Vendée. Crédit : © Alienor.org, Musées de Châtellerault, 2026 ; photo © musées de Châtellerault, Laetitia Briand.'
+  },
+  limousinBarbichet: {
+    titre: 'coiffe barbichet de Brive-la-Gaillarde — notice Joconde M0846001437',
+    institution: 'musée municipal de l’hôtel de Sully, Châtellerault — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/M0846001437',
+    date: '2e moitié du XIXe siècle',
+    inventaire: '1999.0.1068 ; T.177 ; MC.1999.1068',
+    reference: 'Joconde M0846001437',
+    note: 'Coiffe en mousseline brodée d’un motif floral sur la partie arrière, nommée barbichet. Lieu d’exécution : Brive-la-Gaillarde ; utilisation dans le Limousin et la Corrèze. La notice cite des modèles de jours à l’aiguille. Crédit : © Alienor.org, Musées de Châtellerault, 2026 ; photo © musées de Châtellerault, Laetitia Briand.'
+  },
+  limousinBrive: {
+    titre: 'coiffe de Brive-la-Gaillarde — notice Joconde M0846000935',
+    institution: 'musée municipal de l’hôtel de Sully, Châtellerault — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/M0846000935',
+    date: 'XIXe siècle',
+    inventaire: '1999.0.565 ; m.104 ; MC.1999.565',
+    reference: 'Joconde M0846000935',
+    note: 'Coiffe composée d’un grand devant avec une partie dos brodé ; la notice indique qu’elle est d’origine. Lieu d’exécution : Brive-la-Gaillarde ; utilisation dans le Limousin et la Corrèze. Crédit : © Alienor.org, Musées de Châtellerault, 2026 ; photo © musées de Châtellerault, Laetitia Briand.'
+  },
+  limousinElement: {
+    titre: 'élément de barbichet de Limoges — notice Joconde M0846001438',
+    institution: 'musée municipal de l’hôtel de Sully, Châtellerault — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/M0846001438',
+    date: '2e moitié du XIXe siècle',
+    inventaire: '1999.0.1069 ; T.178 ; MC.1999.1069',
+    reference: 'Joconde M0846001438',
+    note: 'Élément de coiffe correspondant à la partie avant de la coiffe nommée barbichet, en mousseline brodée bordée d’une dentelle. Lieu d’exécution : Limoges ; utilisation dans le Limousin et la Haute-Vienne. Crédit : © Alienor.org, Musées de Châtellerault, 2026 ; photo © musées de Châtellerault, Laetitia Briand.'
   }
 } satisfies Record<string, Source>;

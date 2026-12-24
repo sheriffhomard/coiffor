@@ -20,6 +20,7 @@ Toutes les modifications notables du projet sont documentées ici.
 - Vague Bourgogne–Mâcon : ajout d’une famille et de trois variantes textiles, portant le catalogue à **39 notices** : 13 familles et 26 notices rattachées à une famille.
 - Vague Ain / Pays de l’Ain : ajout d’une famille et de trois variantes textiles, portant le catalogue à **43 notices** : 14 familles et 29 notices rattachées à une famille.
 - Vague Vendée : ajout d’une famille et de trois notices, dont deux coiffes et un élément de coiffe, portant le catalogue à **47 notices** : 15 familles et 32 notices rattachées à une famille.
+- Vague Limousin : ajout d’une famille et de trois notices, dont deux coiffes et un élément de coiffe, portant le catalogue à **51 notices** : 16 familles et 35 notices rattachées à une famille.
 - Ajout des champs facultatifs `familleId` et `varianteLocale` pour documenter les variantes locales sans les fusionner dans un modèle générique.
 - Ajout des champs facultatifs `date`, `inventaire` et `reference` aux sources.
 - Ajout des notices :
@@ -41,6 +42,7 @@ Toutes les modifications notables du projet sont documentées ici.
 - Ajout de trois notices sources précises pour les coiffes mâconnaises de types A, B atypique et C atypique : **38 définitions de sources**, dont **30 notices précises**.
 - Ajout de trois notices sources précises pour la coiffe en satin de Pont-de-Vaux, la coiffe de femme mariée de Pont-de-Vaux et la coiffe à ruche et mentonnière de l’Ain : **41 définitions de sources**, dont **33 notices précises**.
 - Ajout de trois notices sources précises pour la coiffe de Luçon, la coiffe de Fontenay-le-Comte et l’élément de claque de La Châtaigneraie : **44 définitions de sources**, dont **36 notices précises**.
+- Ajout de trois notices sources précises pour la coiffe barbichet de Brive-la-Gaillarde, la coiffe de Brive-la-Gaillarde et l’élément de barbichet de Limoges : **47 définitions de sources**, dont **39 notices précises**.
 
 ### Sources et illustrations
 
@@ -53,6 +55,7 @@ Toutes les modifications notables du projet sont documentées ici.
 - Ajout de quatre reconstitutions schématiques SVG pour la vague Bourgogne–Mâcon, avec le même statut illustratif.
 - Ajout de quatre reconstitutions schématiques SVG pour la vague Ain / Pays de l’Ain, avec le même statut illustratif et l’absence de licence renseignée.
 - Ajout de quatre reconstitutions schématiques SVG pour la vague Vendée, avec le même statut illustratif et l’absence de licence renseignée.
+- Ajout de quatre reconstitutions schématiques SVG pour la vague Limousin, avec le même statut illustratif et l’absence de licence renseignée.
 - Clarification de toutes les illustrations : reconstitutions originales ou schématiques, licence non renseignée pour le moment, usage illustratif uniquement et absence de valeur de document historique.
 - Aucune image de collection sous droits n’a été copiée.
 
@@ -70,6 +73,7 @@ Toutes les modifications notables du projet sont documentées ici.
 - Ajout du territoire **Bourgogne**, de l’entrée de glossaire **Coiffe mâconnaise** et de l’article **Coiffes bourguignonnes et mâconnaises**.
 - Ajout du territoire **Ain / Pays de l’Ain**, de l’entrée de glossaire **Coiffe de l’Ain** et de l’article **Coiffes de l’Ain**.
 - Ajout du territoire **Vendée**, de l’entrée de glossaire **Coiffe vendéenne / claque** et de l’article **Coiffes et éléments de coiffes vendéens**.
+- Ajout du territoire **Limousin**, de l’entrée de glossaire **Coiffe limousine / barbichet** et de l’article **Coiffes et éléments de coiffes limousins**.
 
 ## [0.2.0] - 2026-12-22
 

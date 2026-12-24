@@ -14,19 +14,19 @@ Le projet explore les coiffes féminines, masculines et portées par tous les ge
 
 La version actuelle est un **prototype fonctionnel non exhaustif** :
 
-- **47 notices de coiffes** : 15 notices familles et 32 notices rattachées à une famille ;
-- **16 entrées de glossaire** ;
-- **11 articles de petite encyclopédie** ;
-- **47 illustrations vectorielles locales**, une par notice ;
-- **44 définitions de sources**, dont **36 notices précises** avec datation et inventaire/cote ou référence ;
-- des pilotes documentaires en **Bretagne**, **Alsace**, **Poitou**, **Normandie**, **Bourgogne**, **Ain / Pays de l’Ain** et **Vendée**, pour les **usages professionnels ou militaires**, et pour le **Moyen Âge** ;
+- **51 notices de coiffes** : 16 notices familles et 35 notices rattachées à une famille ;
+- **17 entrées de glossaire** ;
+- **12 articles de petite encyclopédie** ;
+- **51 illustrations vectorielles locales**, une par notice ;
+- **47 définitions de sources**, dont **39 notices précises** avec datation et inventaire/cote ou référence ;
+- des pilotes documentaires en **Bretagne**, **Alsace**, **Poitou**, **Normandie**, **Bourgogne**, **Ain / Pays de l’Ain**, **Vendée** et **Limousin**, pour les **usages professionnels ou militaires**, et pour le **Moyen Âge** ;
 - un ensemble de **représentations iconographiques en Corse, Guyane et Antilles**, explicitement distinct des objets textiles.
 
 Les notices ont été enrichies avec des sources datées et identifiables, avec leurs limites explicitement indiquées. L’exhaustivité globale du catalogue n’est pas revendiquée.
 
 ### Régions et périodes actuellement renseignées
 
-- **Régions :** `ile-de-france`, `europe`, `france`, `bretagne`, `alsace`, `bearn`, `poitou`, `normandie`, `corse`, `guyane`, `antilles`, `bourgogne`, `ain`, `vendee` ;
+- **Régions :** `ile-de-france`, `europe`, `france`, `bretagne`, `alsace`, `bearn`, `poitou`, `normandie`, `corse`, `guyane`, `antilles`, `bourgogne`, `ain`, `vendee`, `limousin` ;
 - **Périodes :** `moyen-age`, `temps-modernes`, `xixe`, `xxe`, `contemporain`.
 
 Cette liste décrit les données actuelles, pas une couverture complète de la France ou de toutes les périodes. Certaines notices de variantes ont volontairement des tableaux `regions`, `publics`, `usages`, `outils` ou `pratiques` vides lorsque la source ne les atteste pas.
@@ -112,6 +112,13 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
   - `coiffe-claque-chataigneraie` — Joconde `M0846001370`, élément de coiffe et non coiffe complète ;
 - ajout du territoire `vendee`, de l’entrée de glossaire `coiffe-vendeenne` et de l’article `traditions-vendeennes` ;
 - ajout de trois notices sources précises pour la Vendée, portant le registre à **44 définitions**, dont **36 notices précises** ;
+- ajout d’une famille et de trois notices dans le pilote Limousin :
+  - `coiffe-limousine` ;
+  - `coiffe-barbichet-brive` — Joconde `M0846001437` ;
+  - `coiffe-brive-grand-devant` — Joconde `M0846000935`, notice d’origine ;
+  - `element-barbichet-limoges` — Joconde `M0846001438`, élément de coiffe et non coiffe complète ;
+- ajout du territoire `limousin`, de l’entrée de glossaire `coiffe-limousine` et de l’article `traditions-limousines` ;
+- ajout de trois notices sources précises pour le Limousin, portant le registre à **47 définitions**, dont **39 notices précises** ;
 - mise à jour des liens inverses entre notices, glossaire et articles pour les nouvelles notices.
 
 ### 3.4 Modèle de données et interface
@@ -126,7 +133,7 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
 
 ### 3.5 Illustrations
 
-- les 47 images sont des fichiers SVG locaux ;
+- les 51 images sont des fichiers SVG locaux ;
 - les illustrations sont des reconstitutions ou reconstitutions schématiques originales ;
 - `licence` est `null` pour le moment ;
 - le statut indique un usage illustratif uniquement et l’absence de valeur de document historique ;
@@ -139,7 +146,8 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
 - fichiers SVG ajoutés pour les représentations iconographiques : `representations-coiffes.svg`, `portrait-femme-corse.svg`, `creole-de-cayenne.svg` et `deux-antillaises.svg` ;
 - fichiers SVG ajoutés dans la vague Bourgogne–Mâcon : `coiffe-macon.svg`, `coiffe-macon-type-a.svg`, `coiffe-macon-type-b.svg` et `coiffe-macon-type-c.svg` ;
 - fichiers SVG ajoutés dans la vague Ain / Pays de l’Ain : `coiffe-ain.svg`, `coiffe-pont-de-vaux-satin.svg`, `coiffe-pont-de-vaux-mariee.svg` et `coiffe-ain-ruche.svg` ;
-- fichiers SVG ajoutés dans la vague Vendée : `coiffe-vendeenne.svg`, `coiffe-lucon.svg`, `coiffe-fontenay-le-comte.svg` et `coiffe-claque-chataigneraie.svg`.
+- fichiers SVG ajoutés dans la vague Vendée : `coiffe-vendeenne.svg`, `coiffe-lucon.svg`, `coiffe-fontenay-le-comte.svg` et `coiffe-claque-chataigneraie.svg` ;
+- fichiers SVG ajoutés dans la vague Limousin : `coiffe-limousine.svg`, `coiffe-barbichet-brive.svg`, `coiffe-brive-grand-devant.svg` et `element-barbichet-limoges.svg`.
 
 ### 3.6 Validation et documentation
 
@@ -164,6 +172,7 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
 | **Coiffe mâconnaise** | XIXe, XXe ; Bourgogne, France | Joconde `01390017815`, `01390019553` et `01390019229` : types A, B atypique et C atypique, avec broderies blanches, dentelles et plis. Les publics ne sont pas déduits. |
 | **Coiffe de l’Ain** | XIXe ; Ain / Pays de l’Ain, France | Joconde `0964-003803`, `0964-003802` et `0964-003783` : satin, mousseline, batiste de lin, broderie et dentelle, avec ruche et mentonnière selon les exemplaires. Seule la notice de femme mariée précise une catégorie de porteurs. |
 | **Coiffe vendéenne** | XIXe, XXe ; Vendée, France | Joconde `M0846000933`, `M0846000939` et `M0846001370` : deux coiffes et un élément de claque, avec des localisations communales attestées. La cayenne de Fontenay-le-Comte est reconstituée et le troisième objet est un élément, pas une coiffe complète. |
+| **Coiffe limousine** | XIXe ; Limousin, France | Joconde `M0846001437`, `M0846000935` et `M0846001438` : deux coiffes de Brive-la-Gaillarde et un élément de barbichet de Limoges. La notice de Brive-la-Gaillarde à grand devant indique qu’elle est d’origine ; le troisième objet est un élément, pas une coiffe complète. |
 | **Béret** | XIXe, XXe, contemporain ; Béarn, France, Europe | Atelier-Musée du Chapeau : béret de conscrit de 1928, inventaire `97.11.292`. Cet exemplaire n’est pas spécifiquement un béret béarnais. |
 | **Képi** | XIXe, XXe ; France, Europe | Joconde `M0144005156` : képi modèle 1867 de sous-lieutenant, 1867–1871, inventaire `96.2.194`. Ne suffit pas à dater tous les képis. |
 | **Toque de cuisine** | XIXe, XXe, contemporain ; France, Europe | Atelier-Musée du Chapeau : toque de Jean-Paul Cartal de 1976, inventaire `2007.1.1`. N’établit pas une règle universelle de hauteur ou de grade. |
@@ -204,6 +213,9 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
 | **Coiffe de Luçon** | `coiffe-vendeenne` | XIXe, XXe ; Vendée, France | Joconde `M0846000933`, inventaires `1999.0.563`, `m.102`, `MC.1999.563`. Exécution à Luçon et utilisation au Boupère et Sainte-Hermine ; cayenne, caye et dentelle type guipure. |
 | **Coiffe de Fontenay-le-Comte** | `coiffe-vendeenne` | XIXe ; Vendée, France | Joconde `M0846000939`, inventaires `1999.0.569`, `m.108`, `MC.1999.569`. Exécution à Fontenay-le-Comte ; cayenne matelassée explicitement reconstituée avec des matériaux modernes. |
 | **Élément de claque de La Châtaigneraie** | `coiffe-vendeenne` | XIXe ; Vendée, France | Joconde `M0846001370`, inventaires `1999.0.1001`, `T.110`, `MC.1999.1001`. Partie dos et passe d’une coiffe nommée claque ; quatorze motifs brodés. Élément non complet. |
+| **Coiffe barbichet de Brive-la-Gaillarde** | `coiffe-limousine` | XIXe ; Limousin, France | Joconde `M0846001437`, inventaires `1999.0.1068`, `T.177`, `MC.1999.1068`. Exécution à Brive-la-Gaillarde et utilisation dans le Limousin et la Corrèze ; mousseline brodée et modèles de jours cités. |
+| **Coiffe de Brive-la-Gaillarde** | `coiffe-limousine` | XIXe ; Limousin, France | Joconde `M0846000935`, inventaires `1999.0.565`, `m.104`, `MC.1999.565`. Grand devant et partie dos brodé ; la notice indique que la coiffe est d’origine. |
+| **Élément de barbichet de Limoges** | `coiffe-limousine` | XIXe ; Limousin, France | Joconde `M0846001438`, inventaires `1999.0.1069`, `T.178`, `MC.1999.1069`. Partie avant d’une coiffe nommée barbichet, en mousseline brodée bordée de dentelle. Élément non complet. |
 
 ## 6. Registre des sources précises ajoutées
 
@@ -245,6 +257,9 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
 | `vendeeLucon` | Joconde `M0846000933` ; 4e quart du XIXe et 1er quart du XXe ; inventaires `1999.0.563`, `m.102`, `MC.1999.563` | https://pop.culture.gouv.fr/notice/joconde/M0846000933 |
 | `vendeeFontenay` | Joconde `M0846000939` ; 1er quart du XIXe ; inventaires `1999.0.569`, `m.108`, `MC.1999.569` | https://pop.culture.gouv.fr/notice/joconde/M0846000939 |
 | `vendeeClaque` | Joconde `M0846001370` ; 2e moitié du XIXe ; inventaires `1999.0.1001`, `T.110`, `MC.1999.1001` | https://pop.culture.gouv.fr/notice/joconde/M0846001370 |
+| `limousinBarbichet` | Joconde `M0846001437` ; 2e moitié du XIXe ; inventaires `1999.0.1068`, `T.177`, `MC.1999.1068` | https://pop.culture.gouv.fr/notice/joconde/M0846001437 |
+| `limousinBrive` | Joconde `M0846000935` ; XIXe ; inventaires `1999.0.565`, `m.104`, `MC.1999.565` | https://pop.culture.gouv.fr/notice/joconde/M0846000935 |
+| `limousinElement` | Joconde `M0846001438` ; 2e moitié du XIXe ; inventaires `1999.0.1069`, `T.178`, `MC.1999.1069` | https://pop.culture.gouv.fr/notice/joconde/M0846001438 |
 
 Les huit autres définitions de sources sont des portails institutionnels ou des points d’entrée de recherche : Cluny, Gallica, Musée de Bretagne, Musées de Strasbourg, POP, Musée de l’Armée, quai Branly et Arts et Métiers.
 
@@ -274,9 +289,9 @@ La CI GitHub Actions est définie dans `.github/workflows/ci.yml`. Elle exécute
 Vérifications automatisées réalisées lors du dernier contrôle :
 
 - `npm run typecheck` : réussi ;
-- `npm run validate:data` : réussi, 47 coiffes, 16 termes, 11 articles ;
+- `npm run validate:data` : réussi, 51 coiffes, 17 termes, 12 articles ;
 - `npm run build` : réussi ;
-- contrôle des relations : 15 familles et 32 notices rattachées à une famille ;
+- contrôle des relations : 16 familles et 35 notices rattachées à une famille ;
 - contrôle bidirectionnel notices ↔ glossaire ↔ articles : réussi, sans erreur.
 
 Les tests manuels de clavier, de persistance des favoris et de parcours hors ligne ne sont pas documentés comme réalisés ; ils restent à effectuer dans le navigateur.

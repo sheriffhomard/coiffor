@@ -36,12 +36,12 @@ Le catalogue couvre aussi, lorsque les sources le permettent, les variantes de n
 
 | 📚 Contenu | Volume / état |
 | --- | --- |
-| 🗂️ Notices de coiffes | **47** : 15 familles et 32 notices rattachées à une famille |
-| 🔤 Entrées de glossaire | **16** |
-| 📖 Articles de petite encyclopédie | **11** |
-| 🖼️ Illustrations vectorielles locales | **47** |
-| 🔗 Définitions de sources | **44**, dont **36 notices précises** avec datation et inventaire/cote ou référence |
-| 🗺️ Régions renseignées | Île-de-France, Europe, France, Bretagne, Alsace, Béarn, Poitou, Normandie, Corse, Guyane, Antilles, Bourgogne, Ain / Pays de l’Ain, Vendée — **couverture non exhaustive** |
+| 🗂️ Notices de coiffes | **51** : 16 familles et 35 notices rattachées à une famille |
+| 🔤 Entrées de glossaire | **17** |
+| 📖 Articles de petite encyclopédie | **12** |
+| 🖼️ Illustrations vectorielles locales | **51** |
+| 🔗 Définitions de sources | **47**, dont **39 notices précises** avec datation et inventaire/cote ou référence |
+| 🗺️ Régions renseignées | Île-de-France, Europe, France, Bretagne, Alsace, Béarn, Poitou, Normandie, Corse, Guyane, Antilles, Bourgogne, Ain / Pays de l’Ain, Vendée, Limousin — **couverture non exhaustive** |
 | ⏳ Périodes représentées | Moyen Âge, Temps modernes, XIXe siècle, XXe siècle, période contemporaine — couverture inégale |
 | 📦 Release GitHub | `v0.2.0` publiée ; les changements postérieurs ne constituent pas une nouvelle release |
 
@@ -84,7 +84,11 @@ Le catalogue couvre aussi, lorsque les sources le permettent, les variantes de n
 - 🧵 **Coiffe vendéenne** — famille documentaire reliée aux notices Joconde `M0846000933`, `M0846000939` et `M0846001370` ;
 - 🧵 **Coiffe de Luçon** — 4e quart du XIXe siècle et 1er quart du XXe siècle, inventaire `1999.0.563` ;
 - 🧵 **Coiffe de Fontenay-le-Comte** — 1er quart du XIXe siècle, inventaire `1999.0.569`, cayenne reconstituée signalée ;
-- 🧵 **Élément de claque de La Châtaigneraie** — 2e moitié du XIXe siècle, inventaire `1999.0.1001`, élément et non coiffe complète.
+- 🧵 **Élément de claque de La Châtaigneraie** — 2e moitié du XIXe siècle, inventaire `1999.0.1001`, élément et non coiffe complète ;
+- 🧵 **Coiffe limousine** — famille documentaire reliée aux notices Joconde `M0846001437`, `M0846000935` et `M0846001438` ;
+- 🧵 **Coiffe barbichet de Brive-la-Gaillarde** — 2e moitié du XIXe siècle, inventaire `1999.0.1068` ;
+- 🧵 **Coiffe de Brive-la-Gaillarde** — XIXe siècle, inventaire `1999.0.565`, notice d’origine ;
+- 🧵 **Élément de barbichet de Limoges** — 2e moitié du XIXe siècle, inventaire `1999.0.1069`, élément et non coiffe complète.
 
 Les notices ont été reliées à des sources datées et identifiables, avec leurs limites. Certaines sources sont des objets textiles, d’autres des notices d’inventaire, des sculptures, des dessins ou des enluminures : elles ne sont pas interchangeables.
 
@@ -150,7 +154,7 @@ src/
   types.ts          modèles TypeScript partagés
   styles.css        direction visuelle et responsive
 public/
-  images/           47 illustrations SVG locales
+  images/           51 illustrations SVG locales
   icons/            icônes de l’application installable
 scripts/
   validate-data.mjs contrôle automatique des données
