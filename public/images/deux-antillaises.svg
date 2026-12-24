@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Reconstitution schématique de Deux Antillaises</title>
+  <desc>Illustration originale fondée sur la notice iconographique Joconde 00640030975 ; elle ne reproduit pas la peinture.</desc>
+  <rect width="800" height="600" fill="#e6dfd2"/>
+  <circle cx="400" cy="285" r="220" fill="#f4ecdf"/>
+  <g fill="#efd2b5" stroke="#d8c9ac" stroke-width="6"><circle cx="290" cy="230" r="60"/><circle cx="510" cy="230" r="60"/></g>
+  <g fill="#fffaf0" stroke="#d8c9ac" stroke-width="7"><path d="M220 215c10-75 35-110 70-110s60 35 70 110c-35-20-105-20-140 0Z"/><path d="M440 215c10-75 35-110 70-110s60 35 70 110c-35-20-105-20-140 0Z"/></g>
+  <path d="M190 510c10-150 45-215 100-215s90 65 100 215M420 510c10-150 45-215 100-215s90 65 100 215" fill="#f0e4cf" stroke="#d8c9ac" stroke-width="8"/>
+  <path d="M250 170c25-20 65-20 90 0M470 170c25-20 65-20 90 0" fill="none" stroke="#b28a4e" stroke-width="8"/>
+</svg>

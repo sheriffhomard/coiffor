@@ -36,12 +36,12 @@ Le catalogue couvre aussi, lorsque les sources le permettent, les variantes de n
 
 | 📚 Contenu | Volume / état |
 | --- | --- |
-| 🗂️ Notices de coiffes | **31** : 11 familles et 20 notices rattachées à une famille |
+| 🗂️ Notices de coiffes | **35** : 12 familles et 23 notices rattachées à une famille |
 | 🔤 Entrées de glossaire | **13** |
-| 📖 Articles de petite encyclopédie | **7** |
-| 🖼️ Illustrations vectorielles locales | **31** |
-| 🔗 Définitions de sources | **32**, dont **24 notices précises** avec datation et inventaire/cote ou référence |
-| 🗺️ Régions renseignées | Île-de-France, Europe, France, Bretagne, Alsace, Béarn, Poitou, Normandie — **couverture non exhaustive** |
+| 📖 Articles de petite encyclopédie | **8** |
+| 🖼️ Illustrations vectorielles locales | **35** |
+| 🔗 Définitions de sources | **35**, dont **27 notices précises** avec datation et inventaire/cote ou référence |
+| 🗺️ Régions renseignées | Île-de-France, Europe, France, Bretagne, Alsace, Béarn, Poitou, Normandie, Corse, Guyane, Antilles — **couverture non exhaustive** |
 | ⏳ Périodes représentées | Moyen Âge, Temps modernes, XIXe siècle, XXe siècle, période contemporaine — couverture inégale |
 | 📦 Release GitHub | `v0.2.0` publiée ; les changements postérieurs ne constituent pas une nouvelle release |
 
@@ -68,7 +68,11 @@ Le catalogue couvre aussi, lorsque les sources le permettent, les variantes de n
 - 🧵 **Coiffe normande** — famille documentaire reliée aux notices Joconde `M0710000104`, `07250007363` et `07250007295` ;
 - 🧵 **Coiffe de type normande** — première moitié du XIXe siècle ;
 - 🧵 **Coiffe en mousseline et tulle** — première moitié du XIXe siècle ;
-- 🧵 **Bonnet rond de l’Eure** — première moitié du XIXe siècle.
+- 🧵 **Bonnet rond de l’Eure** — première moitié du XIXe siècle ;
+- 🖼️ **Coiffes représentées (sources iconographiques)** — famille distincte des objets textiles ;
+- 🖼️ **Portrait de femme corse** — Joconde `04500031826`, XIXe siècle ;
+- 🖼️ **La Créole de Cayenne** — Joconde `00640035311`, 2e quart du XIXe siècle ;
+- 🖼️ **Deux Antillaises** — Joconde `00640030975`, XVIIIe siècle.
 
 Les notices ont été reliées à des sources datées et identifiables, avec leurs limites. Certaines sources sont des objets textiles, d’autres des notices d’inventaire, des sculptures, des dessins ou des enluminures : elles ne sont pas interchangeables.
 
@@ -134,7 +138,7 @@ src/
   types.ts          modèles TypeScript partagés
   styles.css        direction visuelle et responsive
 public/
-  images/           31 illustrations SVG locales
+  images/           35 illustrations SVG locales
   icons/            icônes de l’application installable
 scripts/
   validate-data.mjs contrôle automatique des données
@@ -241,7 +245,7 @@ Relier ensuite l’identifiant de l’article dans les notices concernées avec 
 ## 🗺️ Feuille de route
 
 1. **Définir la couverture visée** : matrice régions × périodes, en incluant les outre-mer et en distinguant les territoires réellement documentés des cases encore vides.
-2. **Continuer région par région** : les vagues Bretagne–Alsace, Poitou et Normandie ont enrichi le catalogue ; poursuivre ces pilotes, puis couvrir les autres régions métropolitaines et les outre-mer.
+2. **Continuer région par région** : les vagues régionales et iconographiques ont enrichi le catalogue ; poursuivre ces pilotes, puis couvrir les autres régions métropolitaines et les outre-mer.
 3. **Dans chaque région, avancer par périodes** : Moyen Âge, Temps modernes, XIXe, XXe et contemporain, sans supposer qu’une case vide signifie une absence historique.
 4. **Ajouter les variantes locales** avec `familleId`, `varianteLocale`, une source précise et des liens glossaire/encyclopédie cohérents.
 5. **Documenter les pratiques et les catégories de porteurs** uniquement lorsque la source les atteste ; conserver les formulations sources et les incertitudes.

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Reconstitution schématique de coiffes représentées</title>
+  <desc>Illustration originale d’un prototype, fondée sur des notices iconographiques ; elle ne reproduit aucune œuvre.</desc>
+  <rect width="800" height="600" fill="#e5dfd5"/>
+  <circle cx="400" cy="290" r="220" fill="#f3eee5"/>
+  <g fill="#fffaf0" stroke="#d8c9ac" stroke-width="7">
+    <path d="M170 420c5-105 45-170 105-170s100 65 105 170c-60 35-150 35-210 0Z"/>
+    <path d="M420 420c5-105 45-170 105-170s100 65 105 170c-60 35-150 35-210 0Z"/>
+  </g>
+  <path d="M170 420c60 30 150 30 210 0M420 420c60 30 150 30 210 0" fill="none" stroke="#b28a4e" stroke-width="10"/>
+  <path d="M275 250v170M525 250v170" stroke="#71847a" stroke-width="7"/>
+</svg>

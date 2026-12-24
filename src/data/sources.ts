@@ -259,5 +259,32 @@ export const sources = {
     inventaire: '69.45 / MTAN',
     reference: 'Joconde 07250007295',
     note: 'Coiffe du type dit « bonnet rond » en tulle, avec fond et passe brodés et volants brodés de dentelle de Valenciennes. Lieu d’exécution : Eure. Utilisation : vêtement, couvre-chef. Crédit : © Martainville-Epreville, musée de la Haute-Normandie, © Direction des musées de France, 2003.'
+  },
+  portraitCorse: {
+    titre: 'Portrait de femme corse — notice Joconde 04500031826',
+    institution: 'musée Léon-Alègre, Bagnols-sur-Cèze — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/04500031826',
+    date: 'XIXe siècle',
+    inventaire: 'LA 009.0.287',
+    reference: 'Joconde 04500031826',
+    note: 'Dessin représentant une femme corse en buste avec une coiffe, au fusain, au crayon et à la craie blanche sur papier coloré. Le lieu de réalisation n’est pas précisé ; la localisation du musée en Occitanie ne localise pas le sujet. Crédit : © Bagnols-sur-Cèze, musée Léon-Alègre, © Service des musées de France, 2014 ; photo © musées de Bagnols-sur-Cèze.'
+  },
+  creoleCayenne: {
+    titre: 'La Créole de Cayenne — notice Joconde 00640035311',
+    institution: 'musée d’Aquitaine, Bordeaux — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/00640035311',
+    date: '2e quart du XIXe siècle',
+    inventaire: '2003.4.208 ; L 492 (Collection Chatillon)',
+    reference: 'Joconde 00640035311',
+    note: 'Chromolithographie représentant une femme de Cayenne en costume traditionnel avec une coiffe. L’estampe appartient à un ouvrage paru à Paris à partir de 1841 ; le sujet Cayenne ne permet pas de déduire le lieu de réalisation de chaque exemplaire. Crédit : © Bordeaux, musée d’Aquitaine, © Service des musées de France, 2015 ; photo © musée d’Aquitaine.'
+  },
+  deuxAntillaises: {
+    titre: 'Deux Antillaises — notice Joconde 00640030975',
+    institution: 'musée d’Aquitaine, Bordeaux — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/00640030975',
+    date: 'XVIIIe siècle',
+    inventaire: '2003.4.32 ; L29 (Collection Chatillon)',
+    reference: 'Joconde 00640030975',
+    note: 'Peinture à l’huile sur toile représentant un groupe de figures antillaises, dont des femmes avec collier et coiffe. Le sujet ne permet pas d’identifier une île précise. Crédit : © Bordeaux, musée d’Aquitaine, © Service des musées de France, 2015 ; photo © musée d’Aquitaine.'
   }
 } satisfies Record<string, Source>;

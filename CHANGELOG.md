@@ -16,6 +16,7 @@ Toutes les modifications notables du projet sont documentées ici.
 - Vague Bretagne–Alsace : ajout de cinq variantes locales, portant le catalogue à **23 notices** : 9 familles et 14 notices rattachées à une famille.
 - Vague Poitou : ajout d’une famille et de trois variantes locales, portant le catalogue à **27 notices** : 10 familles et 17 notices rattachées à une famille.
 - Vague Normandie : ajout d’une famille et de trois variantes locales, portant le catalogue à **31 notices** : 11 familles et 20 notices rattachées à une famille.
+- Vague iconographique Corse–Antilles–Guyane : ajout d’une famille et de trois représentations, portant le catalogue à **35 notices** : 12 familles et 23 notices rattachées à une famille, sans confusion avec des objets textiles.
 - Ajout des champs facultatifs `familleId` et `varianteLocale` pour documenter les variantes locales sans les fusionner dans un modèle générique.
 - Ajout des champs facultatifs `date`, `inventaire` et `reference` aux sources.
 - Ajout des notices :
@@ -33,6 +34,7 @@ Toutes les modifications notables du projet sont documentées ici.
 - Ajout de cinq notices sources précises pour la Kapenn, la Chikolodenn, la coiffe de Ploeuc-sur-Lié et les bonnets d’Andolsheim et de Pfaffenhoffen : **26 définitions de sources**, dont **18 notices précises**.
 - Ajout de trois notices sources précises pour les cayon de Saint-Pierre-de-Maillé, de Buxeuil et de la Vienne : **29 définitions de sources**, dont **21 notices précises**.
 - Ajout de trois notices sources précises pour la coiffe de type normande, la coiffe en mousseline et tulle et le bonnet rond de l’Eure : **32 définitions de sources**, dont **24 notices précises**.
+- Ajout de trois notices sources iconographiques pour le portrait de femme corse, La Créole de Cayenne et Deux Antillaises : **35 définitions de sources**, dont **27 notices précises**.
 
 ### Sources et illustrations
 
@@ -41,6 +43,7 @@ Toutes les modifications notables du projet sont documentées ici.
 - Ajout de cinq reconstitutions schématiques SVG pour la vague Bretagne–Alsace, avec le même statut illustratif et l’absence de licence renseignée.
 - Ajout de quatre reconstitutions schématiques SVG pour la vague Poitou, avec le même statut illustratif.
 - Ajout de quatre reconstitutions schématiques SVG pour la vague Normandie, avec le même statut illustratif.
+- Ajout de quatre reconstitutions schématiques SVG pour les représentations iconographiques, avec le même statut illustratif.
 - Clarification de toutes les illustrations : reconstitutions originales ou schématiques, licence non renseignée pour le moment, usage illustratif uniquement et absence de valeur de document historique.
 - Aucune image de collection sous droits n’a été copiée.
 
@@ -54,6 +57,7 @@ Toutes les modifications notables du projet sont documentées ici.
 - Mise à jour des liens inverses entre notices, glossaire et articles, avec correction de liens préexistants détectés lors du contrôle de cohérence bidirectionnelle.
 - Ajout du territoire **Poitou**, de l’entrée de glossaire **Cayon / caillon** et de l’article **Coiffes du Poitou**.
 - Ajout du territoire **Normandie**, de l’entrée de glossaire **Coiffe normande / bonnet rond** et de l’article **Coiffes normandes**.
+- Ajout des territoires **Corse**, **Guyane** et **Antilles**, ainsi que de l’article **Coiffes dans les images**, avec une distinction explicite entre sources iconographiques et objets textiles.
 
 ## [0.2.0] - 2026-12-22
 

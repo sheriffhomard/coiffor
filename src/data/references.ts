@@ -16,7 +16,10 @@ export const regions: Region[] = [
   { id: 'alsace', label: 'Alsace', description: 'Coiffes et costumes traditionnels des sociétés alsaciennes.' },
   { id: 'bearn', label: 'Béarn', description: 'Savoirs textile et formes associées au béret béarnais.' },
   { id: 'poitou', label: 'Poitou', description: 'Coiffes et costumes du Poitou, avec des variantes locales documentées dans la Vienne.' },
-  { id: 'normandie', label: 'Normandie', description: 'Coiffes et costumes normands, avec des formes et des matières documentées par objets.' }
+  { id: 'normandie', label: 'Normandie', description: 'Coiffes et costumes normands, avec des formes et des matières documentées par objets.' },
+  { id: 'corse', label: 'Corse', description: 'Sujets corses représentés dans les collections, sans déduction du lieu de réalisation.' },
+  { id: 'guyane', label: 'Guyane', description: 'Représentations liées à Cayenne et à la Guyane, avec leurs limites iconographiques.' },
+  { id: 'antilles', label: 'Antilles', description: 'Représentations de costumes et de coiffes antillaises, sans attribution insulaire non attestée.' }
 ];
 
 export const typeLabels: Record<string, string> = {

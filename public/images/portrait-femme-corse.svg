@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Reconstitution schématique du portrait de femme corse</title>
+  <desc>Illustration originale fondée sur la notice iconographique Joconde 04500031826 ; elle ne reproduit pas le dessin.</desc>
+  <rect width="800" height="600" fill="#e8e0d2"/>
+  <circle cx="400" cy="280" r="215" fill="#f5eee2"/>
+  <circle cx="400" cy="235" r="75" fill="#f0d7bd" stroke="#d8c9ac" stroke-width="7"/>
+  <path d="M320 220c10-85 45-125 80-125s70 40 80 125c-45-25-115-25-160 0Z" fill="#fffaf0" stroke="#d8c9ac" stroke-width="7"/>
+  <path d="M275 500c10-150 55-220 125-220s115 70 125 220" fill="#f0e4cf" stroke="#d8c9ac" stroke-width="8"/>
+  <path d="M330 180c40-25 100-25 140 0" fill="none" stroke="#b28a4e" stroke-width="9"/>
+</svg>

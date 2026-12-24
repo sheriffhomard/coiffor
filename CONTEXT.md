@@ -14,18 +14,19 @@ Le projet explore les coiffes féminines, masculines et portées par tous les ge
 
 La version actuelle est un **prototype fonctionnel non exhaustif** :
 
-- **31 notices de coiffes** : 11 notices familles et 20 notices rattachées à une famille ;
+- **35 notices de coiffes** : 12 notices familles et 23 notices rattachées à une famille ;
 - **13 entrées de glossaire** ;
-- **7 articles de petite encyclopédie** ;
-- **31 illustrations vectorielles locales**, une par notice ;
-- **32 définitions de sources**, dont **24 notices précises** avec datation et inventaire/cote ou référence ;
-- des pilotes documentaires en **Bretagne**, **Alsace**, **Poitou** et **Normandie**, pour les **usages professionnels ou militaires**, et pour le **Moyen Âge**.
+- **8 articles de petite encyclopédie** ;
+- **35 illustrations vectorielles locales**, une par notice ;
+- **35 définitions de sources**, dont **27 notices précises** avec datation et inventaire/cote ou référence ;
+- des pilotes documentaires en **Bretagne**, **Alsace**, **Poitou** et **Normandie**, pour les **usages professionnels ou militaires**, et pour le **Moyen Âge** ;
+- un ensemble de **représentations iconographiques en Corse, Guyane et Antilles**, explicitement distinct des objets textiles.
 
 Les notices ont été enrichies avec des sources datées et identifiables, avec leurs limites explicitement indiquées. L’exhaustivité globale du catalogue n’est pas revendiquée.
 
 ### Régions et périodes actuellement renseignées
 
-- **Régions :** `ile-de-france`, `europe`, `france`, `bretagne`, `alsace`, `bearn`, `poitou`, `normandie` ;
+- **Régions :** `ile-de-france`, `europe`, `france`, `bretagne`, `alsace`, `bearn`, `poitou`, `normandie`, `corse`, `guyane`, `antilles` ;
 - **Périodes :** `moyen-age`, `temps-modernes`, `xixe`, `xxe`, `contemporain`.
 
 Cette liste décrit les données actuelles, pas une couverture complète de la France ou de toutes les périodes. Certaines notices de variantes ont volontairement des tableaux `regions`, `publics`, `usages`, `outils` ou `pratiques` vides lorsque la source ne les atteste pas.
@@ -85,6 +86,12 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
   - `coiffe-mousseline-tulle` — Joconde `07250007363` ;
   - `bonnet-rond-eure` — Joconde `07250007295` ;
 - ajout du territoire `normandie`, de l’entrée de glossaire `coiffe-normande` et de l’article `traditions-normandes` ;
+- ajout d’une famille et de trois notices iconographiques :
+  - `representations-coiffes` ;
+  - `portrait-femme-corse` — Joconde `04500031826` ;
+  - `creole-de-cayenne` — Joconde `00640035311` ;
+  - `deux-antillaises` — Joconde `00640030975` ;
+- ajout des territoires `corse`, `guyane` et `antilles`, ainsi que de l’article `representations-iconographiques`, sans lien avec les techniques textiles ;
 - mise à jour des liens inverses entre notices, glossaire et articles pour les nouvelles notices.
 
 ### 3.4 Modèle de données et interface
@@ -99,7 +106,7 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
 
 ### 3.5 Illustrations
 
-- les 31 images sont des fichiers SVG locaux ;
+- les 35 images sont des fichiers SVG locaux ;
 - les illustrations sont des reconstitutions ou reconstitutions schématiques originales ;
 - `licence` est `null` pour le moment ;
 - le statut indique un usage illustratif uniquement et l’absence de valeur de document historique ;
@@ -108,7 +115,8 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
 - nouveaux fichiers SVG : `beret-conscrit.svg`, `bonnet-bec-ried.svg`, `bonnet-bord-droit.svg`, `bonnet-nuit-chatellerault.svg`, `chaperon-dijon.svg`, `chaperon-saumur.svg`, `giz-fouen.svg`, `kepi-modele-1867.svg` et `toque-jean-paul-cartal.svg` ;
 - fichiers SVG ajoutés dans la vague Bretagne–Alsace : `kapenn-cap-sizun.svg`, `chikolodenn-leon.svg`, `coiffe-ploeuc-sur-lie.svg`, `bonnet-bec-andolsheim.svg` et `bonnet-bec-pfaffenhoffen.svg` ;
 - fichiers SVG ajoutés dans la vague Poitou : `coiffe-poitevine.svg`, `cayon-saint-pierre-de-maille.svg`, `cayon-buxeuil.svg` et `cayon-vienne.svg` ;
-- fichiers SVG ajoutés dans la vague Normandie : `coiffe-normande.svg`, `coiffe-type-normande.svg`, `coiffe-mousseline-tulle.svg` et `bonnet-rond-eure.svg`.
+- fichiers SVG ajoutés dans la vague Normandie : `coiffe-normande.svg`, `coiffe-type-normande.svg`, `coiffe-mousseline-tulle.svg` et `bonnet-rond-eure.svg` ;
+- fichiers SVG ajoutés pour les représentations iconographiques : `representations-coiffes.svg`, `portrait-femme-corse.svg`, `creole-de-cayenne.svg` et `deux-antillaises.svg`.
 
 ### 3.6 Validation et documentation
 
@@ -129,6 +137,7 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
 | **Coiffe alsacienne** | Temps modernes, XIXe, XXe ; Alsace, France | Joconde `M0028002129`, `M0028001498`, `M0028001460` et `M0028002126` : bonnets du Ried, de Colmar, d’Andolsheim et de Pfaffenhoffen, avec datations et inventaires. Les publics ne sont pas déduits de ces notices. |
 | **Coiffe poitevine (cayon)** | Temps modernes, XIXe ; Poitou, France | Joconde `M0846000951`, `M0846000961` et `M0846000958` : trois exemplaires de la Vienne, avec des parties d’origine et des reconstructions distinguées. Les publics ne sont pas déduits. |
 | **Coiffe normande** | XIXe ; Normandie, France | Joconde `M0710000104`, `07250007363` et `07250007295` : trois exemplaires de la première moitié du XIXe siècle, avec des matières et des localisations distinctes. Les publics ne sont pas déduits. |
+| **Coiffes représentées (sources iconographiques)** | Temps modernes, XIXe ; Corse, Guyane et Antilles selon les variantes | Joconde `04500031826`, `00640035311` et `00640030975` : dessin, chromolithographie et peinture. La famille n’a pas de territoire unique et ne documente pas d’objet textile. |
 | **Béret** | XIXe, XXe, contemporain ; Béarn, France, Europe | Atelier-Musée du Chapeau : béret de conscrit de 1928, inventaire `97.11.292`. Cet exemplaire n’est pas spécifiquement un béret béarnais. |
 | **Képi** | XIXe, XXe ; France, Europe | Joconde `M0144005156` : képi modèle 1867 de sous-lieutenant, 1867–1871, inventaire `96.2.194`. Ne suffit pas à dater tous les képis. |
 | **Toque de cuisine** | XIXe, XXe, contemporain ; France, Europe | Atelier-Musée du Chapeau : toque de Jean-Paul Cartal de 1976, inventaire `2007.1.1`. N’établit pas une règle universelle de hauteur ou de grade. |
@@ -157,6 +166,9 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
 | **Coiffe de type normande** | `coiffe-normande` | XIXe ; Normandie, France | Joconde `M0710000104`, inventaire `2011.0.0021`. Lin bordé de petits plis ; lieu de fabrication et publics non déduits. |
 | **Coiffe en mousseline et tulle** | `coiffe-normande` | XIXe ; Normandie, France | Joconde `07250007363`, inventaire `81.12 / MTAN`. Exécution en Normandie ; tête de présentation distinguée du textile. |
 | **Bonnet rond de l’Eure** | `coiffe-normande` | XIXe ; Normandie, France | Joconde `07250007295`, inventaire `69.45 / MTAN`. Exécution dans l’Eure ; broderies et dentelle de Valenciennes. |
+| **Portrait de femme corse** | `representations-coiffes` | XIXe ; Corse | Joconde `04500031826`, inventaire `LA 009.0.287`. Dessin représentant une femme corse avec une coiffe ; lieu de réalisation non précisé. |
+| **La Créole de Cayenne** | `representations-coiffes` | XIXe ; Guyane | Joconde `00640035311`, inventaires `2003.4.208`, `L 492`. Chromolithographie d’une femme de Cayenne avec une coiffe ; pas un objet textile. |
+| **Deux Antillaises** | `representations-coiffes` | Temps modernes ; Antilles | Joconde `00640030975`, inventaires `2003.4.32`, `L29`. Peinture de figures antillaises avec coiffes ; île non précisée. |
 
 ## 6. Registre des sources précises ajoutées
 
@@ -186,6 +198,9 @@ Cette liste décrit les données actuelles, pas une couverture complète de la F
 | `normandeLinen` | Joconde `M0710000104` ; première moitié du XIXe ; inventaire `2011.0.0021` | https://pop.culture.gouv.fr/notice/joconde/M0710000104 |
 | `normandeMousseline` | Joconde `07250007363` ; première moitié du XIXe ; inventaire `81.12 / MTAN` | https://pop.culture.gouv.fr/notice/joconde/07250007363 |
 | `bonnetRondEure` | Joconde `07250007295` ; première moitié du XIXe ; inventaire `69.45 / MTAN` | https://pop.culture.gouv.fr/notice/joconde/07250007295 |
+| `portraitCorse` | Joconde `04500031826` ; XIXe ; inventaire `LA 009.0.287` | https://pop.culture.gouv.fr/notice/joconde/04500031826 |
+| `creoleCayenne` | Joconde `00640035311` ; 2e quart du XIXe ; inventaires `2003.4.208`, `L 492` | https://pop.culture.gouv.fr/notice/joconde/00640035311 |
+| `deuxAntillaises` | Joconde `00640030975` ; XVIIIe ; inventaires `2003.4.32`, `L29` | https://pop.culture.gouv.fr/notice/joconde/00640030975 |
 
 Les huit autres définitions de sources sont des portails institutionnels ou des points d’entrée de recherche : Cluny, Gallica, Musée de Bretagne, Musées de Strasbourg, POP, Musée de l’Armée, quai Branly et Arts et Métiers.
 
@@ -215,9 +230,9 @@ La CI GitHub Actions est définie dans `.github/workflows/ci.yml`. Elle exécute
 Vérifications automatisées réalisées lors du dernier contrôle :
 
 - `npm run typecheck` : réussi ;
-- `npm run validate:data` : réussi, 31 coiffes, 13 termes, 7 articles ;
+- `npm run validate:data` : réussi, 35 coiffes, 13 termes, 8 articles ;
 - `npm run build` : réussi ;
-- contrôle des relations : 11 familles et 20 notices rattachées à une famille ;
+- contrôle des relations : 12 familles et 23 notices rattachées à une famille ;
 - contrôle bidirectionnel notices ↔ glossaire ↔ articles : réussi, sans erreur.
 
 Les tests manuels de clavier, de persistance des favoris et de parcours hors ligne ne sont pas documentés comme réalisés ; ils restent à effectuer dans le navigateur.
@@ -238,7 +253,7 @@ Les tests manuels de clavier, de persistance des favoris et de parcours hors lig
 ## 10. Prochaines étapes
 
 1. **Définir la matrice de couverture** régions × périodes, en incluant les outre-mer et en distinguant les données attestées des cases encore vides.
-2. **Continuer région par région** : les vagues Bretagne–Alsace, Poitou et Normandie ont enrichi le catalogue ; poursuivre ces pilotes, puis couvrir les autres régions métropolitaines et les outre-mer.
+2. **Continuer région par région** : les vagues régionales et iconographiques ont enrichi le catalogue ; poursuivre ces pilotes, puis couvrir les autres régions métropolitaines et les outre-mer.
 3. **Avancer dans chaque région par périodes** : Moyen Âge, Temps modernes, XIXe, XXe et contemporain, sans déduire une absence historique d’une case vide.
 4. **Ajouter les variantes locales** avec `familleId`, `varianteLocale`, une source précise et des liens glossaire/encyclopédie cohérents.
 5. **Documenter les pratiques et catégories de porteurs** uniquement lorsque la source les atteste, en conservant les formulations sources et les incertitudes, et en harmonisant les vocabulaires sans effacer les termes sources.

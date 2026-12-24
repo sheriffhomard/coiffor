@@ -87,6 +87,20 @@ export const articles: ArticleEncyclopedie[] = [
     sources: [sources.normandeLinen, sources.normandeMousseline, sources.bonnetRondEure, sources.patrimoine]
   },
   {
+    id: 'representations-iconographiques',
+    slug: 'coiffes-representees-iconographie',
+    titre: 'Coiffes dans les images',
+    resume: 'Dessins, estampes et peintures de coiffes en Corse et dans les Antilles, sans confusion avec des objets textiles.',
+    paragraphs: [
+      'Trois notices du catalogue réunissent des représentations de coiffes en Corse et dans les Antilles, dont une figure de Cayenne.',
+      'Ces sources sont un dessin, une chromolithographie et une peinture. Elles documentent des sujets iconographiques, pas la fabrication ou la conservation d’une coiffe textile.',
+      'La localisation du musée ne localise pas le sujet représenté ; les territoires sont donc rattachés au sujet et les incertitudes restent explicites.'
+    ],
+    coiffeIds: ['representations-coiffes', 'portrait-femme-corse', 'creole-de-cayenne', 'deux-antillaises'],
+    glossaireIds: ['coiffe'],
+    sources: [sources.portraitCorse, sources.creoleCayenne, sources.deuxAntillaises, sources.patrimoine]
+  },
+  {
     id: 'metiers-et-symboles',
     slug: 'coiffes-metiers-symboles',
     titre: 'Coiffes de métiers et symboles',

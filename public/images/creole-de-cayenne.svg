@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Reconstitution schématique de La Créole de Cayenne</title>
+  <desc>Illustration originale fondée sur la notice iconographique Joconde 00640035311 ; elle ne reproduit pas la chromolithographie.</desc>
+  <rect width="800" height="600" fill="#dfe8e3"/>
+  <circle cx="400" cy="285" r="220" fill="#eef4ed"/>
+  <circle cx="400" cy="220" r="70" fill="#efd2b5" stroke="#b9cbc5" stroke-width="7"/>
+  <path d="M325 205c10-80 40-120 75-120s65 40 75 120c-40-20-110-20-150 0Z" fill="#fffaf0" stroke="#b9cbc5" stroke-width="7"/>
+  <path d="M275 510c10-160 55-235 125-235s115 75 125 235" fill="#f0e4cf" stroke="#b9cbc5" stroke-width="8"/>
+  <path d="M320 155c45-25 115-25 160 0M300 350c60 30 140 30 200 0" fill="none" stroke="#b28a4e" stroke-width="9"/>
+  <path d="M350 390l50 45 50-45" fill="none" stroke="#71847a" stroke-width="7"/>
+</svg>
