@@ -15,7 +15,8 @@ export const regions: Region[] = [
   { id: 'bretagne', label: 'Bretagne', description: 'Traditions textiles et coiffes régionales, avec de nombreuses variantes locales.' },
   { id: 'alsace', label: 'Alsace', description: 'Coiffes et costumes traditionnels des sociétés alsaciennes.' },
   { id: 'bearn', label: 'Béarn', description: 'Savoirs textile et formes associées au béret béarnais.' },
-  { id: 'poitou', label: 'Poitou', description: 'Coiffes et costumes du Poitou, avec des variantes locales documentées dans la Vienne.' }
+  { id: 'poitou', label: 'Poitou', description: 'Coiffes et costumes du Poitou, avec des variantes locales documentées dans la Vienne.' },
+  { id: 'normandie', label: 'Normandie', description: 'Coiffes et costumes normands, avec des formes et des matières documentées par objets.' }
 ];
 
 export const typeLabels: Record<string, string> = {

@@ -5,8 +5,8 @@ export const glossaire: GlossaireEntry[] = [
     id: 'coiffe',
     terme: 'Coiffe',
     definition: 'Couvre-chef en tissu ou en une autre matière souple, ajusté ou non à la tête. Le terme recouvre des formes et des usages très différents selon les époques et les territoires.',
-    coiffeIds: ['coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'toque', 'giz-fouen', 'bonnet-bec-ried', 'bonnet-bord-droit', 'bonnet-nuit-chatellerault', 'toque-jean-paul-cartal', 'chaperon-dijon', 'kapenn-cap-sizun', 'chikolodenn-leon', 'coiffe-ploeuc-sur-lie', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen', 'coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'cayon-vienne-saint-pierre-saint-savin'],
-    articleIds: ['histoire-couvre-chefs', 'materiaux-et-techniques', 'traditions-bretonnes', 'alsace-traditions', 'traditions-poitevines']
+    coiffeIds: ['coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'toque', 'giz-fouen', 'bonnet-bec-ried', 'bonnet-bord-droit', 'bonnet-nuit-chatellerault', 'toque-jean-paul-cartal', 'chaperon-dijon', 'kapenn-cap-sizun', 'chikolodenn-leon', 'coiffe-ploeuc-sur-lie', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen', 'coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'cayon-vienne-saint-pierre-saint-savin', 'coiffe-normande', 'coiffe-type-normande', 'coiffe-mousseline-tulle', 'bonnet-rond-eure'],
+    articleIds: ['histoire-couvre-chefs', 'materiaux-et-techniques', 'traditions-bretonnes', 'alsace-traditions', 'traditions-poitevines', 'traditions-normandes']
   },
   {
     id: 'chaperon',
@@ -26,8 +26,8 @@ export const glossaire: GlossaireEntry[] = [
     id: 'dentelle',
     terme: 'Dentelle',
     definition: 'Ouvrage ajouré réalisé avec des fils et des techniques diverses. Sur une coiffe, elle peut être un élément de parure ou de finition.',
-    coiffeIds: ['bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'bonnet-bord-droit', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen', 'coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil'],
-    articleIds: ['materiaux-et-techniques', 'traditions-bretonnes', 'alsace-traditions', 'traditions-poitevines']
+    coiffeIds: ['bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'bonnet-bord-droit', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen', 'coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'coiffe-normande', 'bonnet-rond-eure'],
+    articleIds: ['materiaux-et-techniques', 'traditions-bretonnes', 'alsace-traditions', 'traditions-poitevines', 'traditions-normandes']
   },
   {
     id: 'lin',
@@ -77,6 +77,13 @@ export const glossaire: GlossaireEntry[] = [
     definition: 'Appellation locale attestée dans les notices Joconde pour des coiffes du Poitou. Les notices distinguent le dessus d’origine des parties reconstituées ; le terme ne définit pas un modèle unique.',
     coiffeIds: ['coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'cayon-vienne-saint-pierre-saint-savin'],
     articleIds: ['traditions-poitevines', 'materiaux-et-techniques']
+  },
+  {
+    id: 'coiffe-normande',
+    terme: 'Coiffe normande / bonnet rond',
+    definition: 'Ensemble de formes normandes documentées par objets, notamment une coiffe de type normande et un bonnet rond. Les notices permettent de comparer les matières et les ornements sans définir un modèle unique.',
+    coiffeIds: ['coiffe-normande', 'coiffe-type-normande', 'coiffe-mousseline-tulle', 'bonnet-rond-eure'],
+    articleIds: ['traditions-normandes', 'materiaux-et-techniques']
   },
   {
     id: 'toque',

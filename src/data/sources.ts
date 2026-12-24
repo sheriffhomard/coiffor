@@ -232,5 +232,32 @@ export const sources = {
     inventaire: '1999.0.588 ; K.14 ; MC.1999.588',
     reference: 'Joconde M0846000958',
     note: 'Coiffe du Poitou portée dans la zone entre Saint-Pierre-de-Maillé et Saint-Savin, dans la Vienne. Le dessus est d’origine, tandis que la cayenne et la doublure ont été reconstituées. Crédit photographique : © musées de Châtellerault, Laetitia Briand. La notice ne précise pas la catégorie de porteur.'
+  },
+  normandeLinen: {
+    titre: 'coiffe — coiffe de type normande (Joconde M0710000104)',
+    institution: 'maison des Templiers, Caudebec-en-Caux — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/M0710000104',
+    date: 'Première moitié du XIXe siècle',
+    inventaire: '2011.0.0021',
+    reference: 'Joconde M0710000104',
+    note: 'Coiffe de type normande en lin bordé de petits plis, associée à la France et à la Normandie. Utilisation : vêtement. Crédit : © Caudebec-en-Caux, maison des Templiers, © Service des musées de France, 2011 ; photo © E. Marelle. La notice ne précise pas la catégorie de porteur.'
+  },
+  normandeMousseline: {
+    titre: 'coiffe en mousseline et tulle — notice Joconde 07250007363',
+    institution: 'musée des traditions et arts normands, Martainville-Epreville — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/07250007363',
+    date: 'Première moitié du XIXe siècle',
+    inventaire: '81.12 / MTAN',
+    reference: 'Joconde 07250007363',
+    note: 'Coiffe en mousseline et tulle, avec sous-coiffe en toile et tête de présentation en carton bouilli et peau. Lieu d’exécution : Normandie. Utilisation : vêtement, couvre-chef. Crédit : © Martainville-Epreville, musée de la Haute-Normandie, © Direction des musées de France, 2003.'
+  },
+  bonnetRondEure: {
+    titre: 'coiffe — bonnet rond (Joconde 07250007295)',
+    institution: 'musée des traditions et arts normands, Martainville-Epreville — base Joconde / POP',
+    url: 'https://pop.culture.gouv.fr/notice/joconde/07250007295',
+    date: 'Première moitié du XIXe siècle',
+    inventaire: '69.45 / MTAN',
+    reference: 'Joconde 07250007295',
+    note: 'Coiffe du type dit « bonnet rond » en tulle, avec fond et passe brodés et volants brodés de dentelle de Valenciennes. Lieu d’exécution : Eure. Utilisation : vêtement, couvre-chef. Crédit : © Martainville-Epreville, musée de la Haute-Normandie, © Direction des musées de France, 2003.'
   }
 } satisfies Record<string, Source>;

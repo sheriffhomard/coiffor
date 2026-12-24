@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <title>Reconstitution schématique du bonnet rond de l’Eure</title>
+  <desc>Illustration originale fondée sur la description textuelle Joconde 07250007295 ; elle ne reproduit pas l’objet muséal.</desc>
+  <rect width="800" height="600" fill="#e9e1d2"/>
+  <circle cx="400" cy="285" r="220" fill="#f5eee2"/>
+  <path d="M270 390c5-125 55-210 130-210s125 85 130 210c-75 45-185 45-260 0Z" fill="#fffaf0" stroke="#d8c9ac" stroke-width="8"/>
+  <path d="M305 360c15-85 45-140 95-140s80 55 95 140" fill="none" stroke="#ded1b9" stroke-width="10"/>
+  <path d="M270 390c80 35 180 35 260 0l15 55c-85 35-205 35-290 0Z" fill="#f0e4cf" stroke="#d8c9ac" stroke-width="7"/>
+  <path d="M295 425c70 25 140 25 210 0" fill="none" stroke="#b28a4e" stroke-width="10"/>
+  <g fill="none" stroke="#71847a" stroke-width="5"><path d="M330 235c20-25 40-25 60 0s40 25 60 0 40 25 60 0"/><path d="M350 275c15-20 35-20 50 0s35 20 50 0"/></g>
+</svg>

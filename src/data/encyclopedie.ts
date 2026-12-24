@@ -26,8 +26,8 @@ export const articles: ArticleEncyclopedie[] = [
       'Le feutrage transforme des fibres en une matière compactée ; le façonnage lui donne ensuite une silhouette. La dentelle et la broderie ajoutent des valeurs esthétiques et parfois symboliques. Ces techniques ne sont pas exclusives d’une région ou d’une période.',
       'Les outils — ciseaux, aiguilles, patrons, formes de modelage ou machines à coudre — doivent être rattachés à une pratique précise. Une liste générique ne remplace pas l’inventaire d’un atelier.'
     ],
-    coiffeIds: ['chaperon', 'coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'beret', 'toque', 'giz-fouen', 'bonnet-bec-ried', 'bonnet-bord-droit', 'beret-conscrit', 'kepi-modele-1867', 'toque-jean-paul-cartal', 'bonnet-nuit-chatellerault', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen', 'coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'cayon-vienne-saint-pierre-saint-savin'],
-    glossaireIds: ['coiffe', 'lin', 'feutre', 'dentelle', 'coupe', 'faconnage', 'beret', 'cayon'],
+    coiffeIds: ['chaperon', 'coiffe-medievale', 'bonnet-nuit', 'bigoudene', 'coiffe-bretonne', 'coiffe-alsacienne', 'beret', 'toque', 'giz-fouen', 'bonnet-bec-ried', 'bonnet-bord-droit', 'beret-conscrit', 'kepi-modele-1867', 'toque-jean-paul-cartal', 'bonnet-nuit-chatellerault', 'bonnet-bec-andolsheim', 'bonnet-bec-pfaffenhoffen', 'coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'cayon-vienne-saint-pierre-saint-savin', 'coiffe-normande', 'coiffe-type-normande', 'coiffe-mousseline-tulle', 'bonnet-rond-eure'],
+    glossaireIds: ['coiffe', 'lin', 'feutre', 'dentelle', 'coupe', 'faconnage', 'beret', 'cayon', 'coiffe-normande'],
     sources: [sources.bretagne, sources.patrimoine, sources.quaiBranly]
   },
   {
@@ -71,6 +71,20 @@ export const articles: ArticleEncyclopedie[] = [
     coiffeIds: ['coiffe-poitevine', 'cayon-saint-pierre-de-maille', 'cayon-buxeuil', 'cayon-vienne-saint-pierre-saint-savin'],
     glossaireIds: ['coiffe', 'cayon', 'dentelle'],
     sources: [sources.cayonSaintPierre, sources.cayonBuxeuil, sources.cayonVienne, sources.patrimoine]
+  },
+  {
+    id: 'traditions-normandes',
+    slug: 'coiffes-normandes',
+    titre: 'Coiffes normandes',
+    resume: 'Trois objets normands du XIXe siècle : lin plissé, mousseline, tulle et dentelle de Valenciennes.',
+    paragraphs: [
+      'Les notices de la maison des Templiers de Caudebec-en-Caux et du musée des traditions et arts normands de Martainville-Epreville documentent trois coiffes normandes de la première moitié du XIXe siècle.',
+      'Elles décrivent le lin plissé, la mousseline, le tulle et la dentelle de Valenciennes. Une tête de présentation en carton et en peau est signalée séparément du textile.',
+      'Les notices ne permettent pas de déduire les publics ni les usages au-delà de la mention vêtement ou couvre-chef ; les fiches conservent ces limites.'
+    ],
+    coiffeIds: ['coiffe-normande', 'coiffe-type-normande', 'coiffe-mousseline-tulle', 'bonnet-rond-eure'],
+    glossaireIds: ['coiffe', 'coiffe-normande', 'dentelle'],
+    sources: [sources.normandeLinen, sources.normandeMousseline, sources.bonnetRondEure, sources.patrimoine]
   },
   {
     id: 'metiers-et-symboles',
